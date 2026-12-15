@@ -22,7 +22,7 @@ jobs:
   update:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Check out the published site (gh-pages) into site/
         run: |
@@ -33,7 +33,7 @@ jobs:
             git archive FETCH_HEAD | tar -x -C site
           fi
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
