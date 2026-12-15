@@ -34,12 +34,16 @@ import warnings
 from bs4 import BeautifulSoup, MarkupResemblesLocatorWarning
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+from urllib.parse import quote
 
 # --------------------------------------------------------------------------- #
 # Configuration
 # --------------------------------------------------------------------------- #
 
 PUBLIC_URL = "https://mat.uab.cat/departament/uab/seminaris_nou.php"
+# Since December 2026 the department serves its own installation of seminaris.php
+# at PUBLIC_URL (calendars made from its database); `mirror` copies those.
+DEPARTMENT_FEED = PUBLIC_URL
 MAX_ENTRIES = 200
 LOOKAHEAD = 6                          # always read this many months ahead
 LOOKBACK_EMPTY_MAX = 24                # build: give up after this many empty months in a row
@@ -582,6 +586,88 @@ def cmd_update(args) -> int:
     return 0
 
 
+def topic_key(name: str) -> str:
+    """Same matching as seminaris.php: no case, accents, spaces or punctuation."""
+    return re.sub(r"[^a-z0-9]", "", norm(name))
+
+
+def cmd_mirror(args) -> int:
+    """Copy the per-seminar calendars that the department publishes with its own
+    seminaris.php: SOURCE?list for the seminars, then SOURCE?topic=<name> for
+    each. Only these GET requests are sent. Nothing is written unless every
+    calendar was downloaded and looks right."""
+    session = requests.Session()
+    session.headers["User-Agent"] = USER_AGENT
+    session.mount("https://", HTTPAdapter(max_retries=Retry(
+        total=4, backoff_factor=1.0, redirect=False, status_forcelist=(429, 500, 502, 503, 504))))
+
+    def get(query: str) -> str:
+        time.sleep(args.delay)
+        r = session.get(f"{args.source}?{query}", timeout=TIMEOUT, allow_redirects=False)
+        if r.status_code != 200:
+            raise requests.HTTPError(f"HTTP {r.status_code} for {args.source}?{query}")
+        r.encoding = "utf-8"
+        return r.text
+
+    try:
+        listing = json.loads(get("list"))
+        listed = [(t["name"], int(t.get("events", 0))) for t in listing["topics"]]
+    except (ValueError, KeyError, TypeError) as exc:
+        raise ValueError(f"{args.source}?list is not the list of seminars ({exc})")
+
+    directory = Path(args.calendars_dir)
+    try:
+        previous = [e["name"] for e in json.loads((directory / "index.json").read_text())["topics"]]
+    except (FileNotFoundError, ValueError, KeyError, TypeError):
+        previous = []
+
+    # One entry per seminar: names that differ only in spaces or case are the
+    # same seminar (the department's list has "Models ... " and "Models ...").
+    seminars: dict[str, dict] = {}
+    for name, events in listed + [(n, 0) for n in previous]:
+        key = topic_key(name)
+        if key and key not in seminars:
+            seminars[key] = {"name": one_line(name), "listed": False, "events": 0}
+        if key and (name, events) in listed:
+            seminars[key]["listed"] = True
+            seminars[key]["events"] += events
+
+    calendars: dict[str, str] = {}
+    for key, sem in seminars.items():
+        title = f"{CALENDAR_NAME}: {sem['name']}"
+        if not sem["listed"]:                  # dropped by the department: keep it, empty
+            calendars[key] = build_ics([], title)
+            continue
+        text = get("topic=" + quote(sem["name"]))
+        n = text.count("BEGIN:VEVENT")
+        if not text.startswith("BEGIN:VCALENDAR") or "END:VCALENDAR" not in text:
+            raise ValueError(f"the calendar of {sem['name']!r} is not an iCalendar file")
+        if n != sem["events"]:
+            warn(f"{sem['name']}: the list says {sem['events']} talks, the calendar has {n}")
+        # Use the seminar's own name as the calendar title.
+        text = re.sub(r"^X-WR-CALNAME:.*?\r\n(?![ \t])", lambda m: ics_fold("X-WR-CALNAME:" + ics_escape(title)) + "\r\n",
+                      text, count=1, flags=re.M | re.S)
+        calendars[key] = text
+        log(f"{sem['name']}: {n} talks")
+
+    entries, used = [], set()
+    for key in sorted(seminars, key=lambda k: norm(seminars[k]["name"])):
+        slug = base = slugify(seminars[key]["name"])
+        n = 2
+        while slug in used:
+            slug, n = f"{base}-{n}", n + 1
+        used.add(slug)
+        write_atomic(directory / f"{slug}.ics", calendars[key])
+        entries.append({"name": seminars[key]["name"], "file": f"{slug}.ics",
+                        "events": calendars[key].count("BEGIN:VEVENT")})
+    index = {"updated": listing.get("updated") or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+             "calendar": CALENDAR_NAME, "topics": entries}
+    write_atomic(directory / "index.json", json.dumps(index, ensure_ascii=False, indent=1) + "\n")
+    log(f"mirrored {sum(e['events'] for e in entries)} talks in {len(entries)} seminar calendars "
+        f"to {directory}/")
+    return 0
+
+
 def cmd_parse(args) -> int:
     """Debug helper: parse saved month pages and print the talks found."""
     for p in args.files:
@@ -609,13 +695,18 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--dump", metavar="DIR", help="also save the raw month pages in DIR (debugging)")
     sub.add_parser("update", parents=[feed],
                    help="quick update: only the months that can still change; writes the calendars")
+    m = sub.add_parser("mirror", parents=[feed],
+                       help="copy the per-seminar calendars published by the department's seminaris.php")
+    m.add_argument("--source", default=DEPARTMENT_FEED,
+                   help=f"URL of the department's seminaris.php (default {DEPARTMENT_FEED})")
     p = sub.add_parser("parse", help="(debug) parse saved month pages and print the talks")
     p.add_argument("files", nargs="+")
 
     args = ap.parse_args(argv)
     QUIET = args.quiet
     try:
-        return {"build": cmd_build, "update": cmd_update, "parse": cmd_parse}[args.cmd](args)
+        return {"build": cmd_build, "update": cmd_update, "mirror": cmd_mirror,
+                "parse": cmd_parse}[args.cmd](args)
     except ValueError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1

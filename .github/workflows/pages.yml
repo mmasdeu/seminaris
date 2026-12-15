@@ -1,0 +1,72 @@
+# Copies the seminar calendars published by the department (seminaris.php at
+# mat.uab.cat) and publishes them, with a static copy of the web page, on the gh-pages branch
+# (served by GitHub Pages).
+name: Update seminar calendars
+
+on:
+  schedule:
+    - cron: "30 9 * * *"        # every day at 09:30 UTC, after the department updates (09:00 UTC)
+  workflow_dispatch:            # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: ["seminaris.py", "seminaris.php", "requirements.txt", ".github/workflows/pages.yml"]
+
+permissions:
+  contents: write               # to push the gh-pages branch
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the published site (gh-pages) into site/
+        run: |
+          # Keeping the previous calendars/index.json means seminars without
+          # recent talks stay listed, so subscriptions to them keep working.
+          mkdir -p site
+          if git fetch --depth=1 origin gh-pages; then
+            git archive FETCH_HEAD | tar -x -C site
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          php --version
+
+      - name: Copy the department's calendars
+        # The department publishes the calendars (made from its own database)
+        # with seminaris.php at mat.uab.cat; this copies them for the static site.
+        run: python seminaris.py mirror -d site/calendars
+
+      - name: Render the static page and the all-seminars calendar
+        env:
+          SEMINARIS_CALENDARS_DIR: site/calendars
+        run: |
+          SEMINARIS_STATIC=1 php seminaris.php > site/index.html
+          php seminaris.php all > site/calendars/all.ics
+          touch site/.nojekyll
+          grep -q 'id="calendar"' site/index.html
+          grep -q 'BEGIN:VCALENDAR' site/calendars/all.ics
+
+      - name: Publish to gh-pages
+        run: |
+          # The branch holds only the latest version (one commit, force-pushed),
+          # so the repository doesn't grow by a copy of the calendars every day.
+          cd site
+          rm -rf .git
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update calendars $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages

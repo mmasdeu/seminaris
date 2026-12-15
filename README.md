@@ -117,6 +117,40 @@ script writes. By default this is `calendars/` next to `seminaris.php`. The
 web server only needs read access. If the PHP page runs on another machine,
 copy that directory over after each update, e.g. with `rsync`.
 
+## Static copy on GitHub Pages
+
+Since December 2026 the department serves its own installation of
+`seminaris.php` at `https://mat.uab.cat/departament/uab/seminaris_nou.php`
+(the address the old talk listing had). It makes the calendars from its
+database every day at 09:00 UTC. That address no longer has the talk
+listing, so `build` and `update` no longer work against it.
+
+The GitHub Actions workflow `.github/workflows/pages.yml` publishes a static
+copy of the site on GitHub Pages. It runs every day at 09:30 UTC, on every
+push to `main` that changes the scripts, and on demand ("Run workflow" in the
+Actions tab). It:
+
+1. unpacks the previous `gh-pages` branch, so seminars that no longer have
+   recent talks stay listed and their subscription links keep working;
+2. runs `python seminaris.py mirror -d site/calendars`. This reads the
+   department's `?list`, then each seminar's `?topic=…` calendar (GET requests
+   only). Names that differ only in spaces count as one seminar, and nothing
+   is written unless every calendar downloaded correctly;
+3. renders the page with PHP's command-line tool, in static mode
+   (`SEMINARIS_STATIC=1 php seminaris.php > index.html`), and
+   `calendars/all.ics` (`php seminaris.php all`);
+4. force-pushes the result as a single commit to `gh-pages`, so the
+   repository doesn't grow every day.
+
+GitHub Pages can't run PHP, so the static page cannot offer one combined link
+for several seminars. Instead, ticking seminars shows one subscription link
+per seminar (`calendars/<seminar>.ics`), or `calendars/all.ics` when all are
+ticked.
+
+One-time setup: Settings → Pages → Build and deployment → Source: "Deploy
+from a branch", branch `gh-pages`, folder `/ (root)`. The branch exists after
+the workflow's first run.
+
 ## Safety
 
 The program only ever sends one kind of request: the public page's own month

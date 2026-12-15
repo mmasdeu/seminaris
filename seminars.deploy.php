@@ -24,6 +24,16 @@
  * that directory.
  *
  * Needs PHP >= 7.4 and no extensions.
+ *
+ * It can also be run from the command line, to build a static copy of the
+ * site (for GitHub Pages, which cannot run PHP):
+ *
+ *   SEMINARIS_STATIC=1 php seminaris.php > index.html   # the page, static mode
+ *   php seminaris.php all > calendars/all.ics            # any query string
+ *
+ * In static mode the page links to the per-seminar calendars
+ * (calendars/<seminar>.ics) and calendars/all.ics instead of ?topic=... URLs,
+ * since combining calendars needs a server.
  */
 
 declare(strict_types=1);
@@ -42,7 +52,8 @@ function main(): void
 
     $dir = getenv('SEMINARIS_CALENDARS_DIR') ?: CALENDARS_DIR;
     $index = load_index($dir);
-    [$requested, $flags] = parse_query($_SERVER['QUERY_STRING'] ?? '');
+    $query = PHP_SAPI === 'cli' ? (string) ($GLOBALS['argv'][1] ?? '') : ($_SERVER['QUERY_STRING'] ?? '');
+    [$requested, $flags] = parse_query($query);
 
     if (!$requested) {
         if (in_array('list', $flags, true)) {
@@ -50,7 +61,7 @@ function main(): void
         } elseif (in_array('all', $flags, true)) {
             send_calendar($dir, $index, $index['topics'], [], true);
         } else {
-            send_page($dir, $index);
+            send_page($dir, $index, (bool) getenv('SEMINARIS_STATIC'));
         }
         return;
     }
@@ -336,7 +347,7 @@ function event_html(array $e): string
     return $out . '</li>';
 }
 
-function send_page(string $dir, array $index): void
+function send_page(string $dir, array $index, bool $static = false): void
 {
     $tz = new DateTimeZone('Europe/Madrid');
     $today = new DateTimeImmutable('today', $tz);
@@ -384,7 +395,8 @@ function send_page(string $dir, array $index): void
         $chips .= '<span class="chip" data-seminar="' . h($t['name']) . '" style="--c:' . h($color) . '">'
             . h($t['name']) . '</span>';
         $rows .= '<li class="sem" style="--c:' . h($color) . '"><div class="sem-head">'
-            . '<input type="checkbox" name="seminar" id="' . $id . '" value="' . h($t['name']) . '">'
+            . '<input type="checkbox" name="seminar" id="' . $id . '" value="' . h($t['name']) . '"'
+            . ' data-file="calendars/' . h($t['file']) . '">'
             . '<label for="' . $id . '"><span class="swatch"></span>' . h($t['name']) . '</label>'
             . '<span class="count">' . h($count) . '</span></div>';
         if ($upcoming || $past) {
@@ -408,7 +420,7 @@ function send_page(string $dir, array $index): void
         $u = new DateTimeImmutable((string) $index['updated']);
         $updated = cat_date($u->setTimezone($tz));
     }
-    $data = json_encode(['events' => $calendar_events, 'weekends' => $weekends],
+    $data = json_encode(['events' => $calendar_events, 'weekends' => $weekends, 'static' => $static],
         JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT);
 
     header('Content-Type: text/html; charset=utf-8');
@@ -425,7 +437,10 @@ function send_page(string $dir, array $index): void
         . '<p class="note" id="filter-note"></p></section>'
         . '<h2>Com afegir-ho al teu calendari</h2><ol class="steps">'
         . '<li>Marca a sota els seminaris que vols seguir.</li>'
-        . '<li>Copia l\'enllaç que apareix, o fes servir un dels botons que té al costat.</li>'
+        . ($static
+            ? '<li>Copia l\'enllaç de cada seminari que apareix (cada seminari és un calendari a part), '
+              . 'o fes servir els botons que té al costat.</li>'
+            : '<li>Copia l\'enllaç que apareix, o fes servir un dels botons que té al costat.</li>')
         . '<li>A la teva aplicació de calendari, afegeix un calendari <em>des d\'una URL</em> (<em>Subscriu-te a un calendari</em>) i enganxa-hi l\'enllaç. '
         . 'A Google Calendar: <em>Altres calendaris</em> &rarr; <em>+</em> &rarr; <em>Des d\'un URL</em>. '
         . 'A Outlook: <em>Afegeix un calendari</em> &rarr; <em>Subscriu-te des del web</em>. '
@@ -438,24 +453,40 @@ function send_page(string $dir, array $index): void
         . '<div class="picker"><ul class="sems">' . $rows . '</ul>'
         . '<section class="feed" aria-live="polite"><h2>L\'enllaç del teu calendari</h2>'
         . '<p id="hint" class="hint">Marca almenys un seminari de la llista.</p>'
+        . ($static ? '<div id="static-links"></div>' : '')
         . '<div id="result" hidden><div class="url-row"><input type="text" id="feed-url" readonly aria-label="URL del calendari">'
         . '<button type="button" id="copy">Copia</button></div>'
         . '<p class="links"><a id="webcal" href="#">Obre a l\'aplicació de calendari</a> &middot; '
         . '<a id="gcal" href="#" target="_blank" rel="noopener">Afegeix a Google Calendar</a></p></div>'
-        . '<noscript><p>Aquesta pàgina necessita JavaScript per construir l\'enllaç. Pots escriure\'l a mà: '
+        . ($static ? static_noscript($index) :
+          '<noscript><p>Aquesta pàgina necessita JavaScript per construir l\'enllaç. Pots escriure\'l a mà: '
         . '<code>' . h(script_name()) . '?topic=Geometria%20Tropical&amp;Topologia</code> (noms de seminari separats per '
-        . '<code>&amp;</code>).</p></noscript></section></div>'
+        . '<code>&amp;</code>).</p></noscript>') . '</section></div>'
         . '<dialog id="detail"><div class="d-bar"></div><p class="d-sem" id="d-sem"></p><h3 id="d-title"></h3>'
         . '<p id="d-speaker"></p><p class="d-meta" id="d-when"></p><p class="d-meta" id="d-where"></p>'
         . '<div class="d-abstract" id="d-abstract"></div>'
         . '<form method="dialog"><button>Tanca</button></form></dialog>'
-        . '<footer>Enllaç amb tots els seminaris: <code>' . h(script_name()) . '?all</code>'
-        . ' &middot; Llista en JSON: <code>' . h(script_name()) . '?list</code>'
+        . ($static
+            ? '<footer>Tots els seminaris: <a href="calendars/all.ics">calendars/all.ics</a>'
+              . ' &middot; Llista en JSON: <a href="calendars/index.json">calendars/index.json</a>'
+            : '<footer>Enllaç amb tots els seminaris: <code>' . h(script_name()) . '?all</code>'
+              . ' &middot; Llista en JSON: <code>' . h(script_name()) . '?list</code>')
         . ($updated !== '' ? ' &middot; Actualitzat ' . h($updated) : '') . '</footer>'
         . '<script type="application/json" id="page-data">' . $data . '</script>'
         . '<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.20/index.global.min.js"></script>'
         . '<script src="https://cdn.jsdelivr.net/npm/@fullcalendar/core@6.1.20/locales/ca.global.min.js"></script>'
         . '<script>' . PAGE_JS . '</script></body></html>';
+}
+
+/** Static page without JavaScript: plain links to every seminar's calendar. */
+function static_noscript(array $index): string
+{
+    $items = '';
+    foreach ($index['topics'] as $t) {
+        $items .= '<li><a href="calendars/' . h($t['file']) . '">' . h($t['name']) . '</a></li>';
+    }
+    return '<noscript><p>Enllaços dels calendaris (un per seminari):</p><ul>' . $items
+        . '<li><a href="calendars/all.ics">Tots els seminaris</a></li></ul></noscript>';
 }
 
 /* Look and feel taken from the department's teaching-calendar page (UAB green). */
@@ -500,6 +531,8 @@ details.past{margin-left:0}
 .url-row input{flex:1;min-width:0;font:.9rem ui-monospace,Menlo,Consolas,monospace;padding:.5rem .6rem;border:2px solid var(--muted);border-radius:0;background:#fff;color:var(--text)}
 .url-row input:focus{background:var(--focus);border-color:var(--text);box-shadow:0 0 0 2px var(--text);outline:none}
 .links{margin:.5rem 0 0;font-size:.9rem}
+.link-row{padding:.6rem 0;border-top:1px solid var(--border)}.link-row:first-child{border-top:0;padding-top:0}
+.link-label{margin:0 0 .3rem;font-weight:600;display:flex;align-items:center;gap:.5rem}
 code{background:var(--bg-soft);padding:.1rem .3rem;font-size:.85em}
 footer{margin:2rem -1.1rem 0;padding:1rem;background:var(--text);border-top:4px solid var(--primary);color:#fff;text-align:center}
 footer code{background:#2a2a2a;color:#fff}
@@ -609,7 +642,49 @@ const PAGE_JS = <<<'JS'
   // ---- tick boxes -> filter + subscription URL -----------------------------
   var hint = document.getElementById('hint'), result = document.getElementById('result');
   var field = document.getElementById('feed-url'), copy = document.getElementById('copy');
+  var staticLinks = document.getElementById('static-links');
   function feedUrl(names) { return base + '?topic=' + names.map(encodeURIComponent).join('&'); }
+  function webcalOf(url) { return 'webcal://' + url.replace(/^https?:\/\//, ''); }
+  function gcalOf(url) { return 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcalOf(url)); }
+  function copyText(input, button) {
+    input.select();
+    var done = function () { button.textContent = 'Copiat!'; };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(input.value).then(done, function () { document.execCommand('copy'); done(); });
+    } else { document.execCommand('copy'); done(); }
+  }
+
+  // Static site: one calendar per seminar (or all.ics when every seminar is ticked).
+  function linkRow(label, color, url) {
+    var row = document.createElement('div');
+    row.className = 'link-row';
+    row.innerHTML = '<p class="link-label"><span class="swatch"></span><span></span></p>'
+      + '<div class="url-row"><input type="text" readonly><button type="button">Copia</button></div>'
+      + '<p class="links"><a>Obre a l\'aplicació de calendari</a> &middot; '
+      + '<a target="_blank" rel="noopener">Afegeix a Google Calendar</a></p>';
+    row.querySelector('.link-label span:last-child').textContent = label;
+    if (color) row.style.setProperty('--c', color); else row.querySelector('.swatch').remove();
+    var input = row.querySelector('input'), button = row.querySelector('button'), a = row.querySelectorAll('a');
+    input.value = url;
+    input.setAttribute('aria-label', 'URL del calendari: ' + label);
+    a[0].href = webcalOf(url);
+    a[1].href = gcalOf(url);
+    input.addEventListener('focus', function () { input.select(); });
+    button.onclick = function () { copyText(input, button); };
+    return row;
+  }
+  function showStaticLinks() {
+    staticLinks.textContent = '';
+    var ticked = boxes.filter(function (b) { return b.checked; });
+    if (ticked.length && ticked.length === boxes.length) {
+      staticLinks.appendChild(linkRow('Tots els seminaris', '', new URL('calendars/all.ics', location.href).href));
+      return;
+    }
+    ticked.forEach(function (b) {
+      var color = b.closest('.sem').style.getPropertyValue('--c');
+      staticLinks.appendChild(linkRow(b.value, color, new URL(b.getAttribute('data-file'), location.href).href));
+    });
+  }
 
   function update() {
     var names = selected();
@@ -619,25 +694,20 @@ const PAGE_JS = <<<'JS'
       : 'El calendari mostra tots els seminaris. Marca\'n alguns a sota per veure\'ls sols.';
     if (calendar) calendar.refetchEvents();
     hint.hidden = names.length > 0;
+    if (data.static) { showStaticLinks(); return; }
     result.hidden = names.length === 0;
     if (!names.length) return;
-    var url = feedUrl(names), webcal = 'webcal://' + url.replace(/^https?:\/\//, '');
+    var url = feedUrl(names);
     field.value = url;
-    document.getElementById('webcal').href = webcal;
-    document.getElementById('gcal').href = 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcal);
+    document.getElementById('webcal').href = webcalOf(url);
+    document.getElementById('gcal').href = gcalOf(url);
     copy.textContent = 'Copia';
   }
   boxes.forEach(function (b) { b.addEventListener('change', update); });
   document.getElementById('all').onclick = function () { boxes.forEach(function (b) { b.checked = true; }); update(); };
   document.getElementById('none').onclick = function () { boxes.forEach(function (b) { b.checked = false; }); update(); };
   field.addEventListener('focus', function () { field.select(); });
-  copy.onclick = function () {
-    field.select();
-    var done = function () { copy.textContent = 'Copiat!'; };
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(field.value).then(done, function () { document.execCommand('copy'); done(); });
-    } else { document.execCommand('copy'); done(); }
-  };
+  copy.onclick = function () { copyText(field, copy); };
   update();
 })();
 JS;
