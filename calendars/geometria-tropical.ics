@@ -1,0 +1,538 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Geometria Tropical
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-b0ba04e726ef789d4edb@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241127T110000Z
+DTEND:20241127T120000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Teoria d'esquemes per a semiane
+ lls commutatius VI
+LOCATION:Dpt Matematiques\, Seminari Planta 3 (C1/366)
+DESCRIPTION:Teoria d'esquemes per a semianells commutatius VI\nXavier Xarle
+ s (UAB)\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte
+  per grau: No\n\nDefinirem el feix estructural\, i comprovarem que és el 
+ feix associat al prefeix donat invertint totes les funcions que no s'anule
+ n a l'obert. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-02bc87bf1c5296903d10@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241204T110000Z
+DTEND:20241204T120000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Teoria d'esquemes per a semiane
+ lls commutatius VII
+LOCATION:Dpt Matematiques\, Seminari Planta 3 (C1/366)
+DESCRIPTION:Teoria d'esquemes per a semianells commutatius VII\nXavier Xarl
+ es (UAB)\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApt
+ e per grau: No\n\nDiscutirem com estendre les idees per definir esquemes a
+ mb seminanells per ideals a fer-ho per nuclis. Veurem algunes de les difer
+ ències que apareixen en comparació a la teoria desenvolupada anteriormen
+ t durant el seminari. \n\nhttps://mat.uab.cat/departament/uab/seminaris_no
+ u.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f79776c79f5153fd1709@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241211T110000Z
+DTEND:20241211T120000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Teoria d'esquemes per a semiane
+ lls commutatius VIII
+LOCATION:Dpt Matematiques\, Seminari Planta 3 (C1/366)
+DESCRIPTION:Teoria d'esquemes per a semianells commutatius VIII\nXavier Xar
+ les (UAB)\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nAp
+ te per grau: No\n\nDefinirem el feix estructural per l'espectre d'un semia
+ nell format pels nuclis primers\, i estudiarem les seves propietats.\n\nht
+ tps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b7b7e931bade8a33f9d8@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250221T090000Z
+DTEND:20250221T100000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Prevaloracions en semianells 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Prevaloracions en semianells \nXavier Xarles (UAB)\nSeminari: G
+ eometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nExp
+ licaré que és una prevaloració en un semianell (seguint Giansiracusa-Gi
+ ansiracusa)\, i com aquesta relaciona els ideals del semianell amb els nuc
+ lis del semianell idempotent on pren valors la prevaloració. Posarem uns 
+ quants exemples de prevaloracions generals\, amb especial èmfasi en les p
+ revaloracions universals. \n\nhttps://mat.uab.cat/departament/uab/seminari
+ s_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f28ec0752d77434b0231@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250228T090000Z
+DTEND:20250228T100000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Prevaloracions en semianells II
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Prevaloracions en semianells II\nXavier Xarles (UAB)\nSeminari:
+  Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nE
+ xplorarem algunes propietats especials que tenen el semianell idempotent f
+ ormat pels sub-A-mòduls (finitament generats) d'una A-àlgebra\, per A un
+  semianell. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4189a9763707d2dbfb39@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250307T090000Z
+DTEND:20250307T100000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Prevaloracions en semianells II
+ I
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Prevaloracions en semianells III\nXavier Xarles (UAB)\nSeminari
+ : Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\n
+ Seguirem estudiant propietats del semianells del sub-A-móduls finitament 
+ generats d'una A-àlgebra.\n\nhttps://mat.uab.cat/departament/uab/seminari
+ s_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-51131ba225708b033f81@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250314T090000Z
+DTEND:20250314T100000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Prevaloracions en semianells IV
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Prevaloracions en semianells IV\nXavier Xarles (UAB)\nSeminari:
+  Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nS
+ eguirem estudiant propietats del semianell format pels sub-A-móduls finit
+ ament generats d'una A-àlgebra. Veure que el feix associat al prefeix nat
+ ural és de fet el feix estructural. \n\nhttps://mat.uab.cat/departament/u
+ ab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-77489894c7897859658c@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250328T090000Z
+DTEND:20250328T100000Z
+SUMMARY:[Geometria Tropical] Joaquím Roé: Càlculs explícits de prevalor
+ acions
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Càlculs explícits de prevaloracions\nJoaquím Roé (UAB)\nSem
+ inari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: N
+ o\n\nLa introducció de les prevaloracions en semianells idempotents per G
+ iansiracusa-Giansiracusa permet construir la prevaloració universal que d
+ omina totes les prevaloracions\, i en particular\, totes les valoracions e
+ n el sentit clàssic. La descripció explícita de la prevaloració univer
+ sal per Xarles permet en principi trobar totes les prevaloracions d'un sem
+ ianell donat. Explorarem com fer això en la pràctica\, per comparar el c
+ onjunt de valoracions i de prevaloracions d'un anell\, amb especial atenci
+ ó al cas d'un domini d'integritat.\n\n\n\n\nhttps://mat.uab.cat/departame
+ nt/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1747331efaddd7fa8c40@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250509T080000Z
+DTEND:20250509T090000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Epimorfismes d'anells commutati
+ us
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Epimorfismes d'anells commutatius\nXavier Xarles (UAB)\nSeminar
+ i: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: Sí\n
+ \nExplicaré vàries caracteritzacions equivalents de quan un morfisme d'a
+ nells commutatius és un epimorfisme. També donaré un resultat sobre com
+  són els epimorfismes provinents d'un anell de Dedekind (de Dicks i Steph
+ enson)\, així com una caracterització utilitzant pseudoinversos. Acabar
+ é amb algunes preguntes de les quals no sé la resposta. \n\nhttps://mat.
+ uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4e5a6b91c3c39d6c2a23@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250516T080000Z
+DTEND:20250516T090000Z
+SUMMARY:[Geometria Tropical] Joaquim Roe: La tropicalització universal
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:La tropicalització universal\nJoaquim Roe (UAB)\nSeminari: Geo
+ metria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nEns p
+ roposem estudiar la tropicalització universal introduïda per Giansiracus
+ a-Giansiracusa com aplicació de la seva noció de valoració en semianell
+ s idempotents. En la primera sessió repassarem la tropicalització de var
+ ietats projectives respecte d'una valoració (clàssica) des de diferents 
+ punts de vista.\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-9ad29f9e3196365ee5e5@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250523T080000Z
+DTEND:20250523T090000Z
+SUMMARY:[Geometria Tropical] Joaquim Roé:  La tropicalització universal I
+ I
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:La tropicalització universal II\nJoaquim Roé (UAB)\nSeminari:
+  Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\n\
+ nEns proposem estudiar la tropicalització universal introduïda per Gians
+ iracusa-Giansiracusa com aplicació de la seva noció de valoració en sem
+ ianells idempotents. En la segona sessió estudiarem la tropicalització e
+ n el context d'esquemes sobre un cos valorat.\n\nhttps://mat.uab.cat/depar
+ tament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-73cb3967e1730b45af99@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251024T073009Z
+DTEND:20251024T083009Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Una proposta de feix estructura
+ l per l'espectre de congruències primeres d'un semianell commutatiu. 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Una proposta de feix estructural per l'espectre de congruèncie
+ s primeres d'un semianell commutatiu. \nXavier Xarles (UAB)\nSeminari: Geo
+ metria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nExpli
+ caré com es podria dotar d'un feix "natural"  a l'espectre de congruènci
+ es primeres (com a espai topològic) d'un semianell commutatiu\, introduï
+ des per Joó i Mincheva (en el cas idempotent) el 2017. Primer repassaré 
+ la seva definició i alguna de les seves propietats\, per introduir seguid
+ ament la meva proposta de feix\, que és vàlida per a qualsevol semianell
+  commutatiu i coincideix amb el feix estructural per l'espectre d'un anell
+  commutatiu sempre 2 sigui invertible. \nAl final podem discutir que farem
+   al seminari durant aquest quadrimestre. \n\nhttps://mat.uab.cat/departam
+ ent/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-565834d40f5e3fd22049@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251031T083000Z
+DTEND:20251031T093000Z
+SUMMARY:[Geometria Tropical] Francesc Bars: The modular automorphisms of qu
+ otient modular curves
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The modular automorphisms of quotient modular curves\nFrancesc 
+ Bars (UAB)\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nA
+ pte per grau: No\n\nWe recall that a quotient modular curve $C$ is the quo
+ tient of the classical modular curve $X_0(N)$ by a subgroup $W_N$ of $B(N)
+ $\, (where $B(N)$ denotes the subgroup of $Aut(X_0(N))$ generated by all A
+ tkin-Lehner involutions of $X_0(N)$)\, and the modular automorphism group 
+ of $C$ corresponds to control the normalizer of the group $\\langle\\Gamma
+ _0(N)\, W_N\\rangle$ in $PGL_2(\\mathbb{Q})$.\n\nhttps://mat.uab.cat/depar
+ tament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a71f8d5da09b14b88f34@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251205T083000Z
+DTEND:20251205T093000Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Localització i feixos
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Localització i feixos\nXavier Xarles (UAB)\nSeminari: Geometri
+ a Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nAnalitzar
+ é per quines localitzacions es compleix la propietat de feix\, per a vari
+ es categories de semianells. \n\nhttps://mat.uab.cat/departament/uab/semin
+ aris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-13c175c256a8da34fce2@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251212T083031Z
+DTEND:20251212T093031Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Localització i feixos II
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Localització i feixos II\nXavier Xarles (UAB)\nSeminari: Geome
+ tria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\nSeguire
+ m explorant la relació entre la localització i la propietat de feix.\n\n
+ https://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-32e3a6cebc7ce53dd158@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260311T100000Z
+DTEND:20260311T110000Z
+SUMMARY:[Geometria Tropical] Johannes Rau:  Real algebraic varieties close 
+ to non-singular tropical limits
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Real algebraic varieties close to non-singular tropical limits\
+ nJohannes Rau (Universidad de Burgos)\nSeminari: Geometria Tropical\nGrup 
+ de Geometria Aritmètica\nApte per grau: No\n\nIn real algebraic geometry\
+ , determining the possible topologies of real varieties is an important an
+ d often challenging problem. A breaktrough was achieved in the 70's by Vir
+ o's combinatorial patchworking that allows to transform certain combinator
+ ial data into a real hypersurface of prescribed topology. The non-archimed
+ ean and tropical reformulation of this technique is the starting point for
+  our combinatorial description of real varieties in any codimension "close
+  to non-singular tropical limits". In my talk\, I will try to give an intr
+ oduction to these topics (and the non-archimedean geometry in the backgrou
+ nd). \n(joint work with Kris Shaw and Arthur Renaudineau)\n\nhttps://mat.u
+ ab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-5c7ba93c01a9185afb7b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260318T100012Z
+DTEND:20260318T110012Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Tate's theorem for the category
+  of affine schemes for semirings using kernels
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Tate's theorem for the category of affine schemes for semirings
+  using kernels\nXavier Xarles (UAB)\nSeminari: Geometria Tropical\nGrup de
+  Geometria Aritmètica\nApte per grau: No\n\nExplicaré com va la demostra
+ ció que els functors "espectre" i "funcions globals" son adjuncions entre
+  la categoria de semianells commutatius i la categoria d'espais localment 
+ semianellats durs (que definiré en detall\, tant la categoria com els fun
+ ctors). A més comentaré algunes conseqüències.  Això generalitza un r
+ esultat del Tate (vegeu el tag 01HX del stacks project). \n\nhttps://mat.u
+ ab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-7d7b3a7c54701c2f9fde@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260325T100044Z
+DTEND:20260325T110044Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Tate's theorem for the category
+  of affine schemes for semirings using kernels II
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Tate's theorem for the category of affine schemes for semirings
+  using kernels II\nXavier Xarles\nSeminari: Geometria Tropical\nGrup de Ge
+ ometria Aritmètica\nApte per grau: No\n\nSeguiré explicant com va la dem
+ ostració que els functors "espectre" i "funcions globals" son adjuncions 
+ entre la categoria de semianells commutatius i la categoria d'espais local
+ ment semianellats durs i comentaré algunes conseqüències. Això general
+ itza un resultat del Tate (vegeu el tag 01HX del stacks project).\n\nhttps
+ ://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f66da655f455c11afdcc@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260408T090000Z
+DTEND:20260408T100000Z
+SUMMARY:[Geometria Tropical] Joaquim Roé: Càlculs explícits en semianell
+ s
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Càlculs explícits en semianells\nJoaquim Roé (UAB)\nSeminari
+ : Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\n\n
+ El desenvolupament de la teoria d'esquemes sobre semianells ensopega amb a
+ lguns obstacles que la fan diferent de la teoria sobre els anells. La cons
+ trucció de contraexemples (i en alguns casos les demostracions de teoreme
+ s) requereixen poder manipular elements i ideals en semianells amb algunes
+  propietats "universals".\nL'objectiu d'aquesta sessió és presentar algu
+ ns recursos per abordar aquestes manipulacions\, en concret per comprendre
+  el feix estructural d'un espectre.\n\n\n\n\nhttps://mat.uab.cat/departame
+ nt/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-3c780520f1708f07c965@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260415T090000Z
+DTEND:20260415T100000Z
+SUMMARY:[Geometria Tropical] Joaquim Roé: Càlculs explícits en semianell
+ s II
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Càlculs explícits en semianells II\nJoaquim Roé (UAB)\nSemin
+ ari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: No\
+ n\n El desenvolupament de la teoria d'esquemes sobre semianells ensopega a
+ mb alguns obstacles que la fan diferent de la teoria sobre els anells. La 
+ construcció de contraexemples (i en alguns casos les demostracions de teo
+ remes) requereixen poder manipular elements i ideals en semianells amb alg
+ unes propietats "universals".\n\nL'objectiu d'aquesta sessió és presenta
+ r alguns recursos per abordar aquestes manipulacions\, en concret per comp
+ rendre el feix estructural d'un espectre.\n\nhttps://mat.uab.cat/departame
+ nt/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-3220f2a6806e74ab1479@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260928T130000Z
+DTEND:20260928T140000Z
+SUMMARY:[Geometria Tropical] Luqiao Xu: Hyper-Operations and the Field with
+  One Element
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Hyper-Operations and the Field with One Element\nLuqiao Xu (UAB
+ )\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per g
+ rau: No\n\nWe will explore the algebraic structures over the "field with o
+ ne element" in the sense of Connes and Consani\, where ordinary operations
+  become hyper-operations with multiple possible outcomes. We then discuss 
+ its geometric implications and formulate a base change mechanism from F1 t
+ o Z.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1c96fe7720c773fca9b6@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261019T130053Z
+DTEND:20261019T140053Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: Scheme theory from principal lo
+ calizations
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Scheme theory from principal localizations\nXavier Xarles (UAB)
+ \nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per gr
+ au: No\n\nI will explain how one can reconstruct all scheme theory for (se
+ mi)rings without topological spaces from general principles using just loc
+ alization at elements. \n\nhttps://mat.uab.cat/departament/uab/seminaris_n
+ ou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d93c6f90c9fdea1d932a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261026T140044Z
+DTEND:20261026T150044Z
+SUMMARY:[Geometria Tropical] Luqiao Xu: Coherent Plasmas and Algebraic Real
+ ization
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Coherent Plasmas and Algebraic Realization\nLuqiao Xu (UAB)\nSe
+ minari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau: 
+ No\n\nSegal's Γ-sets provide a natural framework for studying multivalued
+  additive structures. In this talk\, we introduce the algebraic structure 
+ of coherent plasmas\, which are pointed sets equipped with n-ary hyperoper
+ ations and compatible systems of partial sums. We then study the adjunctio
+ n between an algebraic realization functor from Γ-sets to coherent plasma
+ s\, and a nerve functor in the opposite direction. We also discuss finite-
+ arity truncations and a Segal-type condition.\n\n\nhttps://mat.uab.cat/dep
+ artament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-bcf3e3d25db34e47c41c@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261102T140000Z
+DTEND:20261102T150000Z
+SUMMARY:[Geometria Tropical] Marc Masdeu: The semiring of global sections i
+ s global
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The semiring of global sections is global\nMarc Masdeu (UAB)\nS
+ eminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per grau:
+  No\n\nDuring last year we studied the construction of the Sp(ectrum) of a
+  semiring A\, as a locally semiringed space $Sp(A) = (X\,\\mathcal{O}_X)$.
+  One may take the global sections $\\Gamma A=\\mathcal{O}_X(X)$ to recover
+  a semiring\, with a canonical map $\\iota \\colon A \\to \\Gamma A$. We s
+ ay that $A$ is global if $\\iota$ is an isomorphism (for example\, all rin
+ gs are global). In this talk I will do a nonempty subset of: (1) give exam
+ ples of global and non-global semirings\, (2) show that hard idempotent se
+ mirings are global\, and (3) prove that \\Gamma A is global for any semiri
+ ng A. (Disclaimer on use of AI: (3) and some examples in (1) are digestion
+ s of arguments found by Claude.)\n\nhttps://mat.uab.cat/departament/uab/se
+ minaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-8dc043c8f9ac0fe6b91d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261109T140010Z
+DTEND:20261109T150010Z
+SUMMARY:[Geometria Tropical] Marc Masdeu: The semiring of global sections i
+ s global II
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The semiring of global sections is global II\nMarc Masdeu (UAB)
+ \nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per gr
+ au: No\n\nDuring last year we studied the construction of the Sp(ectrum) o
+ f a semiring A\, as a locally semiringed space $Sp(A) = (X\,\\mathcal{O}_X
+ )$. One may take the global sections $\\Gamma A=\\mathcal{O}_X(X)$ to reco
+ ver a semiring\, with a canonical map $\\iota \\colon A \\to \\Gamma A$. W
+ e say that $A$ is global if $\\iota$ is an isomorphism (for example\, all 
+ rings are global). In this talk I will do a nonempty subset of: (1) give e
+ xamples of global and non-global semirings\, (2) show that hard idempotent
+  semirings are global\, and (3) prove that \\Gamma A is global for any sem
+ iring A. (Disclaimer on use of AI: (3) and some examples in (1) are digest
+ ions of arguments found by Claude.)\n\nhttps://mat.uab.cat/departament/uab
+ /seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1f0afc69552f4406b20d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261116T140043Z
+DTEND:20261116T150043Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: General scheme theory from basi
+ c principles
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:General scheme theory from basic principles\nXavier Xarles (UAB
+ )\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\nApte per g
+ rau: No\n\nI will explain ho to construct a scheme theory for any category
+  (say complete and finitely cocomplete) just fixing a class of epimorphism
+ s. In the case of closed symmetric monoidal categories\, I will explain ho
+ w to construct a natural one\, and how it is related to the well known sch
+ eme theory constructed by Töen and Vaquié  (Au-dessous de $Spec \\mathbb
+ {Z}$ ). I will explain when do you get just a trivial theory (in some sens
+ e I will explain). I plan to give some non-standard examples (if time perm
+ its). \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-423ccf38f63a00261c26@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261123T140020Z
+DTEND:20261123T150020Z
+SUMMARY:[Geometria Tropical] Xavier Xarles:  General scheme theory from bas
+ ic principles: Examples
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:General scheme theory from basic principles: Examples\nXavier X
+ arles (UAB)\nSeminari: Geometria Tropical\nGrup de Geometria Aritmètica\n
+ Apte per grau: No\n\nI will explain some examples of schemes constructed f
+ rom basic maps: in case of commutative (semi)rings\, general cases where y
+ ou get the same that in Töen-Vaquié theory\, Commutative Monoids\, $\\Ga
+ mma$-Monoids and other examples where all coverings are trivial\, frames a
+ nd topological spaces\, and the category of small categories. \n\nhttps://
+ mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a6ac6c78516611df20cf@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261214T140006Z
+DTEND:20261214T150006Z
+SUMMARY:[Geometria Tropical] Xavier Xarles: General scheme theory from basi
+ c principles: Working session
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:General scheme theory from basic principles: Working session\nX
+ avier Xarles (UAB)\nSeminari: Geometria Tropical\nGrup de Geometria Aritm
+ ètica\nApte per grau: No\n\nWe will work out more examples\, including th
+ e categorical contexts and some projective schemes.\n\nhttps://mat.uab.cat
+ /departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Tropical
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,654 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Sistemes Dinàmics
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-45cd0d76945dd3118ce4@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250127T140000Z
+DTEND:20250127T150000Z
+SUMMARY:[Sistemes Dinàmics] Otavio Henrique Perez: Limit cycles of canard 
+ type of non linear regularizations of piecewise smooth vector fields
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Limit cycles of canard type of non linear regularizations of pi
+ ecewise smooth vector fields\nOtavio Henrique Perez (Universidade de São 
+ Paulo)\nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics de la UAB
+ \nApte per grau: No\n\nLet $Z$ be a planar piecewise smooth vector field a
+ nd denote its switching boundary by $\\Sigma$. Suppose that $p\\in\\Sigma$
+  is a fold-fold singularity. We study limit cycles of nonlinear regulariza
+ tions of $Z$ around $p$ in the case in which $\\Sigma\\backslash\\{p\\}$ c
+ onsists of sewing points. We give a simple criterion for lower bounds and 
+ the existence of limit cycles of canard type\, expressed in terms of zeros
+  of slow divergence integral. Using the criterion\, we prove that it there
+  exist a quadratic regularization of non-smooth center such that\, for any
+  integer $k&gt0$\, it has at least $k$ hyperbolic limit cycles\, for a sui
+ tably chosen monotonic transition function $\\varphi_k:\\mathbb{R}\\righta
+ rrow\\mathbb{R}$ and $\\varepsilon &gt 0$ sufficiently small. We prove a s
+ imilar result concerning codimension 1 non-smooth focus II$_2$\, providing
+  more limit cycles than the known results concerning the Sotomayor--Teixei
+ ra regularization. This is a work in progress with Peter de Maesschalck (U
+ Hasselt) and Renato Huzak (UHasselt).\n\nhttps://mat.uab.cat/departament/u
+ ab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-3d4bd62c08265335ea98@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250210T140000Z
+DTEND:20250210T150000Z
+SUMMARY:[Sistemes Dinàmics] Jean-Marc Ginoux: Energy function of 2D \\&amp
+  3D dynamical systems
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Energy function of 2D \\&amp 3D dynamical systems\nJean-Marc Gi
+ noux (Université de Toulon)\nSeminari: Sistemes Dinàmics\nGrup de Sistem
+ es Dinàmics de la UAB\nApte per grau: No\n\nThe aim of this talk is to pr
+ ove that the jerk equation of three-dimensional autonomous dynamical syste
+ ms must be multiplied by the second time derivative of the state variable 
+ and not by the first like in dimension two. We then provide an interpretat
+ ion of the new term appearing in the energy function and called jerk energ
+ y. Two and three-dimensional Van der Pol models are then used to exemplify
+  these main results. Applications to Lorenz and Chua's models confirms the
+ ir validity. Then\, we will focus on the energy function of two and three-
+ dimensional coarse systems and prove that it can be directly deduced from 
+ the so-called flow curvature manifold.\n\nGinoux\, J.-M.\, Meucci\, R.\, L
+ libre\, J. \\&amp Sprott\, J.C. 2025\, « Energy function of 2D and 3D dyn
+ amical systems\,” Chaos\, Solitons \\&amp Fractals\,Vol. 150\, 115768.\n
+ \nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d6ff9cd3fcc76eef1127@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250210T144000Z
+DTEND:20250210T154000Z
+SUMMARY:[Sistemes Dinàmics] Jean-Marc Ginoux: History of special relativit
+ y theory: 120 years on
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:History of special relativity theory: 120 years on\nJean-Marc G
+ inoux (Université de Toulon)\nSeminari: Sistemes Dinàmics\nGrup de Siste
+ mes Dinàmics de la UAB\nApte per grau: No\n\nThe aim of this talk is to s
+ how that as early as may 1905 (before Einstein had published his famous ar
+ ticle) Henri Poincaré has already laid the foundations of the special rel
+ ativity theory. \n\nGinoux J.-M. 2024\, Poincaré\, Einstein and the Disco
+ very of Special Relativity An End to the Controversy\, Springer Internatio
+ nal Publishing AG. Préface d’Arthur I. Miller\, pp. 143.\n\nhttps://mat
+ .uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a17da24eaada80e4d4c2@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250217T140000Z
+DTEND:20250217T150000Z
+SUMMARY:[Sistemes Dinàmics] Luis Fernando Mello: The matching of two Marku
+ s-Yamabe crossing piecewise smooth systems in the plane
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:The matching of two Markus-Yamabe crossing piecewise smooth sys
+ tems in the plane\nLuis Fernando Mello (Universidade Federal de Itajubá)\
+ nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics de la UAB\nApte 
+ per grau: No\n\nA planar Markus-Yamabe vector field is a smooth vector fie
+ ld in the plane having only one equilibrium point and such that the spectr
+ um of its Jacobian matrix at any point is on the left of the imaginary axi
+ s in the complex plane. A vector field is globally asymptotically stable i
+ f it has a globally asymptotically stable equilibrium point p: all the orb
+ its tend to p in forward time. One of the great results of the Qualitative
+  Theory of Differential Equations establishes that a planar Markus-Yamabe 
+ vector field is globally asymptotically stable. We prove that planar cross
+ ing piecewise smooth vector fields defined in two zones formed by two Mark
+ us-Yamabe vector fields sharing the same equilibrium point located on the 
+ separation straight line are not necessarily globally asymptotically stabl
+ e. This is a study in collaboration with D.C. Braga\, F.S. Dias and J. Lli
+ bre.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-51be776bb958eca6cb8a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250224T140000Z
+DTEND:20250224T150000Z
+SUMMARY:[Sistemes Dinàmics] Douglas Duarte Novaes: Degenerate Parabolic-Pa
+ rabolic Singularities in Filippov Vector Fields: Lyapunov Coefficients and
+  the Generalized Pseudo-Hopf Bifurcation
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Degenerate Parabolic-Parabolic Singularities in Filippov Vector
+  Fields: Lyapunov Coefficients and the Generalized Pseudo-Hopf Bifurcation
+ \nDouglas Duarte Novaes (Universidade Estadual de Campinas)\nSeminari: Sis
+ temes Dinàmics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n
+ \nThe cyclicity problem consists in estimating the number of limit cycles 
+ emanating from monodromic singularities.  Traditionally\, this estimation 
+ relies on Lyapunov coefficients. However\, in nonsmooth systems\, besides 
+ the limit cycles bifurcating by varying the Lyapunov coefficients\, monodr
+ omic singularities on the switching curve can always be split apart yieldi
+ ng\, under suitable conditions\, a sliding region and an additional limit 
+ cycle surrounding it. This bifurcation phenomenon\, known as pseudo-Hopf b
+ ifurcation\, has enhanced lower-bound cyclicity estimations for monodromic
+  singularities in Filippov systems. Here\, we push beyond the pseudo-Hopf 
+ bifurcation\, demonstrating that the destruction of (2k) degenerate parabo
+ lic-parabolic singularities yields at least k limit cycles surrounding sli
+ ding segments.\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-23b16072afef069c4837@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250303T140000Z
+DTEND:20250303T150000Z
+SUMMARY:[Sistemes Dinàmics] Gabriel Rondon: On limit cycles in regularized
+  Filippov systems bifurcating from homoclinic-like connections to regular-
+ tangential singularities
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:On limit cycles in regularized Filippov systems bifurcating fro
+ m homoclinic-like connections to regular-tangential singularities\nGabriel
+  Rondon (Universitat Autònoma de Barcelona)\nSeminari: Sistemes Dinàmics
+ \nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nIn this work\
+ , we are concerned with the smoothing of Filippov systems around homoclini
+ c-like connections to regular-tangential singularities. We provide conditi
+ ons to guarantee the existence of limit cycles bifurcating from such conne
+ ctions. Additional conditions are also provided to ensure the stability an
+ d uniqueness of these limit cycles. All the proofs are based on the constr
+ uction of the first return map of the regularized Filippov system around h
+ omoclinic-like connections. This map is obtained by using a recent charact
+ erization of the local behavior of the regularized Filippov system around 
+ regular-tangential singularities. Fixed point theorems and Poincaré–Ben
+ dixson arguments are also employed.\n\nhttps://mat.uab.cat/departament/uab
+ /seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0d9bc030524da9012057@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250310T140000Z
+DTEND:20250310T150000Z
+SUMMARY:[Sistemes Dinàmics] Daniel Cao: Jack of some trades\, master of no
+ ne. Some open problems.
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Jack of some trades\, master of none. Some open problems.\nDani
+ el Cao (Universidade de Santiago de Compostela)\nSeminari: Sistemes Dinàm
+ ics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nIn this ta
+ lk\, I will present my brief scientific trajectory\, entirely framed withi
+ n the past ten years. To do so\, I will highlight some of the contribution
+ s I have made during this time\, as well as the mathematical techniques I 
+ have employed. In particular\, I will mention various open mathematical pr
+ oblems that I have encountered and consider interesting. To facilitate the
+  flow of the talk\, the presentation of the more technical aspects will be
+  kept self-contained and concise.\nSome of the topics I will address in th
+ e talk include: the fundamental theorem of algebra in quaternions\, variou
+ s issues related to fractional calculus\, sufficiency criteria for a given
+  function to define a distance\, Borwein integrals\, an elementary (failed
+ ) proof of Picard’s theorem\, and another unfinished one...\n\nhttps://m
+ at.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-adec96e8b89c4241e7db@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250317T140000Z
+DTEND:20250317T150000Z
+SUMMARY:[Sistemes Dinàmics] Sebastian Buedo: The influence of discrete-tim
+ e dynamics in the study of delay differential equations
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:The influence of discrete-time dynamics in the study of delay d
+ ifferential equations\nSebastian Buedo (Universidade de Santiago de Compos
+ tela)\nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics de la UAB\
+ nApte per grau: No\n\nWhen it comes to modeling natural phenomena whose re
+ lated magnitudes evolve according to certain past states\, a system of sca
+ lar ordinary differential equations might not be an appropriate tool. Inst
+ ead\, delay differential equations (DDEs) constitute an adequate framework
+  in order to tackle such a task. Qualitatively speaking\, one key property
+  of DDEs is that the nature of their underlying phase space is infinite-di
+ mensional and thus highly complicated behaviour may appear. Nevertheless\,
+  there exists a family of DDEs such that the asymptotic properties of thei
+ r solutions can be studied via one-dimensional difference equations. Indee
+ d\, this is the case of  $x'(t)=-x(t)+f(x(t-\\tau))\,$ given by certain fu
+ nction $f$ and $\\tau&gt0$\, an equation related to the dynamics of produc
+ tion and destruction (as stated by U. an der Heiden and M.C. Mackey)\, whi
+ ch can be studied through\, e.g.\, $x_{n+1}=f(x_n).$\n\nIn this talk\, I w
+ ill introduce DDEs\, explain some of their basic properties and then discu
+ ss how the above-mentioned family can be studied through discrete-time dyn
+ amics. Finally\, I will share with the audience which are those problems a
+ nd questions that somehow stem from the former ideas and that partially fo
+ stered my research visit at UAB. In particular\, I will explain some lines
+  I have been working in with my colleague D. Cao Labora.\n\nhttps://mat.ua
+ b.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-df17c068b88923dcb295@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250324T140000Z
+DTEND:20250324T150000Z
+SUMMARY:[Sistemes Dinàmics] Joan C. Artés: Codimension in planar polynomi
+ al differential systems
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Codimension in planar polynomial differential systems\nJoan C. 
+ Artés (Universitat Autònoma de Barcelona)\nSeminari: Sistemes Dinàmics\
+ nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nIn this work w
+ e are concerned with the concept of  codimension for planar polynomial vec
+ tor fields. This notion occurs in various articles applied to specific cas
+ es such as for example a cusp singularity of codimension 2 or a codimensio
+ n 1 homoclinic loop of a saddle point with non-zero trace. We needed a rig
+ orous\, general definition that could be used efficiently not just for sma
+ ll codimensions as it usually occurs in the literature. For global problem
+ s such as the topological classification problem of planar quadratic vecto
+ r fields modulo limit cycles we need to deal with higher codimensions and 
+  handling higher codimensions becomes quite challenging as  the number of 
+ possibilities increases.  We extend Sotomayor's definition  based on the t
+ opological  equivalence relation\, allowing other equivalence relations su
+ ch as for example the geometric one. We need to apply it  for more general
+  objects than singularilies or homoclinic loops\, as global configurations
+  of singular points\,  more general graphics and even phase portraits. Fin
+ ally we  apply our extended definition of codimension to assign a specific
+  codimension to all 207 global topological configurations of singularities
+  of quadratic differential systems excepting those with centers.\n\n\n\nht
+ tps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-7891385c93ede84dbf1b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250331T130000Z
+DTEND:20250331T140000Z
+SUMMARY:[Sistemes Dinàmics] Daniel Pérez Palau: Predating in metapopulati
+ ons: when $1+1\\neq 2$ and other counterintuitivities.
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Predating in metapopulations: when $1+1\\neq 2$ and other count
+ erintuitivities.\nDaniel Pérez Palau (Universitat Politècnica de Catalun
+ ya)\nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics de la UAB\nA
+ pte per grau: No\n\nPopulation models have claimed the attention of resear
+ chers on dynamical systems from the beginning of the discipline. During th
+ e last years\, coupled logistic equations have been used to model the grow
+ th of a single species that lives in different (but connected) environment
+ s (or patches). In population dynamics it is also typical to study predato
+ r-prey models in which both species interact between each other. In this t
+ alk we will revisit classical results obtained in both models with and wit
+ hout predators. Then we will keep exploring these systems. We will encount
+ er some situations that will defy our initial intuition in the topic.\n\nh
+ ttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1090d3e44fe38b4c088f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250519T130000Z
+DTEND:20250519T140000Z
+SUMMARY:[Sistemes Dinàmics] Miquel Barcelona: Systematic Approaches to the
+  Computation of Heteroclinic Connections between the Center Manifolds of t
+ he Collinear Libration Points in the Restricted Three-Body Problem
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Systematic Approaches to the Computation of Heteroclinic Connec
+ tions between the Center Manifolds of the Collinear Libration Points in th
+ e Restricted Three-Body Problem\nMiquel Barcelona (Universitat Autònoma d
+ e Barcelona)\nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics de 
+ la UAB\nApte per grau: No\n\nWe present a systematic methodlogy fot comput
+ ing heteroclinic connections between invariant tori in Hamiltonian systems
+ \, using the parameterization method for the computation of invariant mani
+ folds of fixed points. A novel parameterization style is introduced that u
+ ncouples the hyperbolic part from the central one in the system of reduced
+  equations\, endowing the parameter space with a fibered structure.\n \nTh
+ is approach is applied to the spatial\, circular\, Restricted Three Body P
+ roblem (RTBP) to compute approximations of heteroclinic orbits connecting 
+ invariant tori aroud the collinear libration points. These approximations 
+ are then refined using a Newton-like iterative scheme. In particular\, we 
+ compute the complete set of heteroclinic connections between isoenergetic 
+ slices of the center manifolds of L2 and L1\, selecting orbits with the mi
+ nimal number of revolutions around the secondary primary for representativ
+ e energy levels.\n\nWhen intersected with a surface of section\, these con
+ nections are found to be topologically two-spheres. We further examine the
+  accessibility of these spheres from the invariant tori of the center mani
+ folds at both libration points. Our results include a detailed analysis of
+  the connectivity between individual tori and the construction of global c
+ onnection diagrams within the isoenergetic slices of the center manifolds.
+ \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-3cef963df69ad4c9e13a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250526T130000Z
+DTEND:20250526T140000Z
+SUMMARY:[Sistemes Dinàmics] Miguel Garrido: Parabolic saddles and Newhouse
+  domains in Celestial Mechanics
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Parabolic saddles and Newhouse domains in Celestial Mechanics\n
+ Miguel Garrido (Universitat Autònoma de Barcelona)\nSeminari: Sistemes Di
+ nàmics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nConsid
+ er a one-parameter family of smooth surface diffeomorphisms unfolding a qu
+ adratic homoclinic tangency to a hyperbolic fixed point. It is a classical
+  result that in this unfolding there exists a Newhouse domain\, i.e. an op
+ en set of parameters for which the corresponding diffeomorphisms exhibit p
+ ersistent homoclinic tangencies.\n\nWe prove that\, for an area preserving
+  map coming from a particular model in Celestial Mechanics\, there exists 
+ a degenerate parabolic saddle with a quadratic homoclinic tangency which u
+ nfolds generically as we move the masses of the bodies. Moreover\, and des
+ pite the fact that the C^1 Lambda lemma does not hold for this parabolic s
+ addle\, we show that the dynamics at the unfolding of the tangency can be 
+ renormalized to the Hénon map. This enables recovering the classical resu
+ lts in this degenerate setting.\n \nThis is joint work with Pau Martín an
+ d Jaime Paradela.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f6a86ac18caa29f4218d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250602T130000Z
+DTEND:20250602T140000Z
+SUMMARY:[Sistemes Dinàmics] J. Tomás Lázaro: An epidemiological-like mod
+ el for a defective-helper virus infection
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:An epidemiological-like model for a defective-helper virus infe
+ ction\nJ. Tomás Lázaro (Universitat Politècnica de Catalunya)\nSeminari
+ : Sistemes Dinàmics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau:
+  No\n\nLiving organisms develop an army of methods to recognise and counte
+ rattack strange invaders. Among them\, viruses are remarkably resilient an
+ d capable to survive in hostile immune environments.  Indeed\, evolution h
+ as provided them with the ability of replicating at high titers to spread 
+ and escape from these measures. Unavoidable by-products of replications at
+  such high rate are the so-called "defective viral genomes" (DVGs)\, trunc
+ ated forms of the (wild-type\, wt) viral genome. The lack of essential gen
+ es makes them unable to replicate by themselves. However\, some types of D
+ VGs exhibit normal structural proteins and can replicate in the presence o
+ f the (helper wt) virus. They are called\, in such case\, "defective inter
+ fering particles" (DIs)\, since they become effective competitors of the w
+ t-virus. They are natural modulators for the wt virus replication.\n\nIn t
+ his talk\, based on the paper (Applied Mathematical Modelling\, vol 137\, 
+ part A\, 2025\, 115673 https://doi.org/10.1016/j.apm.2024.115673 ) we will
+  present an epidemiological-like model specifically designed to study the 
+ dynamics of the betacoronavirus HCoV-OC43 in cell culture experiments carr
+ ied out by J. Hillung (2024\, I2Sysbio UV-CSIC). The analyses is done in t
+ erms of dynamical systems skills. In particular\,\nseveral scenarios of mu
+ ltistability are identified and parameter regions where "self-curing" (inf
+ ection-free) (Kirkwood\, C.R.M. Bangham\, 1994) is achieved are determined
+ . Sensitivity analysis to some relevant parameters and a final fitting to 
+ the data will be presented\, joint to a discussion regarding experimental\
+ ndata strengths and weaknesses.\n\nThis is a joint work with Santiago Elen
+ a\, Juan Carlos Muñoz\, Maria José Olmo\, Julia Hillung (I2sysbio UV-CSI
+ C) and Josep Sardanyés (CRM).\n\nhttps://mat.uab.cat/departament/uab/semi
+ naris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ea8ba3007b50ec413257@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251013T130028Z
+DTEND:20251013T140028Z
+SUMMARY:[Sistemes Dinàmics] Claudio Aguinaldo Buzzi: The $\\lambda$-Lemma 
+ for Homoclinic Tangles of Piecewise Smooth Vector Fields
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:The $\\lambda$-Lemma for Homoclinic Tangles of Piecewise Smooth
+  Vector Fields\nClaudio Aguinaldo Buzzi (Universidade Estadual Paulista\, 
+ Brazil)\nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics de la UA
+ B\nApte per grau: No\n\nIn this talk we will provide extensions of the $\\
+ lambda$-Lemma (also known as Inclination Lemma) for piecewise smooth vecto
+ r fields and maps. In order to achieve our main result\, we investigate th
+ e regularity of time-$T$-maps of piecewise smooth vector fields defined at
+  crossing orbits. We prove that these maps are homeomorphisms and also pie
+ cewise smooth diffeomorphisms.\n\n\nhttps://mat.uab.cat/departament/uab/se
+ minaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-12e8c756f68ecf2683c2@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251027T140016Z
+DTEND:20251027T150016Z
+SUMMARY:[Sistemes Dinàmics] Luis Fernando Mello: A sufficient condition in
+  order that the real Jacobian conjecture in the plane holds.
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:A sufficient condition in order that the real Jacobian conjectu
+ re in the plane holds.\nLuis Fernando Mello (Universidade Federal de Itaju
+ bá\, Brazil)\nSeminari: Sistemes Dinàmics\nGrup de Topologia Algebràica
+ \nApte per grau: No\n\nLet $F$ be a polynomial map from the real plane to 
+ the real plane with a non-zero Jacobian determinant at any point of the re
+ al plane. I will review some sufficient conditions for the injectivity of 
+ the map $F$ and\, therefore\, the validity of the (strong) real Jacobian c
+ onjecture. Using tools of the qualitative theory of the differential equat
+ ions in the plane\, I will present a new and simple sufficient condition f
+ or the injectivity of $F$. This study was carried out in collaboration wit
+ h M. Domingues and J. Llibre.\n\nhttps://mat.uab.cat/departament/uab/semin
+ aris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-90f6b45cbe7e361ddda7@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251103T140002Z
+DTEND:20251103T150002Z
+SUMMARY:[Sistemes Dinàmics] Cristina Bujac: Classification of quadratic di
+ fferential systems with two invariant conics: parabola and ellipse
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Classification of quadratic differential systems with two invar
+ iant conics: parabola and ellipse\nCristina Bujac (State University of Mol
+ dova\, Moldova)\nSeminari: Sistemes Dinàmics\nGrup de Sistemes Dinàmics 
+ de la UAB\nApte per grau: No\n\nWe consider the family QS of quadratic pol
+ ynomial differential systems. According to Darboux's theory of integrabili
+ ty\, the existence of invariant algebraic curves for a polynomial differen
+ tial system aids in determining a first integral of the system. Systematic
+  studies of quadratic differential systems with invariant conics began tow
+ ard the end of the 20th century and the beginning of the 21st century. How
+ ever\, it is only in the past 15 years\, with the application of the theor
+ y of algebraic invariants for polynomial differential equations (developed
+  by Sibirschi)\, that some global classifications of systems in QS possess
+ ing invariant conics have been established. Each of these classifications 
+ addresses a subfamily of QS systems\, which each possess either at least o
+ ne invariant hyperbola\, parabola\, or ellipse.\n\nIn this work\, we focus
+  on the class of quadratic systems that possess at least one invariant par
+ abola and at least one invariant ellipse (denoted as QSPE). We provide nec
+ essary and sufficient affine invariant conditions for a system to belong t
+ o QSPE and classify this family according to the configurations of invaria
+ nt parabolas\, ellipses\, and lines that these systems can possess.\n\nhtt
+ ps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-90ce4ab5e90a74e6182f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251117T140029Z
+DTEND:20251117T150029Z
+SUMMARY:[Sistemes Dinàmics] Claudio Vidal: Stability of equilibrium soluti
+ ons in periodic Hamiltonian Systems
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Stability of equilibrium solutions in periodic Hamiltonian Syst
+ ems\nClaudio Vidal (Universidad del Bío-Bío\, Chile)\nSeminari: Sistemes
+  Dinàmics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nIn 
+ this talk we will show some results existing in the literature for two deg
+ rees of freedom. After that\, we will show some recent partial results.\n\
+ n(This talk will be given in Spanish.)\n\n\nhttps://mat.uab.cat/departamen
+ t/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ddb4d2d3adf1ecb07f9d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260907T130000Z
+DTEND:20260907T140000Z
+SUMMARY:[Sistemes Dinàmics] Jean-Marc Ginoux: From Generalized Controlled 
+ Nonlinear Oscillators to Lorenz-like Systems
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:From Generalized Controlled Nonlinear Oscillators to Lorenz-lik
+ e Systems\nJean-Marc Ginoux (Université de Toulon)\nSeminari: Sistemes Di
+ nàmics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nDamped
+  and driven oscillators are generally modeled with a nonautonomous second-
+ order nonlinear ordinary differential equation including a sinusoidal driv
+ ing forcing term\, such as the forced Duffing equation and the forced Holm
+ es-Rand equation. These equations have been extensively studied during the
+  last century and the last two decades. In the early 1990s\, Abarbanel\, R
+ abinovich and Sushchik proposed replacing the sinusoidal forcing term with
+  a "force controlled by the movements of the oscillator itself"\, i.e. by 
+ the product of two variables: the first being the solution of the oscillat
+ or itself\, while the second is the solution of a first-order nonlinear or
+ dinary differential equation. They referred to the resulting autonomous dy
+ namical system of two coupled nonlinear ordinary differential equations as
+  a "controlled nonlinear oscillator". To that end\, they introduced a chan
+ ge of variables and parameters to transform the "controlled nonlinear osci
+ llator" that corresponds to a particular case of the forced Duffing equati
+ on into the Lorenz system. The aim of this work is to show that their idea
+  can be further generalized and applied to many other dynamical systems\, 
+ including the forced Holmes-Rand equation\, Chua's cubic circuit\, Chen's 
+ system and the forced Helmholtz oscillator. It is proved that a certain cl
+ ass of three-dimensional dynamical systems can be rewritten into the form 
+ of "generalized controlled nonlinear oscillators"\, which can then be tran
+ sformed into various Lorenz-like systems. Such a transformation could be v
+ ery useful for the study of intermittent chaos.\n\nhttps://mat.uab.cat/dep
+ artament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-77b61da39aff83462633@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260914T130000Z
+DTEND:20260914T140000Z
+SUMMARY:[Sistemes Dinàmics] Hans-Christian von Bothmer: The geography of i
+ ntegral curves in plane quadratic systems
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:The geography of integral curves in plane quadratic systems\nHa
+ ns-Christian von Bothmer (Hamburg University)\nSeminari: Sistemes Dinàmic
+ s\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nWe picture t
+ he space of all plane quadratic systems and all cofactors as an ocean and 
+ those that admit an algebraic integral curve as dry land. To get some idea
+  about the geography of this land we use 3 approaches: (1) A random search
+  over a finite field. This gives an heuristic overview. (2) Constructing s
+ ystems in char 0 from singular curves using classification results from al
+ gebraic geometry and singularity theory and the solution of the inverse pr
+ oblem. This confirms the large features of the heuristic map. (3) For the 
+ smallest isolated islands of the map (those where neither the system nor t
+ he cofactor nor the curve nor a combination of them can be deformed non-tr
+ ivially) we sample all systems of a particular normalization over a finite
+  field and lift the solutions to normalized systems with rational coeffici
+ ents using Hensel lifting (if possible). This yields several 100 systems o
+ ver $Q$ each of which has a completely different geometry. Among them we r
+ ediscover Colin Christopher's famous system with a degree 12 curve. This i
+ s a work in progress\, in particular we have run the experiments only up t
+ o degree 12 (characteristic 13) and even the data of these runs has not be
+ en completely analysed in all details.\n\nhttps://mat.uab.cat/departament/
+ uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-36ad2e0e63103a9f7dd0@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260921T130000Z
+DTEND:20260921T140000Z
+SUMMARY:[Sistemes Dinàmics] Paulo Santana: Hopf-like bifurcation: hysteres
+ is and time-delay
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Hopf-like bifurcation: hysteresis and time-delay\nPaulo Santana
+  (Universidade Estadual Paulista\, Brazil)\nSeminari: Sistemes Dinàmics\n
+ Grup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nWe investigate 
+ planar piecewise-analytic vector fields\, focusing on the merged focus and
+  other monodromic tangential singularities when hysteresis or time-delay i
+ s incorporated into the switching condition. If the singularity is an asym
+ ptotically stable solution of the system with an instantaneous switch\, th
+ en the introduction of hysteresis or time-delay causes an attracting limit
+  cycle to be formed locally. We derive asymptotic expressions for the size
+  and period of the limit cycle\, allowing any degrees of tangency and any 
+ order for the smallest non-zero Lyapunov coefficient. We find that the gro
+ wth rate of the limit cycle differs for hysteresis and time-delay\, and di
+ ffers to that of the related pseudo-Hopf bifurcation. Joint work with Doug
+ las Novaes and David Simpson.\n\nhttps://mat.uab.cat/departament/uab/semin
+ aris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-df0f17391aeadd8ae12c@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261102T140000Z
+DTEND:20261102T150000Z
+SUMMARY:[Sistemes Dinàmics] Victor F. Sirvent: Homological data on the per
+ iodic structure of self-maps on wedge sums
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Homological data on the periodic structure of self-maps on wedg
+ e sums\nVictor F. Sirvent (UCN\, Antofagasta\, Chile)\nSeminari: Sistemes 
+ Dinàmics\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nThe 
+ Lefschetz fixed point theory and its generalizations are important tools i
+ n the study of the periodic structure of self-maps on spaces with ice stru
+ cture\, e.g. compact polyhedra. In this talk we use this approach to study
+  the set of periods for continuous self-maps on a wedge sum of topological
+  manifolds\, which exhibits a particular combinatorial structure. We expli
+ citly compute the Lefschetz numbers\, the Dold coefficients and consider t
+ he corresponding set of algebraic periods. Moreover\, we study the special
+  case of maps on a wedge sum of tori\, and highlight the homological obstr
+ uctions that arise in defining these maps. We present a characterization o
+ f all the possible continuous maps (up to homology) on the wedge sum of to
+ ri.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a70c22489bcbea84abb0@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261109T140003Z
+DTEND:20261109T150003Z
+SUMMARY:[Sistemes Dinàmics] Bruno R. de Freitas: Limit Cycles in Kummer Li
+ nes
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Limit Cycles in Kummer Lines\nBruno R. de Freitas (IME-UFG\, Un
+ iversidade Federal de Goiás\, Brazil)\nSeminari: Sistemes Dinàmics\nGrup
+  de Sistemes Dinàmics de la UAB\nApte per grau: No\n\n Kummer lines exten
+ d the classical notion of lines of curvature to the geometry of line congr
+ uences. Their defining directions are governed by binary differential equa
+ tions\, providing a natural connection between differential geometry and d
+ ynamical systems. In this talk\, we introduce the geometric meaning of Kum
+ mer lines\, their associated fundamental forms\, and their relationship wi
+ th classical curvature lines. We also explain how the Lie–Cartan lifting
+  translates the study of these equations into the analysis of a vector fie
+ ld. Our main focus is the emergence of limit cycles from families of perio
+ dic leaves on the sphere and the Clifford torus. Using first- and second-o
+ rder averaging\, we relate the existence and hyperbolicity of these cycles
+  to simple zeros of averaged displacement functions. We consider perturbat
+ ions of both the underlying surface and the director field\, obtaining a h
+ yperbolic equatorial cycle on the sphere and arbitrarily many hyperbolic c
+ ycles on suitable deformations of the Clifford torus.\n\nhttps://mat.uab.c
+ at/departament/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-890f79ff43ac680f7629@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261123T140000Z
+DTEND:20261123T150000Z
+SUMMARY:[Sistemes Dinàmics] Armengol Gasull: Many simple planar systems ha
+ ve limit cycles 
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Many simple planar systems have limit cycles \nArmengol Gasull 
+ (Universitat Autònoma de Barcelona\, Spain) \nSeminari: Sistemes Dinàmic
+ s\nGrup de Sistemes Dinàmics de la UAB\nApte per grau: No\n\nWe show that
+  limit cycles are common among planar polynomial differential systems cons
+ isting of four monomials\, two in each component of the associated vector 
+ field.  More precisely\, we associate with each system a vector in $N^8$ r
+ ecording  the exponents of x and y in its four monomials\, independently o
+ f their real coefficients.  We prove that the asymptotic density of expone
+ nt vectors corresponding to systems possessing at least one limit cycle is
+  at least 1/4.  We also establish lower bounds of 15/256 and 1/512 for the
+  corresponding asymptotic densities of systems possessing at least two and
+  at least four limit cycles\, respectively.\n\nhttps://mat.uab.cat/departa
+ ment/uab/seminaris_nou.php
+CATEGORIES:Sistemes Dinàmics
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

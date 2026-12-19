@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Teoria de Nombres
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-ae4214e44e2db33a4d5a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250425T123000Z
+DTEND:20250425T133000Z
+SUMMARY:[Teoria de Nombres] Daniel Barrera: On the 2-Selmer group of hypere
+ lliptic curves (I)
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:On the 2-Selmer group of hyperelliptic curves (I)\nDaniel Barre
+ ra (Universidad de Santiago de Chile)\nSeminari: Teoria de Nombres\nGrup d
+ e Geometria Aritmètica\nApte per grau: Sí\n\nIn these talks\, we are int
+ erested in studying the 2-Selmer group of hyperelliptic curves defined ove
+ r number fields. More precisely\, we prove upper and lower bounds on the s
+ ize of this group in terms of a class group of an algebra associated with 
+ the curve. If time permits\, we will provide applications to families of c
+ urves.\n\nWe will begin with motivations and general definitions. Joint wo
+ rk with Ariel Pacetti and Gonzalo Tornaría.\n\nhttps://mat.uab.cat/depart
+ ament/uab/seminaris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f46f4c9c677eb73e2421@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250430T123000Z
+DTEND:20250430T133000Z
+SUMMARY:[Teoria de Nombres] Daniel Barrera: On the 2-Selmer group of hypere
+ lliptic curves (II)
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:On the 2-Selmer group of hyperelliptic curves (II)\nDaniel Barr
+ era (Universidad de Santiago de Chile)\nSeminari: Teoria de Nombres\nGrup 
+ de Geometria Aritmètica\nApte per grau: Sí\n\nIn these talks\, we are in
+ terested in studying the 2-Selmer group of hyperelliptic curves defined ov
+ er number fields. More precisely\, we prove upper and lower bounds on the 
+ size of this group in terms of a class group of an algebra associated with
+  the curve. If time permits\, we will provide applications to families of 
+ curves.\n\nWe will begin with motivations and general definitions. Joint w
+ ork with Ariel Pacetti and Gonzalo Tornaría.\n\nhttps://mat.uab.cat/depar
+ tament/uab/seminaris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ea6beabbaad65abeeeef@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251107T083000Z
+DTEND:20251107T093000Z
+SUMMARY:[Teoria de Nombres] Sarah Arpin: Generalized class groups acting on
+  oriented elliptic curves with level structure
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Generalized class groups acting on oriented elliptic curves wit
+ h level structure\nSarah Arpin (Virginia Tech)\nSeminari: Teoria de Nombre
+ s\nGrup de Geometria Aritmètica\nApte per grau: No\n\nCertain isogeny-bas
+ ed cryptographic protocols rely on a class group action. We study a large 
+ family of generalized class groups of imaginary quadratic orders . We prov
+ e that they act freely and (essentially) transitively on the set of primit
+ ively O-oriented elliptic curves over a field k equipped with appropriate 
+ level structure. This extends\, in several ways\, a recent observation due
+  to Galbraith\, Perrin\, and Voloch for the ray class group. We show that 
+ this leads to a reinterpretation of the action of the class group of a sub
+ order O’ of O on the set of O’-oriented elliptic curves and discuss se
+ veral other examples. This is joint work with W. Castryck\, J. Komada Erik
+ sen\, G. Lorenzon\, and F. Vercauteren\, with ongoing follow-up work joint
+  with J. Macula and E. Orvis.\n\nhttps://mat.uab.cat/departament/uab/semin
+ aris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-43842ccd518e3eca4cb8@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251114T083000Z
+DTEND:20251114T093000Z
+SUMMARY:[Teoria de Nombres] Tarun Dalal: Automorphism of quotient modular c
+ urves
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Automorphism of quotient modular curves\nTarun Dalal (Beijing I
+ nstitute of Mathematical Sciences)\nSeminari: Teoria de Nombres\nGrup de G
+ eometria Aritmètica\nApte per grau: No\n\nThe automorphism group of a mod
+ ular curve plays an important role in studying the points on the curve. In
+  this talk\, I will briefly discuss the methods for computing the full aut
+ omorphism groups of modular curves and quotients of modular curves.\n\n\nh
+ ttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b2c6ceb22566b035ffcf@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251121T083009Z
+DTEND:20251121T093009Z
+SUMMARY:[Teoria de Nombres] Maarten Derickx: Semi stable models of $X_0(N)^
+ *$ and applications to quadratic chabauty.
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Semi stable models of $X_0(N)^*$ and applications to quadratic 
+ chabauty.\nMaarten Derickx (Univ. of Zagreb)\nSeminari: Teoria de Nombres\
+ nGrup de Geometria Aritmètica\nApte per grau: No\n\nAbstract: In this tal
+ k I will describe how one can describe the semi stable model of $X_0(N)^*$
+  for squarfree $N$. As it turns out the number of components of $X_0(N)^*$
+  at the primes of bad reduction can be described using optimal embeddings 
+ of quadratic orders of quaternion algebras. This allows us to count the nu
+ mber of components of the special fibers of $X_0(N)^*$ in terms of class n
+ umbers. The bounds on the number of components we get in this way allow us
+  to show the genus of $X_0(N)^*$ grows asymptotically much faster than the
+  number of components. This has applications to quadratic chabauty as this
+  implies that one can arrange the height contribution of the bad primes to
+  be 0\, which greatly simplifies the quadratic chabauty computations.\nAs 
+ an application we show how our techniques can be used to find all the rati
+ onal points on $X_0(N)^*$ for some values of $N$.\n\nThis is joint work wi
+ th Nikola Adzaga and Timo Keller.\n\n\n\nhttps://mat.uab.cat/departament/u
+ ab/seminaris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-60d22da82f5980f27dbc@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251128T081500Z
+DTEND:20251128T091500Z
+SUMMARY:[Teoria de Nombres] Petar Orlic: Tetragonal quotients of $X_0(N)$
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Tetragonal quotients of $X_0(N)$\nPetar Orlic (Univ. Zagreb)\nS
+ eminari: Teoria de Nombres\nGrup de Geometria Aritmètica\nApte per grau: 
+ No\n\nLet $N$ be a positive integer. For every $d | N$ such that $(d\,N/d)
+ =1$ there exists an Atkin-Lehner involution $w_d$ of the modular curve $X_
+ 0(N)$. In this talk I will present the methods used to determine all tetra
+ gonal quotients of $X_0(N)$. \n\nhttps://mat.uab.cat/departament/uab/semin
+ aris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-5ec83b1e428b82495ed9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260422T090000Z
+DTEND:20260422T100000Z
+SUMMARY:[Teoria de Nombres] Jordi Pujolàs Boix: Sobre endomorfismes twisti
+ ng de corbes el.líptiques supersingulars
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Sobre endomorfismes twisting de corbes el.líptiques supersingu
+ lars\nJordi Pujolàs Boix (UDL)\nSeminari: Teoria de Nombres\nGrup de Geom
+ etria Aritmètica\nApte per grau: No\n\nQuan $p$ és 3 mod 4\, les corbes 
+ d'invariant $j =1728$  tenen un automorfisme que anticommuta amb l'endomor
+ fisme de Frobenius. Entre les dues classes de $F_p$-isomorfia de corbes am
+ b j=1728 hi ha una 2-isogènia definida sobre $F_p$. En aquesta xerrada ve
+ urem que aquestes propietats estan relacionades i es donen en altres corbe
+ s supersingulars  d'invariant $ j$ diferent de 1728. Aquest fet ens permet
+  de donar un algoritme per trobar  isogènies $F_p$-racionals de grau $l\\
+ ge 3$ (diferent de p) entre una corba i un seu twist quadràtic\, i per ta
+ nt altres exemples de corbes amb  endomorfismes twisting. Saber trobar aqu
+ ests endomorfismes té implicacions en l'estructura dels grafs d'isogènie
+ s\, i per tant en la seguretat dels protocols criptogràfics que s'hi fona
+ menten.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria de Nombres
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

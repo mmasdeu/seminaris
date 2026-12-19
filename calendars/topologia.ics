@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Topologia
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-3848ef345dd5267ff303@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250217T110000Z
+DTEND:20250217T120000Z
+SUMMARY:[Topologia] Ran Levi: Foundations of Differential Calculus for modu
+ les over small categories
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Foundations of Differential Calculus for modules over small cat
+ egories\nRan Levi (University of Aberdeen)\nSeminari: Topologia\nGrup de T
+ opologia Algebràica\nApte per grau: No\n\nLet $𝑘$ be a field and let $
+ \\mathcal C$ be a small category. A $𝑘$-linear representation of  $\\ma
+ thcal C$\, or a $k\\mathcal C$-module\, is a functor from  $\\mathcal C$ t
+ o the category of finite dimensional vector spaces over $k$. Unsurprisingl
+ y\, it turns out that when the category  $\\mathcal C$ is more general tha
+ n a linear order\, then its representation type is generally infinite and 
+ in most cases wild. Hence the task of understanding such representations i
+ n terms of their indecomposable factors becomes difficult at best\, and im
+ possible in general. In a joint project with Jacek Brodzki and Henri Rihii
+ maki we proposed a new set of ideas designed to enable studying modules lo
+ cally. Specifically\, inspired by work in discrete calculus on graphs\, we
+  set the foundations for a calculus type analysis of  $k\\mathcal C$-modul
+ es\, under some restrictions on the category  $\\mathcal C$. In this talk 
+ I will review the basics of the theory and describe some more recent advan
+ ces. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4a908c22cbdf4fbf248a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250217T110000Z
+DTEND:20250217T120000Z
+SUMMARY:[Topologia] Ran Levi: Foundations of Differential Calculus for modu
+ les over small categories 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Foundations of Differential Calculus for modules over small cat
+ egories \nRan Levi (University of Aberdeen)\nSeminari: Topologia\nGrup de 
+ Topologia Algebràica\nApte per grau: No\n\nLet $k$ be a field and let  $\
+ \mathcal{C}$ be a small category. A $𝑘$-linear representation of  $\\ma
+ thcal{C}$\, or a  $k\\mathcal{C}$-module\, is a functor from  $\\mathcal{C
+ }$ to the category of finite dimensional vector spaces over  $k$ . Unsurpr
+ isingly\, it turns out that when the category  $\\mathcal{C}$ is more gene
+ ral than a linear order\, then its representation type is generally infini
+ te and in most cases wild. Hence the task of understanding such representa
+ tions in terms of their indecomposable factors becomes difficult at best\,
+  and impossible in general. In a joint project with Jacek Brodzki and Henr
+ i Rihiimaki we proposed a new set of ideas designed to enable studying mod
+ ules locally. Specifically\, inspired by work in discrete calculus on grap
+ hs\, we set the foundations for a calculus type analysis of $k\\mathcal{C}
+ $-modules\, under some restrictions on the category  $\\mathcal{C}$. In th
+ is talk I will review the basics of the theory and describe some more rece
+ nt advances. \n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-807e636d90b4d390d773@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260423T070000Z
+DTEND:20260423T080000Z
+SUMMARY:[Topologia] Philip Hackney: Higher Segal spaces and symmetric simpl
+ icial objects
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:Higher Segal spaces and symmetric simplicial objects\nPhilip Ha
+ ckney (Louisiana)\nSeminari: Topologia\nGrup de Topologia Algebràica\nApt
+ e per grau: No\n\nOur aim is to discuss the d-Segal conditions for simplic
+ ial spaces (in the sense of Dyckerhoff and Kapranov). The case d=2 turns o
+ ut to be the same as the "decomposition spaces" of Gálvez-Carrillo\, Kock
+ \, and Tonks. We introduce these higher Segal spaces by using certain cube
+ s associated to a simplicial object\, following the approach of Walde.\n\n
+ There is a collapse among several of the conditions when working with symm
+ etric simplicial objects\, and this leads to a new integer-valued invarian
+ t. On the other hand\, symmetric simplicial sets provide an excellent home
+  for the partial groups of Chermak (this builds on work of Broto and Gonza
+ lez)\, revealing hidden combinatorial structure which is difficult to acce
+ ss in other approaches. The interaction between the higher Segal condition
+ s and partial groups is the main motivation for all of this\, and we'll ex
+ plore these connections.\n\nThis is joint work with Justin Lynd.\n\nhttps:
+ //mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-79ddc3d9c18698df0883@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260915T130000Z
+DTEND:20260915T140000Z
+SUMMARY:[Topologia] Malthe Sporring: Pre-monoidal $\\infty$-operads
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Pre-monoidal $\\infty$-operads\nMalthe Sporring (Edinburgh)\nSe
+ minari: Topologia\nGrup de Topologia Algebràica\nApte per grau: No\n\n Pr
+ e-monoidal $\\infty$-operads were introduced by Karlsson-Scheimbauer-Walde
+  (under the name pre-coCartesian operads) to describe a class of $\\infty$
+ -operads that appears in the study of constructible factorisation algebras
+ . A motivating example is the following: given an object x of a symmetric 
+ monoidal category C\, one cannot expect the slice category C/x to be symme
+ tric monoidal. However\, if the unit is initial\, there is always a natura
+ l pre-monoidal operad structure on C/x.\n\nI will give an overview of this
+  topic and sketch a proof that the natural adjunction between the category
+  of $\\infty$-operads and the category of symmetric monoidal $\\infty$-cat
+ egories factors through the category of pre-monoidal $\\infty$-operads. Th
+ is is based on work in progress with Francesca Pratali.\n\nhttps://mat.uab
+ .cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-9b443babe571a3c6ce97@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260922T130000Z
+DTEND:20260922T140000Z
+SUMMARY:[Topologia] Gabriel Martínez de Cestafe: Multiplicative aspects of
+  global algebraic K-theory
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Multiplicative aspects of global algebraic K-theory\nGabriel Ma
+ rtínez de Cestafe (UAB)\nSeminari: Topologia\nGrup de Topologia Algebrài
+ ca\nApte per grau: No\n\nGlobal algebraic K-theory is a global equivariant
+  refinement\, due to Schwede\, of the algebraic K-theory for symmetric mon
+ oidal categories developed by Segal and other authors in the 1970s. Schwed
+ e's construction takes as input a parsummable category and produces a symm
+ etric spectrum\, which represents a global equivariant (with respect to al
+ l finite groups) stable homotopy type. The equivariant homotopy groups of 
+ this spectrum carry very precise information about the source parsummable 
+ category. In the talk\, I will explain this construction with a focus on m
+ ultiplicative enhancements.\n\nhttps://mat.uab.cat/departament/uab/seminar
+ is_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-51a05c185674a871c4d5@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260929T130000Z
+DTEND:20260929T140000Z
+SUMMARY:[Topologia] Joachim Kock: Signs in objective linear algebra
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Signs in objective linear algebra\nJoachim Kock (UAB)\nSeminari
+ : Topologia\nGrup de Topologia Algebràica\nApte per grau: No\n\nStandard 
+ objective linear algebra works with slice categories instead of vector spa
+ ces and with colimit-preserving functors instead of linear maps. (Such fun
+ ctors are represented by spans\, so that matrix multiplication becomes pul
+ lback composition of spans.) One serious limitation has been the absence o
+ f negatives. In this talk\, I will explain how this can be overcome\, outl
+ ining an objective theory of signs in linear algebra. It turns out one can
+  maintain a nice topos flavour by not having the signs directly on the obj
+ ects but rather on `states' (for a monoidal structure which is not the car
+ tesian product). By using groupoid coefficients instead of set coefficient
+ s\, the signs can be encoded as little homotopies. I will illustrate some 
+ of the features of the theory with an objective treatment of exterior powe
+ rs and determinants.\n\nJoint work with Jesper Møller [ArXiv:2603.19437].
+ \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-2758b02ea93b44ab1143@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261006T130000Z
+DTEND:20261006T140000Z
+SUMMARY:[Topologia] Janou Glaeser: Higher Semiadditivity (after Hopkins\, L
+ urie\, and Harpaz)
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Higher Semiadditivity (after Hopkins\, Lurie\, and Harpaz)\nJan
+ ou Glaeser (UAB)\nSeminari: Topologia\nGrup de Topologia Algebràica\nApte
+  per grau: No\n\nA category is \\emph{pointed} when it has a zero object\,
+  that is\, when the limit and the colimit of the empty diagram exist and c
+ oincide. A pointed category is \\emph{semiadditive} when it has finite bip
+ roducts\, that is\, when limits and colimits of diagrams indexed by finite
+  sets exist and coincide. In the land of $\\infty$-categories\, these two 
+ conditions are but the first two levels of a sequence of increasingly stro
+ ng ``higher semiadditivity'' conditions\, which require limits and colimit
+ s indexed by $n$-finite spaces to exist and coincide\, thus enabling the `
+ `integration'' of families of maps indexed by $n$-finite spaces. In this i
+ ntroductory talk\, I will explain these notions and their relation to cate
+ gories of spans\, following Harpaz.\n\nhttps://mat.uab.cat/departament/uab
+ /seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-3537d53871d08d7ad6d8@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261013T130000Z
+DTEND:20261013T140000Z
+SUMMARY:[Topologia] Natàlia Castellana: Derived defect basis for some infi
+ nite discrete groups
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Derived defect basis for some infinite discrete groups\nNatàli
+ a Castellana (UAB)\nSeminari: Topologia\nGrup de Topologia Algebràica\nAp
+ te per grau: No\n\nIn this project we establish conditions on a discrete g
+ roup G and a commutative ring spectrum R  that ensure that the family of (
+ co)induction functors between module categories over the algebras of R-val
+ ued cochains on classifying spaces\, taken along a specified family of sub
+ groups of G\, is jointly conservative. This is a joint work with Juan Omar
+  Gómez.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4a5f24174291733698f3@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261020T130000Z
+DTEND:20261020T140000Z
+SUMMARY:[Topologia] Sergio Zarabara: A proof of the Burnside $p^{\\alpha}q^
+ {\\beta}$ Theorem without character theory
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:A proof of the Burnside $p^{\\alpha}q^{\\beta}$ Theorem without
+  character theory\nSergio Zarabara (UAB)\nSeminari: Topologia\nGrup de Top
+ ologia Algebràica\nApte per grau: No\n\nThis Burnside Theorem (whose firs
+ t proof dates back to 1904) states that if the order of a finite group G i
+ s divisible by only two different primes\, then G must be solvable and its
+  original proof involves a crucial use of character theory. In the 70’s\
+ , starting from a work of J. G. Thompson on N-groups\, it was given a “c
+ ompletely group-theoretical” proof by Goldschmidt and Bender – then si
+ mplified by Matsuyama. In this talk I will highlight the key ingredients o
+ f this proof and I will retrace its main steps.\n\nhttps://mat.uab.cat/dep
+ artament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a49cb2278b26b881a55e@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261030T123000Z
+DTEND:20261030T133000Z
+SUMMARY:[Topologia] Özgür Bayındır: Towards the classification of DGAs 
+ with polynomial homology
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Towards the classification of DGAs with polynomial homology\nÖ
+ zgür Bayındır (UB)\nSeminari: Topologia\nGrup de Topologia Algebràica\
+ nApte per grau: No\n\nWe study the classification of Z-DGAs with polynomia
+ l homology $F_p[x]$\, motivated by computations in algebraic K-theory.  We
+  prove that there are infinitely many such DGAs for even $|x|$ and that fo
+ r $|x| &ampampgt=2p-2$  any such DGA is formal as a ring spectrum. Combini
+ ng our results with earlier work of the second author and Tamme\, we obtai
+ n new (relative) algebraic K-theory computations for rings such as the mix
+ ed characteristic coordinate axes $Z[x]/px$ and the group ring $Z[C_p^n]$.
+   This is a joint work with Markus Land.\n\nhttps://mat.uab.cat/departamen
+ t/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1fb0425cce79c6c13c6b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261103T140000Z
+DTEND:20261103T150000Z
+SUMMARY:[Topologia] Janou Glaeser: Higher Semiadditivity\, part 2\n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Higher Semiadditivity\, part 2\n\nJanou Glaeser (UAB)\nSeminari
+ : Topologia\nGrup de Topologia Algebràica\nApte per grau: No\n\nAbstract 
+ (for part 1 and part 2): A category is pointed when it has a zero object\,
+  that is\, when the limit and the colimit of the empty diagram exist and c
+ oincide. A pointed category is semiadditive when it has finite biproducts\
+ , that is\, when limits and colimits of diagrams indexed by finite sets ex
+ ist and coincide. In the land of ∞-categories\, these two conditions are
+  but the first two levels of a sequence of increasingly strong "higher sem
+ iadditivity" conditions\, which require limits and colimits indexed by n-f
+ inite spaces to exist and coincide\, thus enabling the "integration" of fa
+ milies of maps indexed by n-finite spaces. In these two introductory talks
+ \, I will explain these notions and their relation to categories of spans\
+ , following Harpaz.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.p
+ hp
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ad51b518bb45fc6538cd@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261110T140000Z
+DTEND:20261110T150000Z
+SUMMARY:[Topologia] Joachim Kock: Decomposition spaces\, incidence algebras
+  and Möbius inversion (background talk)
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Decomposition spaces\, incidence algebras and Möbius inversion
+  (background talk)\nJoachim Kock (UAB)\nSeminari: Topologia\nGrup de Topol
+ ogia Algebràica\nApte per grau: No\n\nDecomposition spaces\, also called 
+ 2-Segal spaces\, are simplicial spaces that generalise (nerves of) posets\
+ , monoids\, categories\, and operads\, and they are supposed to be the mos
+ t general setting supporting the construction of incidence (co)algebras an
+ d the Möbius inversion principle. The aim of the talk is to motivate the 
+ theory and explain the basic ideas. This is meant as background material f
+ or topics that may come up later in the seminar\, in particular a talk at 
+ some point on quasi\\-symmetric functions\, and maybe talks on higher Sega
+ l spaces.\n\n(This is old work with Imma Gálvez and Andy Tonks\; the reco
+ mmended entry point is the survey "Decomposition spaces in Combinatorics".
+ )\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-8d01a9f9d0562476b665@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261117T140000Z
+DTEND:20261117T150000Z
+SUMMARY:[Topologia] Gabriel Martínez de Cestafe: Enhancements of Mackey fu
+ nctors
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Enhancements of Mackey functors\nGabriel Martínez de Cestafe (
+ UAB)\nSeminari: Topologia\nGrup de Topologia Algebràica\nApte per grau: N
+ o\n\nMackey functors were originally introduced in representation theory b
+ y Dress. Since then\, they have been expanded to several related notions\,
+  such as Green functors and Tambara functors. Mackey functors and their co
+ usins have found important applications in equivariant homotopy theory\, w
+ here they can be used to describe the structure on the homotopy groups of 
+ an equivariant homotopy type. In this talk\, I will present Mackey functor
+ s and some of their enhancements from a global equivariant point of view\,
+  along with some examples.\n\nhttps://mat.uab.cat/departament/uab/seminari
+ s_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-261448d93359beeea1c3@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261124T140000Z
+DTEND:20261124T150000Z
+SUMMARY:[Topologia] Joachim Kock: The universal property of the decompositi
+ on space of quasisymmetric functions
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The universal property of the decomposition space of quasisymme
+ tric functions\nJoachim Kock (UAB)\nSeminari: Topologia\nGrup de Topologia
+  Algebràica\nApte per grau: No\n\nAguiar\, Bergeron\, and Sottile showed 
+ that the coalgebra of quasisymmetric functions is terminal among connected
+  graded coalgebras with a zeta function. I'll explain an objective homotop
+ ic version of this result\, stating that the decomposition space $Q$ of qu
+ asisymmetric functions is terminal: for any graded decomposition space $X$
+  with zeta function $F$\, there is a unique graded ikeo-culf span $X \\lef
+ tarrow W \\rightarrow Q$ inducing $F$ from the special zeta function on $Q
+ $.\n\nMost of the talk will be spent just explaining the words involved: t
+ he coalgebra of quasisymmetric functions and its zeta function\, how it ar
+ ises as the incidence coalgebra of a decomposition space\, what zeta funct
+ ions and gradings are in the setting of decomposition spaces\, and how the
+  Aguiar-Bergeron-Sottile formula is the homotopy cardinality of an ikeo-cu
+ lf span. There will not be time to say much about the proof\, which is rat
+ her technical anyway.\n\nThis is joint work with Philip Hackney and Jan St
+ einebrunner\, arXiv:2611.08063\, acabat de fer.\n\nhttps://mat.uab.cat/dep
+ artament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-15503781e4beb0f3ff59@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261201T140000Z
+DTEND:20261201T150000Z
+SUMMARY:[Topologia] João Candeias: New models for the homotopy theory of $
+ \\infty$-categories and\n$\\infty$-operads
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:New models for the homotopy theory of $\\infty$-categories and\
+ n$\\infty$-operads\nJoão Candeias (UB)\nSeminari: Topologia\nGrup de Topo
+ logia Algebràica\nApte per grau: No\n\nWe will present a recent result of
+  Joost Nuiten\, showing that there exists a model structure on the categor
+ y of simplicial spaces which is Quillen equivalent to Rezk’s complete Se
+ gal spaces\, but for which the fibrant objects are all Segal spaces (i.e. 
+ not necessarily complete). We will start by describing the model structure
+ \, then give an outline of the proof and present a couple of applications.
+  Finally\, we will discuss how this generalizes to the dendroidal setting.
+ \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Topologia
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

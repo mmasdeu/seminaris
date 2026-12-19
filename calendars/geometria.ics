@@ -1,0 +1,481 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Geometria
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-f1b0337d089369c16440@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241209T104500Z
+DTEND:20241209T114500Z
+SUMMARY:[Geometria] Diego Artacho De Obeso: Geometria d’Espin i Generalit
+ zacions
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Geometria d’Espin i Generalitzacions\nDiego Artacho De Obeso 
+ (Imperial College of London)\nSeminari: Geometria\nDepartament de Matemàt
+ iques de la UAB\nApte per grau: No\n\nMoltes propietats i estructures geom
+ ètriques es poden caracteritzar mitjançant l’existència d’espinors 
+ especials. Aquests resultats\, però\, són aplicables únicament a variet
+ ats amb estructura d’espin. En aquesta xerrada\, explorarem una família
+  d’estructures que generalitzen aquesta idea i permeten estudiar qualsev
+ ol varietat orientable\, ampliant així l’abast de les tècniques tradic
+ ionals d’espin en geometria. \n\nhttps://mat.uab.cat/departament/uab/sem
+ inaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-5e6f31153c194bead4cb@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250113T130000Z
+DTEND:20250113T140000Z
+SUMMARY:[Geometria] Thomas Richard: Curvatura escalar i radi d'injectivitat
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Curvatura escalar i radi d'injectivitat\nThomas Richard (UPEC)\
+ nSeminari: Geometria\nDepartament de Matemàtiques de la UAB\nApte per gra
+ u: No\n\nAls anys 1960\, L. Green va demostrar que el radi d'injectivitat 
+ d'una varietat amb curvatura escalar superior a n(n-1) està acotat per π
+ \, amb igualtat només per a l'esfera estàndard. Una pregunta natural és
+  llavors si una varietat amb curvatura escalar superior a n(n-1) i un radi
+  d'injectivitat gairebé igual a π s'assembla a l'esfera. Mostraré que a
+  la dimensió 3\, si una varietat amb curvatura escalar superior a n(n-1) 
+ té un radi d'injectivitat superior a 2π/3\, llavors és un quocient de S
+ ^3 per un grup cíclic de cardinal senar. La prova utilitza superfícies m
+ ínimes i mu-bombolles. En dimensions superiors\, aquests mètodes s'apliq
+ uen per donar millors límits al radi d'injectivitat de mètriques amb cur
+ vatura escalar positiva a S^2xT^kxR^l amb l≤2 i 2+k+l≤7.\n\n\nhttps://
+ mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0b4b1ab8a2d7e9625f36@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250120T130000Z
+DTEND:20250120T140000Z
+SUMMARY:[Geometria] Simon Vialaret: Systolic inequalities for S1-invariant 
+ contact forms in dimension three\, and applications
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Systolic inequalities for S1-invariant contact forms in dimensi
+ on three\, and applications\nSimon Vialaret (Orsay/Bochum)\nSeminari: Geom
+ etria\nDepartament de Matemàtiques de la UAB\nApte per grau: No\n\nIn con
+ tact geometry\, a systolic inequality aims to give a uniform upper bound o
+ n the shortest period of a periodic Reeb orbit for contact forms with fixe
+ d volume on a given manifold. This generalizes a well-studied notion in Ri
+ emannian geometry. It is known that there is no systolic inequality valid 
+ for all contact forms on any given contact manifold. In this talk\, I will
+  state a systolic inequality for contact forms that are invariant under a 
+ circle action in the three-dimensional case\, and will discuss application
+ s to a class of Finsler geodesic flows and to a conjecture of Viterbo.\n\n
+ https://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-e0e14ccfdda1e62b8068@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250127T140000Z
+DTEND:20250127T150000Z
+SUMMARY:[Geometria] Alejandro Cabrera: About an instanton-type PDE for Pois
+ son geometry
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:About an instanton-type PDE for Poisson geometry\nAlejandro Cab
+ rera (UFRJ\, Brazil)\nSeminari: Geometria\nDepartament de Matemàtiques de
+  la UAB\nApte per grau: No\n\nIn this talk\, I will present an instanton-t
+ ype PDE associated with a Poisson manifold M. After reviewing its role in 
+ an underlying field theory\, we present the main theorem showing existence
+  and classification of its solutions. Finally\, we discuss its geometric s
+ ignificance leading to a generating function for a symplectic groupoid\, L
+ ie-theoretic\, integration of M.\n\n\n\nhttps://mat.uab.cat/departament/ua
+ b/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d2f73e0b768e6c358bf7@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250217T110000Z
+DTEND:20250217T120000Z
+SUMMARY:[Geometria] Alexey Balitskiy: Widths\, waists\, and curvature 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Widths\, waists\, and curvature \nAlexey Balitskiy (Luxembourg)
+ \nSeminari: Geometria\nDepartament de Matemàtiques de la UAB\nApte per gr
+ au: No\n\nThe Urysohn width measures the "approximate dimension" of a Riem
+ annian manifold by approximating it with a lower-dimensional simplicial co
+ mplex. Positive scalar curvature conjecturally implies upper bounds on the
+  width. Using this conjecture as a guiding light\, I will overview several
+  peculiar properties and applications of the width. Here's an example of a
+  question that I will answer: If our manifold is sliced into chunks of sma
+ ll approximate dimension\, does that imply that the manifold itself has co
+ ntrolled approximate dimension? \n\nhttps://mat.uab.cat/departament/uab/se
+ minaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-53fef311bc89d4cf082b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250429T130000Z
+DTEND:20250429T140000Z
+SUMMARY:[Geometria] Mario García Fernández: Canonical generalized Kähler
+  structures and the elliptic genus.
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Canonical generalized Kähler structures and the elliptic genus
+ .\nMario García Fernández (ICMAT)\nSeminari: Geometria\nDepartament de M
+ atemàtiques de la UAB\nApte per grau: No\n\nWe propose a natural notion o
+ f elliptic genus for generalized Kähler manifolds\, following work by Hel
+ uani and Zabzine on this problem. Our construction requires that the gener
+ alized Kähler structure is "canonical"\, in a precise sense\, covering an
+  important class of compact non-Kähler examples\, such as compact even di
+ mensional Lie groups. The key technical step is the construction of commut
+ ing pairs of the N = 2 superconformal vertex algebra in the chiral de Rham
+  complex of the manifold\, endowed with a canonical generalized Kähler st
+ ructure. Joint work with Andoni de Arriba de la Hera\, Luis Alvarez-Consul
+ \, and Jethro van Ekeren.\n\nhttps://mat.uab.cat/departament/uab/seminaris
+ _nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a9452497515a1795f976@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250526T100000Z
+DTEND:20250526T110000Z
+SUMMARY:[Geometria] Joe Fu: Spherical integral geometry and the Gaussian ki
+ nematic formula
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Spherical integral geometry and the Gaussian kinematic formula\
+ nJoe Fu (University of Georgia)\nSeminari: Geometria\nDepartament de Matem
+ àtiques de la UAB\nApte per grau: No\n\nA Gaussian random field on a Riem
+ annian manifold $M$ is effectively a random smooth vector  function $F=(f_
+ 1\,\\dots\,f_d): M\\to \\mathbb R^d$\, where each component function $f= f
+ _j$ may be expressed as\n$$\nf(\\omega\, x)= \\sum_{i=0}^\\infty g_i(x) \\
+ xi_i (\\omega)\, \\quad x \\in M\, \\ \\omega \\in \\Omega.\n$$\nHere $(g_
+ 0\,g_1\,\\dots)$ is a smooth isometric embedding of $M$ into $\\ell^2$\, a
+ nd the $\\xi_i$ are independent  $N(0\,1)$ Gaussian random variables on a 
+ probability space $\\Omega$. A remarkable formula of Adler and Taylor expr
+ esses the expected Euler characteristic of excursion sets $f^{-1}(D)\, \\ 
+ D\\subset \\mathbb R^d$\, as a bilinear form in the intrinsic volumes of $
+ M $ and the ``Gaussian intrinsic volumes" of $D$. In this talk we sketch t
+ he execution of a proof scheme proposed by Adler and Taylor in the special
+  case where the sum above is finite. The idea is to approximate $F$ by a r
+ andom function derived from the integral geometry of spheres of large dime
+ nsion\, exploiting the well known fact that the projection to a line of th
+ e invariant probability measure on a sphere of dimension $N$ and curvature
+  $\\frac 1 N$ converges to $N(0\,1)$.\n\nhttps://mat.uab.cat/departament/u
+ ab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1ae79a140bf719244f03@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251218T133000Z
+DTEND:20251218T143000Z
+SUMMARY:[Geometria] Fabio Gironella: On rigidity of Poisson homeomorphisms
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:On rigidity of Poisson homeomorphisms\nFabio Gironella (Univers
+ ité de Nantes - CNRS)\nSeminari: Geometria\nDepartament de Matemàtiques 
+ de la UAB\nApte per grau: No\n\nSymplectic topology/geometry is well known
+  for being a huge source of interesting interactions between flexible\, i.
+ e. topological\, and rigid\, i.e. geometric\, phenomena. Diffeomorphisms p
+ reserving symplectic structures\, also called  symplectomorphisms\, are in
+  particular an interesting class of diffeomorphisms as they exist in abund
+ ance\, containing for instance all the time-1 Hamiltonian flows\, but they
+  are also more rigid than volume preserving diffeomorphisms\, due e.g. to 
+ Gromov's non-squeezing theorem. Recently there has been a rising interest 
+ in the study of symplectic homeomorphisms\, i.e. of homeomorphisms that ar
+ e uniform C^0-limits of symplectomorphisms: indeed\, they are in certain a
+ spects more flexible than their smooth counterparts\, while preserving som
+ e of their rigid features. In this talk I will report on a joint work in p
+ rogress with Robert Cardona\, where we study analogous C^0 questions in th
+ e more general context of Poisson geometry. Namely\, I will discuss to wha
+ t extent known results about symplectic homeomorphisms generalize to Poiss
+ on homeomorphisms\, i.e. homeomorphisms that are uniform C^0-limits of Poi
+ sson diffeomorphisms.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou
+ .php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-01207c52891d0be46eca@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251218T143000Z
+DTEND:20251218T153000Z
+SUMMARY:[Geometria] Matthieu Madera: Holomorphic geometric structures on Ho
+ pf manifolds.
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Holomorphic geometric structures on Hopf manifolds.\nMatthieu M
+ adera (UAB)\nSeminari: Geometria\nDepartament de Matemàtiques de la UAB\n
+ Apte per grau: No\n\nComplex Hopf manifolds were the first known examples 
+ of compact non-Kähler complex manifolds. Their study is closely related t
+ o a classical result in holomorphic dynamics: the Poincaré–Dulac theore
+ m. This theorem provides geometric information on Hopf manifolds\, in part
+ icular the existence of holomorphic geometric structures. The aim of this 
+ talk is to present a kind of converse. I will explain how to construct hol
+ omorphic geometric structures on Hopf manifolds\, such as G-structures or 
+ Cartan connections\, without using the Poincaré–Dulac theorem. I will a
+ lso show how the existence of these structures yields a new proof of the l
+ atter. These results extend recent work of Ornea and Verbitsky\, obtained 
+ in the non-resonant case.\n\nhttps://mat.uab.cat/departament/uab/seminaris
+ _nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-cd0f219b873c60bc1430@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260122T121200Z
+DTEND:20260122T131200Z
+SUMMARY:[Geometria] Wolfgang Pitsch: Invariantes de tipo finito y filtraci
+ ón de Johnson.
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Invariantes de tipo finito y filtración de Johnson.\nWolfgang 
+ Pitsch (UAB)\nSeminari: Geometria\n -- Cap plana web --\nApte per grau: No
+ \n\nEn esta charla presentaré resultados recientes obtenidos en colaborac
+ ión con Ricard Riba (UdG) sobre la interacción entre la teoría de invar
+ iantes finitos\, la filtración de Johnson del mapping class group de una 
+ variedad y la filtración inducida sobre el conjunto de las esferas de hom
+ ología entera. En particular demostraré que la esfera de Poincaré no pu
+ ede ser construida\, mediante escición de Heegaard\, por un elemento arbi
+ trariamente lejos en la filtración de Johnson.\n\nhttps://mat.uab.cat/dep
+ artament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-006d871b94c702ecc514@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260130T110000Z
+DTEND:20260130T120000Z
+SUMMARY:[Geometria] Roman Prosanov: Projective background of (2+1)-spacetim
+ es of constant curvature
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Projective background of (2+1)-spacetimes of constant curvature
+ \nRoman Prosanov (UAB)\nSeminari: Geometria\nDepartament de Matemàtiques 
+ de la UAB\nApte per grau: No\n\n\nWilliam Thurston in his Geometrization P
+ rogram suggested a new approach to locally homogeneous Riemannian structur
+ es and highlighted their significance for 3-dimensional topology. It was s
+ oon recognized that Thurston's approach is also very fruitful in non-Riema
+ nnian settings\, particularly in Lorentzian\, as it was demonstrated by th
+ e pioneering work of Geoffrey Mess on (2+1)-spacetimes of constant curvatu
+ re. Geometries of constant curvature\, whether Riemannian or Lorentzian\, 
+ can be considered as subgeometries of projective geometry\, which in parti
+ cular allows to perform interesting geometric transitions between differen
+ t geometries. In my talk I will describe how this viewpoint allows to dedu
+ ce rigidity results on anti-de Sitter (2+1)-spacetimes using the resolutio
+ n of analogous problems in the setting of Minkowski spacetimes. The talk i
+ s partially based on joint works with François Fillastre and Jean-Marc Sc
+ hlenker.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-dae44a7393fc22f1a2e8@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260313T113000Z
+DTEND:20260313T123000Z
+SUMMARY:[Geometria] Charles Daly: Symplectic Tiling Billiards on Complete A
+ ffine Tori
+LOCATION:Dpt Matematiques\, Aula C1/-128
+DESCRIPTION:Symplectic Tiling Billiards on Complete Affine Tori\nCharles Da
+ ly (MPI Leipzig)\nSeminari: Geometria\nDepartament de Matemàtiques de la 
+ UAB\nApte per grau: No\n\nSymplectic tiling billiards is a game played on 
+ a tiling of the plane that only relies on a notion of parallelism and lend
+ s itself to study under the more general non-Euclidean affine structures o
+ f the torus.  In this talk we will address the classification of affine st
+ ructures on the torus and how to use them to play symplectic tiling billia
+ rds.  Demonstrations of the game will be provided in real time along with 
+ arguments to explain observed behavior of orbits.  This is joint with with
+  Fabian Lander.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-2079717002659783e582@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261001T100000Z
+DTEND:20261001T110000Z
+SUMMARY:[Geometria] Wolfgang Pitsch: Invariantes de tipo finito y filtraci
+ ón de Johnson.
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Invariantes de tipo finito y filtración de Johnson.\nWolfgang 
+ Pitsch (UAB)\nSeminari: Geometria\n -- Cap plana web --\nApte per grau: No
+ \n\nEn esta charla presentaré resultados recientes obtenidos en colaborac
+ ión con Ricard Riba (UdG) sobre la interacción entre la teoría de invar
+ iantes finitos\, la filtración de Johnson del mapping class group de una 
+ variedad y la filtración inducida sobre el conjunto de las esferas de hom
+ ología entera. En particular demostraré que la esfera de Poincaré no pu
+ ede ser construida\, mediante escición de Heegaard\, por un elemento arbi
+ trariamente lejos en la filtración de Johnson.\n\n\nhttps://mat.uab.cat/d
+ epartament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-63e9774c3ff9d977e337@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261022T100000Z
+DTEND:20261022T110000Z
+SUMMARY:[Geometria] Alejandro García Sáncez: A commutativity result for G
+ romov-Hausdorff limits of Hilbert geometries
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:A commutativity result for Gromov-Hausdorff limits of Hilbert g
+ eometries\nAlejandro García Sáncez (UAB)\nSeminari: Geometria\nLaborator
+ i d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau: No
+ \n\nDue to the Klein model of hyperbolic geometry\, one may identify the h
+ yperbolic plane with the interior of a conic (let's say\, a disk $D$) in t
+ he projective plane $\\mathbb{RP}^2$\, and the group of hyperbolic isometr
+ ies with the group of projective automorphisms of $\\mathbb{RP}^2$ preserv
+ ing $D$. By deforming $D$ in the class of convex and bounded open subsets 
+ of $\\mathbb{RP}^2$\, one can still realize the pair of the deformed domai
+ n $\\Omega$ and its group of projective automorphisms $\\mathrm{Aut}(\\Ome
+ ga)$ as a metric space. Namely\, there is a projectively invariant metric 
+ $d_{\\Omega}$ on $\\Omega$\, called the Hilbert metric\, so that $\\mathrm
+ {Aut}(\\Omega)=\\mathrm{Isom}(\\Omega\,d_\\Omega)$. In particular\, for th
+ e disk $D$\, $d_D$ coincides with the hyperbolic metric. In the cases wher
+ e $\\mathrm{Aut}(\\Omega)$ admits a discrete subgroup $\\Gamma$ so that $\
+ \Omega/\\Gamma$ is compact\, we say $\\Omega$ is divisible. This is of cou
+ rse the case of $D$\, indeed any compact hyperbolic surface can be realize
+ d as such a quotient $D/\\Gamma$. \n\nIn this talk\, we explain some commu
+ tativity notion for Gromov-Haudorff limits of sequences of divisible domai
+ ns. Namely\, we address the problem of the relation between the Gromov-Hau
+ sdorff limit of $(\\Omega_n\,d_{\\Omega_n}/n\,o_n)$ and the Gromov-Hausdor
+ ff limit of $(\\Omega_\\infty\,d_{\\Omega_\\infty}/n\,o_\\infty)$\, provid
+ ed that $\\lim_n (\\Omega_n\,o_n)=(\\Omega_\\infty\,o_\\infty)$ as pointed
+  bounded domains.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-530306030382cf16e289@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261105T110000Z
+DTEND:20261105T120000Z
+SUMMARY:[Geometria] David Marin: Geometría de los espacios de foliaciones 
+ holomorfas en el plano proyectivo complejo
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Geometría de los espacios de foliaciones holomorfas en el plan
+ o proyectivo complejo\nDavid Marin (UAB)\nSeminari: Geometria\nLaboratori 
+ d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n
+ \nEstudiamos el espacio de foliaciones holomorfas de un grado dado del pla
+ no proyectivo complejo bajo la acción de su grupo de automorfismos: órbi
+ tas\, degeneraciones y cuencas de atracción. El cerrado de Zariski de fol
+ iaciones con simetrías infinitesimales contiene las foliaciones homogéne
+ as y las dos únicas órbitas de dimensión mínima\, seis\, para las que 
+ damos criterios de degeneración. Mediante la aplicación de Gauss estudia
+ mos después las foliaciones convexas\, las de web dual plano y las de Gal
+ ois. Para las homogéneas\, estas propiedades se traducen en condiciones s
+ obre una aplicación racional de la recta proyectiva: ser críticamente fi
+ ja\, satisfacer condiciones locales en sus puntos críticos no fijos y ser
+  de Galois (clasificación de Klein). Como aplicación\, clasificamos las 
+ foliaciones convexas reducidas en grado bajo y proponemos conjeturas sobre
+  índices de Camacho–Sad.\n\n\n\nhttps://mat.uab.cat/departament/uab/sem
+ inaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4df7aa4a1b0b6c157548@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261119T110000Z
+DTEND:20261119T120000Z
+SUMMARY:[Geometria] Ludovico Battista: Can you hear the shape of a hyperbol
+ ic marimba?
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Can you hear the shape of a hyperbolic marimba?\nLudovico Batti
+ sta (Max Planck Institüt\, Bonn)\nSeminari: Geometria\nLaboratori d'Inter
+ accions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nHyper
+ bolic surfaces have historically been played as drums. In this talk\, we a
+ re going to play a hyperbolic surface as a marimba: we assign notes to a f
+ inite collection of closed geodesics and\, following a random geodesic on 
+ the surface\, we play a note when the corresponding closed curve is hit. W
+ e investigate to what extent the melodies produced determine (geometric pr
+ operties of) the hyperbolic surface. Joint work with Juan Souto.\n\n\nhttp
+ s://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-367ab5dd6a9f33c9fcdc@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261126T110000Z
+DTEND:20261126T120000Z
+SUMMARY:[Geometria] David Fisac Camara: Corbes al tor punxat: dels nombres 
+ de Markov al recompte combinatori de corbes.\n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Corbes al tor punxat: dels nombres de Markov al recompte combin
+ atori de corbes.\n\nDavid Fisac Camara (ETH Zurich)\nSeminari: Geometria\n
+ Laboratori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per
+  grau: No\n\n El conjunt de corbes tancades al tor punxat---la superfície
+  topològica orientable de gènere u sense un punt---té una estructura mo
+ lt rica que interseca molts àmbits de les matemàtiques. Després d'una i
+ ntroducció centrada en com la geometria hiperbòlica tradueix un problema
+  clàssic de teoria de nombres (la conjectura d'unicitat de Markov) en ter
+ mes de longitud de corbes\, introduirem la versió combinatòria del probl
+ ema de recompte de corbes de Mirzakhani i la seva resolució. Part d'aques
+ ta xerrada es basa en col·laboracions amb en Mingkun Liu i en Filippo Bar
+ on\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-2095cb71afabd5d50908@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261203T110000Z
+DTEND:20261203T120000Z
+SUMMARY:[Geometria] Roman Prosanov: Intrinsic volumes and Gromov-Hausdorff 
+ convergence
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Intrinsic volumes and Gromov-Hausdorff convergence\nRoman Prosa
+ nov (UAB)\nSeminari: Geometria\nLaboratori d'Interaccions entre Geometria\
+ , Àlgebra i Topologia\nApte per grau: No\n\nGromov famously proved that t
+ he space of closed Riemannian n-manifolds with sectional curvature uniform
+ ly bounded below and diameter uniformly bounded above\, equipped with the 
+ Gromov-Hausdoff distance\, is precompact. The elements of the metric compl
+ etion are known as Alexandrov spaces.\nRiemannian manifolds have interesti
+ ng quantities associated to them\, called the intrinsic volumes or the Lip
+ schitz-Killing curvatures. It is interesting to investigate their behavior
+  under the Gromov-Hausdorff convergence. To this end\, Semyon Alesker intr
+ oduced a conjectural refinement of the Gromov-Hausdorff compactification\,
+  allowing to capture the limiting behavior of the intrinsic volumes.\nIn m
+ y talk I will introduce Alesker's conjectural construction. In joint work 
+ with Semyon Alesker and Mikhail Katz we verified this construction for n=2
+ .\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b9066514f01edcd30a78@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261217T110000Z
+DTEND:20261217T120000Z
+SUMMARY:[Geometria] Didac Martínez Granado: L’espai dels corrents co-geo
+ dèsics d’un grup hiperbòlic
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:L’espai dels corrents co-geodèsics d’un grup hiperbòlic\n
+ Didac Martínez Granado (Univ. Luxemburgo)\nSeminari: Geometria\nLaborator
+ i d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau: No
+ \n\nEn aquesta xerrada introduïm els «corrents co-geodèsics» d’un gr
+ up hiperbòlic de Gromov G: una família de mesures G-invariants sobre hip
+ erplans a l’infinit que generalitzen els corrents geodèsics dels grups 
+ de superfície clàssics de Bonahon. En particular\, els corrents co-geod
+ èsics sorgeixen de manera natural d’accions geomètriques de G sobre co
+ mplexos cúbics CAT(0)\, d’accions sobre arbres reals amb la propietat d
+ e "retrocés acotat" o de representacions quasi-fuchsianes. Establim un ap
+ arellament d’intersecció natural entre corrents co-geodèsics i corrent
+ s geodèsics que estén el nombre d’intersecció de Bonahon per a grups 
+ de superfície en el cas dels corrents geodèsics clàssics així com el n
+ ombre intersecció de Kapovich-Lustig per a grups lliures. Serà una xerra
+ da autocontinguda\, on només assumiré coneixements bàsics de topologia 
+ de superficies i geometria hiperbòlica. En particular\, introduiré els c
+ orrents geodèsics clàssics. És un projecte en col·laboració amb l'Edu
+ ardo Reyes.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

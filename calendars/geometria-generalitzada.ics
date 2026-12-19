@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Geometria Generalitzada
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-79c26d3730644a9daed9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260219T130000Z
+DTEND:20260219T140000Z
+SUMMARY:[Geometria Generalitzada] Aldo Witte: Self-crossing stable generali
+ zed complex structures
+LOCATION:Teams (online)
+DESCRIPTION:Self-crossing stable generalized complex structures\nAldo Witte
+  (U Hamburg)\nSeminari: Geometria Generalitzada\nGENTLE\nApte per grau: No
+ \n\nThe first example of a manifold which admits a generalized complex str
+ ucture\, but neither a complex or symplectic structure was $3\\mathbb{C}P2
+ \\#\\overline{19 \\mathbb{C}P2}$ which was constructed by Cavalcanti and G
+ ualtieri. This structure is a very special example of a GC structure calle
+ d stable: It has symplectic type outside of a codimension-two embedded sub
+ manifold where it has complex type.\n\nAfterwards many more examples where
+  constructed by several authors\, many of these manifolds appear as connec
+ ted sums. However\, none of the GC structures on these manifolds appeared 
+ via a connected sum procedure. We will remedy this by introducing the noti
+ on of a self-crossing stable generalized complex structure: A generalisati
+ on of stable generalized complex structures which now degenerate on an imm
+ ersed submanifold with transverse self-crossings. We will obtain a connect
+ ed sum procedure for these structures\, and a procedure which smoothens th
+ e immersed submanifold into an embedded one. In this manner we recover man
+ y of the existing examples in the literature as well as some new ones.\n\n
+ If time permits we will also study the relation with toric geometry and T-
+ duality. Joint work with Gil Cavalcanti and Ralph Klaasse.\n\nJoin: https:
+ //teams.microsoft.com/meet/38114669707998?p=tvlUUlIxx3kpb9Iiqi\nMeeting ID
+ : 381 146 697 079 98\, Passcode: 6DL2Zk33\n\nhttps://mat.uab.cat/departame
+ nt/uab/seminaris_nou.php
+CATEGORIES:Geometria Generalitzada
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-1819ac4ec93446ec603e@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260319T130003Z
+DTEND:20260319T140003Z
+SUMMARY:[Geometria Generalitzada] Joel Fine: Symplectic Calabi-Yau manifold
+ s\, examples\, questions and applications
+LOCATION:Teams (online)
+DESCRIPTION:Symplectic Calabi-Yau manifolds\, examples\, questions and appl
+ ications\nJoel Fine (ULB Brussels)\nSeminari: Geometria Generalitzada\nGEN
+ TLE\nApte per grau: No\n\nIn the first half of the talk I will explain wha
+ t symplectic Calabi-Yau manifolds are\, describe some open questions about
+  them\, and give a way to construct examples. In the second half of the ta
+ lk I will describe some applications of these examples to the study of min
+ imal surfaces in 4-manifolds and knots in 3-manifolds.\n\nJoin: https://te
+ ams.microsoft.com/meet/36524315706050?p=FcXL5yEIBj7o6a2ZAH\nMeeting ID: 36
+ 5 243 157 060 50\, Passcode: Sq2MN34P.\n\nhttps://mat.uab.cat/departament/
+ uab/seminaris_nou.php
+CATEGORIES:Geometria Generalitzada
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-48e2ff6ae5e162eb9033@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260420T120012Z
+DTEND:20260420T130012Z
+SUMMARY:[Geometria Generalitzada] Anton Alekseev: Courant algebroids and ge
+ nerating operators
+LOCATION:Teams (online)
+DESCRIPTION:Courant algebroids and generating operators\nAnton Alekseev (Un
+ iversité de Genève)\nSeminari: Geometria Generalitzada\nGENTLE\nApte per
+  grau: No\n\nCourant algebroids were defined in 1997 by Liu-Weinstein-Xu. 
+ This theory gained momentum in letters of Severa to Weinstein circulated b
+ etween 1998 and 2001. In 1999\, Roytenberg in his PhD thesis gave an inter
+ pretation of Courant brackets as derived brackets defined by a certain cub
+ ic generating function.\n\nIn this talk\, I’ll recall an approach to Cou
+ rant brackets in terms of generating operators. This technique is inspired
+  by the works of Kosmann-Schwarzbach and Roytenberg. Generating operators 
+ are similar to Dirac operators\, but they square to zero\, or to a first o
+ rder differential operator. Grützmann-Michel-Xu showed that generating op
+ erators can be viewed  as Weyl quantizations of Roytenberg’s generating 
+ functions. One interesting example of this construction is the Kostant’s
+  cubic Dirac operator.  The generating operator approach  also leads to th
+ e theory of pure spinors in the description of Dirac structures.\n\nThe ta
+ lk is based on joint works with Ping Xu\, and with Henrique Bursztyn and E
+ ckhard Meinrenken.\n\nJoin: https://teams.microsoft.com/meet/3843422500867
+ 36?p=IQYdNCVhwU5g18nehy\nMeeting ID: 384 342 250 086 736\nPasscode: 2eF3v9
+ r4\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Generalitzada
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-bea381595290505b841d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260601T120033Z
+DTEND:20260601T130033Z
+SUMMARY:[Geometria Generalitzada] Ken Richardson: Finite generation of sing
+ ular distributions
+LOCATION:Teams (online)
+DESCRIPTION:Finite generation of singular distributions\nKen Richardson (TC
+ U Texas)\nSeminari: Geometria Generalitzada\nGENTLE\nApte per grau: No\n\n
+ I give an outline of a proof (by my coauthors and I in 2010) of the fact t
+ hat smooth singular distributions over a connected manifold can be generat
+ ed pointwise by a finite number of global vector fields\, a fact which can
+  also be easily generalized to smooth singular vector bundles. We also sho
+ wed that it is almost never the case that the space of smooth sections of 
+ such a distribution can be finitely generated as a module over the ring of
+  smooth functions. I also describe what are called cosmooth distributions 
+ and other more recent tangentially related work (pun intended). Online: ht
+ tps://teams.microsoft.com/meet/342087927790667?p=qfsfWe67LYHCSCIhF8\, Meet
+ ing ID: 342 087 927 790 667\, Passcode: 9cX74pR2.\n\nhttps://mat.uab.cat/d
+ epartament/uab/seminaris_nou.php
+CATEGORIES:Geometria Generalitzada
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-5dea767cd7f99af42c58@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261112T130007Z
+DTEND:20261112T140007Z
+SUMMARY:[Geometria Generalitzada] Ilias Ermeidis: The Moser Trick in Algebr
+ a and Geometry
+LOCATION:Teams (online)
+DESCRIPTION:The Moser Trick in Algebra and Geometry\nIlias Ermeidis (Aristo
+ tle University of Thessaloniki)\nSeminari: Geometria Generalitzada\nGENTLE
+ \nApte per grau: No\n\nThe aim of this talk is twofold: first\, to provide
+  an overview of various Moser-type arguments that have appeared in the lit
+ erature\, particularly in Lie theory and Poisson geometry\, and to highlig
+ ht their significance and impact\; and second\, to discuss the Moser trick
+  more specifically in the setting of regular foliations\, with a view to a
+  possible extension beyond this setting.\n\nLink to connect: https://teams
+ .microsoft.com/meet/3377224720319840?p=bCPVW42jPuZQMAIG64\nMeeting ID: 337
+  722 472 031 984 0\nPasscode: TX7sw93T\n\n\nhttps://mat.uab.cat/departamen
+ t/uab/seminaris_nou.php
+CATEGORIES:Geometria Generalitzada
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-9e3bfdebc8854ce55df3@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261210T130000Z
+DTEND:20261210T140000Z
+SUMMARY:[Geometria Generalitzada] Nicolás Martínez Alba: Riemann-Poisson 
+ structures
+LOCATION:Teams (online)
+DESCRIPTION:Riemann-Poisson structures\nNicolás Martínez Alba (Universida
+ d Nacional de Colombia)\nSeminari: Geometria Generalitzada\nGENTLE\nApte p
+ er grau: No\n\nIt is well known that the compatibility between a metric an
+ d a symplectic structure gives rise to Kähler manifolds. In this talk\, I
+  will discuss how a similar compatibility condition between a Riemannian m
+ etric and a Poisson structure on a manifold leads to interesting geometric
+  properties\, particularly in relation to the symplectic foliation.\n\nTea
+ ms link: https://teams.microsoft.com/meet/3355932493106757?p=Ih419Una8qBwB
+ S4vNJ\nMeeting ID: 335 593 249 310 675 7\nPasscode: kX6qC2PV\n\n\nhttps://
+ mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Geometria Generalitzada
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

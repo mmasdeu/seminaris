@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Models Estocàstics i Determinist
+ es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-711ef67e3ed4b0cb8991@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241121T150000Z
+DTEND:20241121T160000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Lluís Quer: Continuity in l
+ aw for stochastic PDEs with additive fractional noise
+LOCATION:IMUB
+DESCRIPTION:Continuity in law for stochastic PDEs with additive fractional 
+ noise\nLluís Quer (Universitat Autònoma de Barcelona)\nSeminari: Models 
+ Estocàstics i Deterministes \n -- Cap plana web --\nApte per grau: No\n\n
+ In this talk\, we consider the stochastic wave and heat equations on the r
+ eal line and driven by a Gaussian noise which behaves\, in the space varia
+ ble\, as a fractional Brownian motion with Hurst index $H\\in (0\, 1)$. Th
+ e drift term is assumed to be globally Lipschitz. First\, we explain how s
+ uch a noise may be mathematically modeled\, and then we define the notion 
+ of mild solution to our equations. Secondly\, we focus on our main objecti
+ ve: prove that the solution of each of the above equations is continuous i
+ n terms of the parameter $H$\, with respect to the convergence in law in t
+ he space of continuous functions. This talk is based on joint work with Lu
+ ca M. Giordano (Milano) and Maria Jolis (UAB).\n\nhttps://mat.uab.cat/depa
+ rtament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-e8d4823df2c1b146b857@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241218T150000Z
+DTEND:20241218T160000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Lluís Quer: Continuity in l
+ aw for stochastic PDEs with linear multiplicative fractional noise 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Continuity in law for stochastic PDEs with linear multiplicativ
+ e fractional noise \nLluís Quer (Universitat Autònoma de Barcelona)\nSem
+ inari: Models Estocàstics i Deterministes \nGrup de Topologia Algebràica
+ \nApte per grau: No\n\nWe consider the one-dimensional stochastic wave and
+  heat equations driven by a linear multiplicative Gaussian noise which is 
+ white in time and behaves in space like a fractional Brownian motion with 
+ Hurst index $H\\in(1/4\,1)$. We prove that the solution of each of the abo
+ ve equations is continuous in terms of the index $H$\, with respect to the
+  convergence in law in the space of continuous functions. The proof is bas
+ ed on a tightness criterion on the plane and Malliavin calculus techniques
+  in order to identify the limit law. The talk is based on joint work with 
+ Luca Giordano (Milano) and Maria Jolis (Universitat Autònoma de Barcelona
+ ). \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-2659607ba0bc9358e813@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250122T143000Z
+DTEND:20250122T153000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Massimiliano Gubinelli: Stoc
+ hastic analysis meets Euclidean quantum field theory
+LOCATION:IMUB
+DESCRIPTION:Stochastic analysis meets Euclidean quantum field theory\nMassi
+ miliano Gubinelli  (University of Oxford)\nSeminari: Models Estocàstics i
+  Deterministes \nGrup de Topologia Algebràica\nApte per grau: No\n\nAn Eu
+ clidean (quantum) field describes the spatial statistics associated to the
+  imaginary-time fluctuations of a quantum field theory in Minkowski space.
+  While this seems very remote from probability\, it turns out that Euclide
+ an field are beautiful and natural generalisation of Markov processes. Unf
+ ortunately they have turned out to be quite complicated to study\, so much
+  that even in very simple situations we do not have a good theory for them
+ \, just some glimpses and partial results. I would like to discuss insight
+ s from stochastic analysis into this problem of modern mathematics.\n\nhtt
+ ps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-84c25ff85c98b55326c5@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250219T150000Z
+DTEND:20250219T160000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Giulia Binotto: Interval-sca
+ le classification: a theoretical and practical approach 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Interval-scale classification: a theoretical and practical appr
+ oach \nGiulia Binotto (UAB)\nSeminari: Models Estocàstics i Deterministes
+  \n -- Cap plana web --\nApte per grau: No\n\nIn supervised machine learni
+ ng\, the use of appropriate performance metrics enables the evaluation of 
+ classification models and facilitates their comparison and selection. In t
+ his talk\, we focus on the domain of ordinal classification\, revisiting p
+ erformance metrics based on the confusion matrix and proposing a theoretic
+ al framework for adapting these metrics to the interval-scale scenario\, w
+ here measurements are recorded at intervals and both their order and lengt
+ h assume significance. To enhance the applicability of the proposed metric
+ s\, we investigate the case of unbounded rightmost intervals\, combining b
+ oth theoretical approaches and simulations. Additionally\, we provide an o
+ verview of the results obtained from experiments conducted on real-world d
+ atasets. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b40b91da05db00f8855e@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250326T143000Z
+DTEND:20250326T153000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Òscar Burés: Positivity of
+  the density of Stochastic Delay Differential Equations driven by a fBm\n
+LOCATION:IMUB
+DESCRIPTION:Positivity of the density of Stochastic Delay Differential Equa
+ tions driven by a fBm\n\nÒscar Burés (UB)\nSeminari: Models Estocàstics
+  i Deterministes \n -- Cap plana web --\nApte per grau: No\n\n In this tal
+ k\, we will consider a family of SDDEs and establish a lower bound for the
+  density of the solution\, thereby demonstrating that the density is stric
+ tly positive. To achieve this\, we will take as a starting point classical
+  methods for bounding the density function (based on Nourdin's and Kohatsu
+ -Higa's methods) and appropriately modify them to fit the delay context. T
+ he talk will illustrate how the presence of a delay makes the application 
+ of these methods more natural and accelerates their implementation.\n\nhtt
+ ps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-077bc393214a0f162487@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250424T140000Z
+DTEND:20250424T150000Z
+SUMMARY:[Models Estocàstics i Deterministes ] David Nualart: Hitting proba
+ bilities for the stochastic heat equation
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Hitting probabilities for the stochastic heat equation\nDavid N
+ ualart (Kansas University)\nSeminari: Models Estocàstics i Deterministes 
+ \n -- Cap plana web --\nApte per grau: No\n\nWe establish a new  lower bou
+ nd for the  hitting probabilities associated to the stochastic heat equati
+ on. The proof is based on an approximation argument plus an estimate for t
+ he density of the supremum of the solution to the  stochastic heat equatio
+ n with additive noise.\n\nhttps://mat.uab.cat/departament/uab/seminaris_no
+ u.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f2433fdcbeb69bee55ad@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250528T133000Z
+DTEND:20250528T143000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Salim Boukfal Lazaar: Weak c
+ onvergence of stochastic integrals with applications to SPDEs
+LOCATION:IMUB
+DESCRIPTION:Weak convergence of stochastic integrals with applications to S
+ PDEs\nSalim Boukfal Lazaar  (UAB)\nSeminari: Models Estocàstics i Determi
+ nistes \n -- Cap plana web --\nApte per grau: No\n\nWe provide sufficient 
+ conditions for sequences of stochastic processes defined by stochastic int
+ egrals to weakly converge towards the stochastic integral with respect to 
+ the Brownian motion in the multidimensional parameter set case. We then ap
+ ply these results to stablish the weak convergence of solutions of the sto
+ chastic Poisson equation.\n\nhttps://mat.uab.cat/departament/uab/seminaris
+ _nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-25630dffaed7717df9ed@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250618T140000Z
+DTEND:20250618T150000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Alejandra Cabaña\, Universi
+ tat Autònoma de Barcelona: Una descomposició del drap Brownià i aplicac
+ ions a les proves d’ajust per a dades multivariants
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Una descomposició del drap Brownià i aplicacions a les proves
+  d’ajust per a dades multivariants\nAlejandra Cabaña\, Universitat Aut
+ ònoma de Barcelona\nSeminari: Models Estocàstics i Deterministes \n -- C
+ ap plana web --\nApte per grau: No\n\nTestar la uniformitat en espais mult
+ idimensionals com $[0\,1]^p$ és una qüestió bàsica però crucial en mo
+ ltes àrees de la ciència i la tecnologia. Quan les dades no segueixen un
+ a distribució uniforme\, això pot indicar l’existència de biaixos\, e
+ rrors en el model o estructures ocultes. Per això\, disposar de proves d'
+ uniformitat robustes i eficients és tant un repte teòric com una necessi
+ tat pràctica\, sobretot en aplicacions d’alta dimensió.\nEn aquesta xe
+ rrada\, explorarem dues aportacions principals. La primera és de caràcte
+ r probabilístic: una descomposició ( coneguda?) del drap Brownià que en
+ s permet expressar el procés empíric com una suma de components independ
+ ents\, una generalització elegant del clàssic resultat sobre el procés 
+ de Wiener. Aquesta descomposició no sembla haver estat explorada prèviam
+ ent en el context de processos gaussians multidimensionals.\nLa segona apo
+ rtació és una aplicació directa d’aquesta idea: definim noves proves 
+ d'uniformitat per a dades multivariants\, basades en funcionals del procé
+ s empíric. Les avaluem mitjançant simulacions\, comparant-ne la potènci
+ a amb altres mètodes existents. Tot i que no sempre superen les proves ac
+ tuals\, els nostres tests mostren un rendiment superior en molts escenaris
+  rellevants\, especialment quan les dades tenen dependències complexes\, 
+ com passa en els models de còpula.\n\nhttps://mat.uab.cat/departament/uab
+ /seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-9d3806242df1053003dc@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251028T150026Z
+DTEND:20251028T160026Z
+SUMMARY:[Models Estocàstics i Deterministes ] Francisco Delgado: Inference
+  for a SPDE related to an ecological niche 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Inference for a SPDE related to an ecological niche \nFrancisco
+  Delgado (Universitat Autònoma de Barcelona)\nSeminari: Models Estocàsti
+ cs i Deterministes \nGrup d'Anàlisi Estocàstica - UAB\nApte per grau: No
+ \n\nIn this talk\, we use a stochastic partial differential equation (SPDE
+ ) as a model for the density of a population. Indeed\, we are interested i
+ n modeling animal density under the influence of random external forces/st
+ imuli given by the environment. We want to study statistical properties fo
+ r two crucial parameters of the SPDE that describe the dynamic of the syst
+ em. To do that we use the Galerkin projection to transform the problem\, p
+ assing from the SPDE to a system of independent SDEs\; in this manner\, we
+  are able to find the Maximum likelihood estimator of the parameters. We v
+ alidate the method by using simulations of the SPDE. We show consistency a
+ nd asymptotic normality of the estimators\; the latter it could be proved 
+ using the Malliavin-Stein method. These would allow us to fit the model to
+  actual data.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-525ad4fa1aa2b930eace@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251202T143000Z
+DTEND:20251202T153000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Celia García Pareja: Diffus
+ ion limit for Markovian models of evolution in structured populations with
+  migration
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Diffusion limit for Markovian models of evolution in structured
+  populations with migration\nCelia García Pareja (KTH universitetsadjunkt
+ )\nSeminari: Models Estocàstics i Deterministes \n -- Cap plana web --\nA
+ pte per grau: No\n\nThe evolution of microbial subpopulations that migrate
+  within spatial structures has gained interest in recent years. Questions 
+ of relevance include\, for instance\, the ability of a migrant mutant to t
+ ake over the population (fixate). Estimating fixation probabilities is\, h
+ owever\, usually hindered by the lack of analytical formulas and by comput
+ ational complexity of simulation-based strategies when considering large p
+ opulations. In this work\, we study several population genetics models whe
+ re the population is divided into $D$ subpopulations (called demes) consis
+ ting of two types of individuals\, mutants and wild-types\, that evolve th
+ rough discrete Markovian updates. We prove that under certain assumptions 
+ all the considered models converge to the same diffusion approximation\, w
+ hich we call \\textit{universal}. This diffusion approximation is amenable
+  to simulation strategies that underly methods of statistical inference wh
+ ile significantly reducing computational costs. In all models\, each Marko
+ vian update follows two phases: First\, a local growth phase in each subpo
+ pulation\, where the growth of each type of individual depends on its fitn
+ ess\, and then a sampling phase that implements migration between subpopul
+ ations. Our proof relies on existing diffusion approximation results for d
+ egenerate diffusions\, see [1]\, but requires further technicalities due t
+ o fact that sample sizes in each deem are not necessarily fixed but change
+  randomly with each update.\nThis is joint work with Alia Abbara and Anne-
+ Florence Bitbol at EPF Lausanne.\n\n[1] Ethier\, S. N.. "A class of degene
+ rate diffusion processes occurring in population genetics." \\emph{Comm. P
+ ure Appl. Math.}\, vol.~29\, no.~5\, 1976\, pp.~483--493.\n\nhttps://mat.u
+ ab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-aa56bdb093b3d216053c@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251202T160000Z
+DTEND:20251202T170000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Ousmane Seydi: Mathematical 
+ Models for Understanding and Managing Biological Invasions 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Mathematical Models for Understanding and Managing Biological I
+ nvasions \nOusmane Seydi (Le Havre University Normandy)\nSeminari: Models 
+ Estocàstics i Deterministes \n -- Cap plana web --\nApte per grau: No\n\n
+  Invasive species pose major challenges for biodiversity and ecosystem man
+ agement. In this talk\, I will present recent mathematical approaches that
+  help explain how invasions emerge\, spread\, and can be controlled.\nAt t
+ he early stage of invasion\, when populations are small and subject to str
+ ong demographic fluctuations\, stochastic modeling provides insight into e
+ xtinction probabilities\, invasion thresholds\, and spreading speeds. Thes
+ e results offer a foundation for understanding how local conditions and di
+ spersal behavior determine whether an introduced species will persist or v
+ anish.\nI will then illustrate how these concepts apply to real ecological
+  systems\, focusing on the invasion of the Black Cherry (Prunus serotina) 
+ in French forests. An age-structured\, spatially explicit model captures h
+ ow habitat quality and seed dispersal interact to shape invasion patterns 
+ and persistence across landscapes.\nFinally\, I will discuss how mathemati
+ cal modeling and game-theoretic ideas can inform spatial control strategie
+ s\, comparing the outcomes of coordinated versus independent management ac
+ tions.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-f469274e0269847e2f4c@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260205T140038Z
+DTEND:20260205T150038Z
+SUMMARY:[Models Estocàstics i Deterministes ] Gerard Olivar-Tost: Modelos 
+ dinámicos para sistemas territoriales: integración de información satel
+ ital y prospectiva: Aplicaciones al uso del suelo y sectores productivos e
+ n la Región de Aysén
+LOCATION:Dpt Matematiques\, Seminari Planta 3 (C1/366)
+DESCRIPTION:Modelos dinámicos para sistemas territoriales: integración de
+  información satelital y prospectiva: Aplicaciones al uso del suelo y sec
+ tores productivos en la Región de Aysén\nGerard Olivar-Tost (Universidad
+  Católica del Maule\, Xile)\nSeminari: Models Estocàstics i Deterministe
+ s \n -- Cap plana web --\nApte per grau: No\n\n Esta charla presenta un en
+ foque de modelamiento matemático dinámico para el análisis prospectivo 
+ de sistemas territoriales\, basado en la integración de información prov
+ eniente de imágenes satelitales con herramientas de la teoría de sistema
+ s dinámicos. El trabajo se fundamenta en la formulación de modelos media
+ nte sistemas de ecuaciones diferenciales ordinarias que describen la evolu
+ ción temporal del uso del suelo y su interacción con variables productiv
+ as\, ambientales y antrópicas.\n\nLa información derivada de la observac
+ ión de la Tierra —como clasificaciones de cobertura y uso del suelo\, 
+ índices espectrales y variables climáticas\, incluyendo la cobertura niv
+ al— se incorpora al modelamiento como variables de estado\, forzantes ex
+ ternas o parámetros dinámicos. Estos modelos\, formulados inicialmente d
+ e manera determinista\, se extienden de forma natural para incluir compone
+ ntes estocásticas que permiten representar la variabilidad ambiental y la
+  incertidumbre asociada a los procesos territoriales.\n\nA través de estu
+ dios de caso vinculados a sectores económicos relevantes de la Región de
+  Aysén\, tales como sistemas agro-ganaderos y el manejo de ecosistemas na
+ turales\, se muestra cómo este enfoque permite construir escenarios prosp
+ ectivos\, analizar trayectorias futuras del uso del suelo y evaluar el imp
+ acto de distintas estrategias de manejo y políticas territoriales. El sem
+ inario enfatiza el rol del modelamiento dinámico como puente entre los da
+ tos satelitales y la toma de decisiones informada en planificación territ
+ orial y desarrollo sostenible.\n\nhttps://mat.uab.cat/departament/uab/semi
+ naris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0a15e35c968660c227aa@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260219T140034Z
+DTEND:20260219T150034Z
+SUMMARY:[Models Estocàstics i Deterministes ] Mohammud Foondun: Blowup Phe
+ nomena in Nonlinear Parabolic Stochastic Partial Differential Equations\n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Blowup Phenomena in Nonlinear Parabolic Stochastic Partial Diff
+ erential Equations\n\nMohammud Foondun (University of Strathclyde)\nSemina
+ ri: Models Estocàstics i Deterministes \nGrup de Topologia Algebràica\nA
+ pte per grau: No\n\nWe investigate blowup behavior in a class of nonlinear
+  parabolic stochastic partial differential equations driven by space–tim
+ e noise. Under suitable growth and regularity assumptions on the drift and
+  diffusion terms\, we discuss conditions that lead to almost sure blow-up 
+ of solutions in arbitrarily small time.\n\nhttps://mat.uab.cat/departament
+ /uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-80d3ff5ae949c453dc5d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260312T140050Z
+DTEND:20260312T150050Z
+SUMMARY:[Models Estocàstics i Deterministes ] Lluís Quer-Sardanyons: Conv
+ ergence in law for quasi-linear SPDEs \n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Convergence in law for quasi-linear SPDEs \n\nLluís Quer-Sarda
+ nyons (UAB)\nSeminari: Models Estocàstics i Deterministes \n -- Cap plana
+  web --\nApte per grau: No\n\nWe consider the quasi-linear stochastic wave
+  and heat equations in $\\mathbb{R}^d$ with $d\\in \\{1\,2\,3\\}$ and $d\\
+ geq 1$\, respectively\, and perturbed by an additive Gaussian noise which 
+ is white in time and has a homogeneous spatial correlation with spectral m
+ easure $\\mu_n$. We allow the Fourier transform of $\\mu_n$ to be a genuin
+ e distribution. Let $u^n$ be the mild solution to these equations. We prov
+ ide sufficient conditions on the measures $\\mu_n$ and the initial data to
+  ensure that $u^n$ converges in law\, in the space of continuous functions
+ \, to the solution of our equations driven by a noise with spectral measur
+ e $\\mu$\, where $\\mu_n\\to\\mu$ in some sense. We apply our main result 
+ to various types of noises\, such as the anisotropic fractional noise. We 
+ also show that we cover existing results in the literature\, such as the c
+ ase of Riesz kernels and the fractional noise with $d=1$. \n\nhttps://mat.
+ uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a41cf8f24c63c0c15020@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260429T130045Z
+DTEND:20260429T140045Z
+SUMMARY:[Models Estocàstics i Deterministes ] Jonathan Naffrichoux: Long-t
+ ime behavior and numerical analysis of SDEs with singular and dissipative 
+ coefficients 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Long-time behavior and numerical analysis of SDEs with singular
+  and dissipative coefficients \nJonathan Naffrichoux (Université de Pau e
+ t des Pays de l'Adour) \nSeminari: Models Estocàstics i Deterministes \n 
+ -- Cap plana web --\nApte per grau: No\n\nIn this talk we will discuss a p
+ articular class of stochastic differential equations (SDEs) driven by a fr
+ actional Brownian motion (fBm) with small Hurst parameter. To be more spec
+ ific\, we study the long-time behavior of equations with both a singular a
+ nd a dissipative drift\, motivated by the last developments in regularizat
+ ion by noise theory. This field has shown a huge progress since the introd
+ uction of the Stochastic Sewing Lemma in 2020 by Khoa Lê. The main idea o
+ f regularization by noise is to use the highly oscillatory behavior of the
+  fBm to prevent the solution from spending too much time in the regions wh
+ ere the drift may be ill-defined\, thus considerably extending the theory 
+ of well-posedness to a broader class of SDEs. Nevertheless\, the long-time
+  behavior for these kind of equations is much less understood\, mainly due
+  to the non-Markovian nature of the noise. In his 2003 article\, Martin Ha
+ irer used the theory of stochastic dynamical systems (SDS) to overcome thi
+ s problematic when the drift is smooth and dissipative. His idea is to cou
+ ple the solution with the past history of the noise\, thus obtaining a lif
+ ted dynamic that is Markovian over an infinite dimensional space. In recen
+ t works\, these two frameworks (regularization by noise theory and the the
+ ory of SDS) have been merged successfully\, hence showing the existence of
+  a unique invariant measure for SDEs with singular and dissipative coeffic
+ ients driven by the fBm. However\, other important features related to the
+  invariant measure are less understood\, such as the existence of a densit
+ y and/or numerical approximations. In this talk we will discuss existence 
+ and Gaussian bounds verified for such density. Furthermore\, we will intro
+ duce a tamed-Euler scheme to approximate the solutions in the long-time\, 
+ as well as the invariant measure itself.\n\n\nhttps://mat.uab.cat/departam
+ ent/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-e16a7763a8866f93eb2b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260527T130000Z
+DTEND:20260527T140000Z
+SUMMARY:[Models Estocàstics i Deterministes ] Carlo Marinelli: Well-posedn
+ ess of some dissipative semilinear SPDEs
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Well-posedness of some dissipative semilinear SPDEs\nCarlo Mari
+ nelli (University College London)\nSeminari: Models Estocàstics i Determi
+ nistes \n -- Cap plana web --\nApte per grau: No\n\nI shall report on some
+  recent results on existence and uniqueness of mild solutions to a class o
+ f semilinear stochastic evolution equations with additive noise. The linea
+ r part of the drift term is the generator of a compact semigroup of contra
+ ctions\, while the nonlinear part is only assumed to be the superposition 
+ operator associated to a decreasing function. Generalizations to the case 
+ where the semigroup of contractions is not compact will also be discussed.
+ \n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Models Estocàstics i Deterministes 
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

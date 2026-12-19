@@ -1,0 +1,251 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Estadística
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-b530409ec5c96db0f4f5@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241219T110000Z
+DTEND:20241219T120000Z
+SUMMARY:[Estadística] Pere Puig: Les tempestes tipus "Carrington" i la sev
+ a probabilitat d'ocurrència
+LOCATION:Fac. de Ciències\, Sala de Graus 2 (C5/1068)
+DESCRIPTION:Les tempestes tipus "Carrington" i la seva probabilitat d'ocurr
+ ència\nPere Puig (Universitat Autònoma de Barcelona)\nSeminari: Estadís
+ tica\n -- Cap plana web --\nApte per grau: Sí\n\nL'1 de Setembre de 1859 
+ es va produir una tempesta geomagnètica gegantina produïda per una flama
+ rada solar\, coneguda com l'esdeveniment de Carrington. La tempesta va ser
+  prou potent com per interrompre les comunicacions telegràfiques a tot el
+  mon\, enrampar als operadors de telègraf\, i fins i tot encendre el pape
+ r telegràfic a causa de les descàrregues elèctriques. Avui en dia\, una
+  tempesta geomagnètica semblant a la de Carrington seria catastròfica pe
+ r als sistemes elèctrics\, les comunicacions i una bona part de la nostra
+  tecnologia. En aquesta xerrada veurem com alguns models estadístics perm
+ eten estimar la probabilitat d'ocurrència d'una tempesta d'aquest tipus e
+ n un cert interval de temps.\n\nReferència:  https://www.nature.com/artic
+ les/s41598-019-38918-8\n\nhttps://mat.uab.cat/departament/uab/seminaris_no
+ u.php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-054c3b360d462216380a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250123T110000Z
+DTEND:20250123T120000Z
+SUMMARY:[Estadística] Aleix Ruiz de Villa: Descobrint el Perquè: presenta
+ ció del llibre "Causal Inference for Data Science"
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Descobrint el Perquè: presentació del llibre "Causal Inferenc
+ e for Data Science"\nAleix Ruiz de Villa\nSeminari: Estadística\n -- Cap 
+ plana web --\nApte per grau: Sí\n\nEls tests A/B i els assaigs controlats
+  són sovint costosos i inviables en entorns empresarials. La Inferència 
+ Causal per a la Ciència de Dades mostra tècniques per identificar causes
+  a partir de dades\, fins i tot sense experiments. Aquesta metodologia per
+ met entendre la causalitat per fer prediccions basades en dades i interven
+ ir per influir en resultats. Veurem alguns resultats pràctics a escenaris
+  empresarials reals.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.
+ php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-92743eee9f497c11ce93@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250213T110000Z
+DTEND:20250213T120000Z
+SUMMARY:[Estadística] Carme Viladrich: Calcula'm una omega: Com valorar la
+  fiabilitat de la puntuació total d'un qüestionari
+LOCATION: Sala de Graus (B3/012)\, Facultat d’Economia i Empresa\, UAB
+DESCRIPTION:Calcula'm una omega: Com valorar la fiabilitat de la puntuació
+  total d'un qüestionari\nCarme Viladrich (Universitat Autònoma de Barcel
+ ona)\nSeminari: Estadística\n -- Cap plana web --\nApte per grau: Sí\n\n
+ El qüestionari és una tècnica de recollida de dades econòmica que perm
+ et arribar a un gran nombre de participants per obtenir informació rellev
+ ant en Ciències Socials i de la Salut. Quan es vol derivar una puntuació
+  total\, com ara una suma (ponderada) de les preguntes\, convé aportar ev
+ idències de la fiabilitat d’aquesta puntuació en el grup d’estudi.\n
+ \nEl tradicional coeficient alfa de Cronbach (1951)\, utilitzat per aquest
+ a finalitat\, ha passat a competir amb diversos coeficients omega més sof
+ isticats (McDonald\, 1999). En aquesta xerrada\, presentarem els conceptes
+  necessaris per prendre decisions informades i calcular el coeficient adeq
+ uat segons el tipus de qüestionari i el grup d’estudi. Aquests contingu
+ ts es poden ampliar tot consultant els materials disponibles a \\url{https
+ ://ddd.uab.cat/record/173917}. També veurem com el debat es manté viu i 
+ s’estén cap a altres maneres d’agregar les respostes a un qüestionar
+ i\, incloent-hi l’anàlisi de xarxes (Psychometrika\, vol 87\, 2022). \n
+ \nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-af4ac8ee744c3b245879@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250410T100000Z
+DTEND:20250410T110000Z
+SUMMARY:[Estadística] Victor Navas: Modelització estadística d'esdevenim
+ ents extrems en Meteorologia Espacial: Impacte en Infraestructures Crítiq
+ ues
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:Modelització estadística d'esdeveniments extrems en Meteorolo
+ gia Espacial: Impacte en Infraestructures Crítiques\nVictor Navas\nSemina
+ ri: Estadística\n -- Cap plana web --\nApte per grau: Sí\n\nLa meteorolo
+ gia espacial constitueix una amenaça per a la seguretat i fiabilitat de l
+ es infraestructures crítiques modernes\, especialment aquelles que depene
+ n de sistemes de navegació global per satèl·lit (GNSS). En aquest conte
+ xt\, un dels fenòmens més preocupants són les fulguracions solars en l'
+ espectre de ràdio (SRBs\, Solar Radio Bursts)\, que poden afectar els sen
+ yals GNSS i comprometre la sincronització temporal utilitzada en la gesti
+ ó de xarxes elèctriques. A mesura que aquestes xarxes evolucionen cap a 
+ models intel·ligents amb una dependència creixent de sistemes de tempori
+ tzació precís\, la necessitat de comprendre i pronosticar aquests esdeve
+ niments esdevé més crítica que mai.\nEn aquesta xerrada\, explorarem la
+  modelització estadística dels SRBs per a proporcionar una avaluació m
+ és robusta de la probabilitat de SRBs extrems. Particularment\, examinare
+ m la utilitat de models basats en lleis de potència\, que s'han demostrat
+  essencials en altres fenòmens naturals. A més\, es discutirà l'estudi 
+ dels temps entre esdeveniments (inter-occurrence times)\, una eina fonamen
+ tal per a estimar la recurrència de SRBs d'alta intensitat. Estudis recen
+ ts han fet aproximacions en aquest sentit\, però basant-se en hipòtesis 
+ qüestionables que revisarem en detall.\nA més a més\, es presentarà un
+ a perspectiva més global sobre la meteorologia espacial i els seus efecte
+ s en sistemes tecnològics\, incloent-hi l'estudi d'irregularitats ionosf
+ èriques des d'una perspectiva multi-instrumental. Discutirem com la combi
+ nació de diferents fonts de dades pot millorar la detecció i modelitzaci
+ ó d'aquestes pertorbacions\, obrint la porta a estratègies de mitigació
+  més eficients.\nAmb tots aquests estudis\, pretenem aportar eines més p
+ recises per a l'estimació del risc associat als fenòmens de meteorologia
+  espacial i contribuir al desenvolupament de sistemes més resilients dava
+ nt d'aquestes amenaces.\n\nhttps://mat.uab.cat/departament/uab/seminaris_n
+ ou.php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d419257447ee304fcbf6@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250528T100000Z
+DTEND:20250528T110000Z
+SUMMARY:[Estadística] Joan del Castillo: Probabilitats sense risc
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:Probabilitats sense risc\nJoan del Castillo (UAB)\nSeminari: Es
+ tadística\n -- Cap plana web --\nApte per grau: Sí\n\nPer tal d’avalua
+ r els riscos dels mercats financers introduirem una nova desigualtat que p
+ ermet estimar probabilitats sense el risc de model\, basada en una versió
+  millorada de la desigualtat de Markov i en els estadístics d’ordre. En
+ s interessa especialment calcular probabilitats més enllà del rang de le
+ s observacions disponibles\, on fins ara l’estadística no-paramètrica 
+ clàssica no era aplicable. \nEls nous mètodes que presentem permeten un 
+ ampli ventall d’aplicacions\, doncs simplement demanen la hipòtesi de e
+ sperança finita\, és a dir que es pugui fer servir la llei dels grans no
+ mbres. \nCompararem els resultats amb dades del Dow Jones Industrial en un
+  període llarg que compren la crisi del Covid de 2020. Els resultats es c
+ ontrasten amb els proporcionats per la teoria del valor extrem i altres mo
+ dels alternatius\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.ph
+ p
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-9dadd9d23d91d7a6c2c2@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250718T101500Z
+DTEND:20250718T111500Z
+SUMMARY:[Estadística] Manuel Higueras: Diseño óptimo para modelos de cal
+ ibración en la biodosimetría citogenética
+LOCATION:Fac. de Ciències\, Aula C3/028
+DESCRIPTION:Diseño óptimo para modelos de calibración en la biodosimetr
+ ía citogenética\nManuel Higueras (Universidad de La Rioja)\nSeminari: Es
+ tadística\n -- Cap plana web --\nApte per grau: Sí\n\nLa biodosimetría 
+ citogenética estudia la cuantificación del daño a nivel cromosómico qu
+ e produce la radiación ionizante en los humanos. Establece biomarcadores 
+ que son útiles para poder estimar las dosis de radiación ionizante a la 
+ que un sujeto ha sido sometido en un escenario de sobreexposición. La est
+ imación de dosis absorbida es importante para coordinar las evaluaciones 
+ de riesgo y el adecuado tratamiento clínico para los individuos sobreexpu
+ estos.\nEl efecto a escala celular de la dosis de radiación ionizante abs
+ orbida por humanos se calibra a través de curvas de dosis-repuesta. Para 
+ construir estas curvas\, muestras de sangre humana son irradiadas in vitro
+  a distintos niveles de dosis\, normalmente entre 0 y 5 Gy\, simulando irr
+ adiación total del cuerpo. Después\, se hace el recuento de anomalías e
+ n las distintas células sanguíneas. En los escenarios de irradiación m
+ ás típicos se asume que el número de anomalías por célula se distribu
+ ye según una Poisson cuya esperanza tiene un efecto cuadrático de la dos
+ is absorbida.\nEn esta exposición se introduce un marco desarrollado para
+  la aplicación de métodos de diseño óptimo de experimentos a las curva
+ s de dosis-respuesta de biodosimetría citogenética con respuestas que se
+  ajusten a la distribución de Poisson. Este trabajo incluye la propuesta 
+ de un criterio de optimización para la calibración estadística. Además
+ \, para que los diseños sean más prácticos\, los requisitos experimenta
+ les provenientes de los expertos en biodosimetría citogenética pueden se
+ r implementados a través de restricciones que definen diseños subóptimo
+ s.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b19dabb9a0be659c7d17@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251127T110000Z
+DTEND:20251127T120000Z
+SUMMARY:[Estadística] Núria Folguera: The perfect `prescription': the use
+  of statistical modelling in pharma
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:The perfect `prescription': the use of statistical modelling in
+  pharma\nNúria Folguera (Laboratoris AstraZeneca)\nSeminari: Estadística
+ \n -- Cap plana web --\nApte per grau: Sí\n\nDid you know that for a drug
+  to be approved (for a specific indication) by the relevant regulatory age
+ ncies\, a mathematical model using patient data needs to be developed? Hav
+ e you ever wondered why certain drugs have different doses depending\, for
+  example\, on individuals’ body weight?\n\nIn this talk\, I will aim to 
+ review some of the mathematical modelling work existing behind the scenes 
+ in the pharmaceutical industry. For example\, I will explain how to derive
+  the so-called population pharmacokinetic (popPK) models\, based on non-li
+ near mixed effects (NLME) modelling\, and how they are used for exposure-r
+ esponse analysis\, which include analysis on safety and efficacy of the dr
+ ug.\n\nI hope that\, by the end of the talk\, you all feel that you got th
+ e `right dose' to meet your expectations!\n\n\nhttps://mat.uab.cat/departa
+ ment/uab/seminaris_nou.php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-48e446b980a28a7a0940@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260319T110000Z
+DTEND:20260319T120000Z
+SUMMARY:[Estadística] Bodin Thomas: {\\Huge Estimación de variaciones es
+ pacio-temporales de exponentes de leyes de potencia: aplicación a terremo
+ tos}
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:{\\Huge Estimación de variaciones espacio-temporales de expon
+ entes de leyes de potencia: aplicación a terremotos}\nBodin Thomas (Insti
+ tut de Ciències del Mar - CSIC)\nSeminari: Estadística\n -- Cap plana we
+ b --\nApte per grau: Sí\n\nMuchos fenómenos naturales pueden describirse
+  con procesos puntuales cuyas intensidades siguen distribuciones de cola p
+ esada\, como ocurre en terremotos\, avalanchas\, ciclones tropicales e inu
+ ndaciones. En las distribuciones de ley de potencia\, el exponente caracte
+ riza la frecuencia relativa de eventos pequeños y grandes\, y sus variaci
+ ones espacio-temporales pueden aportar información sobre los procesos fí
+ sicos subyacentes. Por ejemplo\, cambios en el exponente de la distribuci
+ ón de magnitudes sísmicas se han asociado con procesos preparatorios que
+  preceden a grandes terremotos.\nLa estimación de este exponente presenta
+  varias dificultades. Los eventos de baja magnitud suelen faltar en los da
+ tos observacionales debido al nivel mínimo de detección que varía en el
+  espacio y el tiempo\, lo que puede alterar las estimaciones del exponente
+ . Además\, determinar la resolución espacio-temporal adecuada para anali
+ zar sus variaciones no es trivial. Para abordar estos problemas\, se propo
+ ne un enfoque transdimensional que permite estimar variaciones espacio-tem
+ porales del exponente de la ley de potencia sin fijar una resolución a pr
+ iori. El método se ilustra mediante aplicaciones en sismología estadíst
+ ica centradas en la distribución de magnitudes de los terremotos.\n\nhttp
+ s://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Estadística
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

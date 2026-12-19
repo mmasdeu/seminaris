@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Col·loqui
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-0ce18ce2c23ae4bb5e15@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260520T100026Z
+DTEND:20260520T110026Z
+SUMMARY:[Col·loqui] Martín Sombra: La grandesa dels punts petits: una exc
+ ursió a la teoria aritmètica de l'equidistribució
+LOCATION:Fac. de Ciències\, Sala de Graus
+DESCRIPTION:La grandesa dels punts petits: una excursió a la teoria aritm
+ ètica de l'equidistribució\nMartín Sombra (ICREA\, UB\, CRM)\nSeminari:
+  Col·loqui\n -- Cap plana web --\nApte per grau: Sí\n\nL'alçada d'un pu
+ nt algebraic mesura la seva complexitat aritmètica és a dir\, la complex
+ itat de les seves coordenades. Les altures són una eina fonamental en la 
+ teoria dels nombres\, i tenen un paper clau en resultats cèlebres com el 
+ teorema de Faltings\, que va establir la conjectura de Mordell de 1922 que
+  les corbes algebraiques de gènere almenys dos només tenen un nombre fin
+ it de punts racionals. Entre les seves moltes propietats\, destaca l'equid
+ istribució de punts petits. Aquest fenomen no és només bonic per si mat
+ eix\, sinó que també té aplicacions a problemes sobre interseccions imp
+ robables com la conjectura de Bogomolov. En aquesta xerrada explicaré qu
+ è significa l'equidistribució de punts petits (inclòs l'exemple clàssi
+ c d'arrels de la unitat sobre la circumferència unitat)\, esbossaré per 
+ què es compleix en diversos contextos i revisaré alguns resultats recent
+ s (i no tan recents).\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou
+ .php
+CATEGORIES:Col·loqui
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-e9dc5b8b3b95d776f1cc@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261202T110000Z
+DTEND:20261202T120000Z
+SUMMARY:[Col·loqui] Tere Martínez Seara: Dinàmica caòtica i Moviments O
+ scil·latoris en el Problema Pla dels Tres Cossos (NOVA DATA)
+LOCATION:Aula Josep Vendrell (C0/-140)
+DESCRIPTION:Dinàmica caòtica i Moviments Oscil·latoris en el Problema Pl
+ a dels Tres Cossos (NOVA DATA)\nTere Martínez Seara\nSeminari: Col·loqui
+ \nDepartament de Matemàtiques de la UAB\nApte per grau: Sí\n\nL'any 1922
+ \, Jean Chazy va classificar els possibles moviments finals en el problema
+ \ndels tres cossos basant-se en el comportament asimptòtic dels cossos qu
+ an el temps\ntendeix a l'infinit. Tot i que Chazy va proporcionar exemples
+  explícits per a règims com\nel moviment hiperbòlic (on totes les dist
+ àncies mútues creixen amb velocitats\npositives)\, el moviment hiperbòl
+ ic-el·líptic (on un sistema binari roman acotat mentre el\ntercer cos s'
+ escapa amb velocitat positiva)\, els estats parabòlics (on totes les\ndis
+ tàncies mútues creixen amb velocitats que decreixen cap a zero) i el mov
+ iment\nparabòlic-el·líptic (on un sistema binari roman acotat mentre el
+  tercer cos s'escapa\namb una velocitat que decreix cap a zero)\, l'exist
+ ència de moviments oscil·latoris va\nromandre com un problema obert. Aqu
+ estes trajectòries tan complexes —en les quals\nles distàncies mútues
+  entre els cossos satisfan un límit superior infinit però el límit\ninf
+ erior roman finit— es consideraven històricament molt elusives. En aque
+ sta xerrada\,\nrepassarem les fites històriques i els resultats d'existè
+ ncia previs de moviments\noscil·latoris en diferents variants del problem
+ a dels tres cossos\, fins a arribar al nostre\nresultat recent. Concretame
+ nt\, abordarem la demostració rigorosa d'aquestes\ntrajectòries oscil·l
+ atòries en el problema pla dels tres cossos per a masses positives\nquals
+ sevol i no iguals. Mitjançant la implementació d'eines modernes de dinà
+ mica\nhiperbòlica i construcció de conjunts invariants conjugats a un Sh
+ ift de Bernoulli\nd'infinits símbols a prop de les fronteres de l'infinit
+ \, establim l'existència d'aquests\nmoviments caòtics i oscil·latoris.\
+ n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Col·loqui
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

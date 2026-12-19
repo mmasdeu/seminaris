@@ -1,0 +1,847 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Anàlisi
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-489f1fd523abe60ca6f2@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241219T083918Z
+DTEND:20241219T093918Z
+SUMMARY:[Anàlisi] Antoine Detaille: Analytical obstructions to the weak ap
+ proximation of Sobolev mappings into manifolds
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Analytical obstructions to the weak approximation of Sobolev ma
+ ppings into manifolds\nAntoine Detaille (Université Claude Bernard Lyon 1
+ )\nSeminari: Anàlisi\nGrup de Topologia Algebràica\nApte per grau: No\n\
+ nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-6d51364dc68c2b337aaf@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241219T140000Z
+DTEND:20241219T150000Z
+SUMMARY:[Anàlisi] Antoine Detaille: Analytical obstructions to the weak ap
+ proximation of Sobolev mappings into manifolds
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Analytical obstructions to the weak approximation of Sobolev ma
+ ppings into manifolds\nAntoine Detaille (Université Claude Bernard Lyon 1
+ )\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nIn a str
+ iking contrast with the situation for classical linear spaces\, it is know
+ n that smooth maps need not be dense in Sobolev spaces of mappings into a 
+ compact manifold.\nWhile situations where strong density of smooth mapping
+ s occurs are completely characterized since the seminal work of F. Bethuel
+  (1991) and its subsequent generalizations\, the weak approximation proble
+ m remains widely open.\nIn this talk\, I will explain the history of these
+  density questions in Sobolev spaces of mappings\, having as a motivation 
+ and final goal a recent result obtained with Jean Van Schaftingen (IRMP\, 
+ UCLouvain)\, featuring a new construction to produce analytical obstructio
+ ns to the weak approximation property of Sobolev mappings.\n\nhttps://mat.
+ uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-542cfc8c928579d9a3e9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250116T140000Z
+DTEND:20250116T150000Z
+SUMMARY:[Anàlisi] Jaume de Dios Pont: Convex sets can have interior hot sp
+ ots
+LOCATION:CRM
+DESCRIPTION:Convex sets can have interior hot spots\nJaume de Dios Pont (ET
+ H Zurich)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\n
+ A homogeneous\, insulated object with a non-uniform initial temperature wi
+ ll eventually reach thermal equilibrium. The Hot Spots conjecture addresse
+ s which point in the object takes the longest to reach this equilibrium: W
+ here is the maximum temperature attained as time progresses?\n\nRauch init
+ ially conjectured that points attaining the maximum temperature would appr
+ oach the boundary for larger times. Burdzy and Werner disproved the conjec
+ ture for planar domains with holes. Kawohl\, and later Bañuelos-Burdzy\, 
+ conjectured that the conjecture should still hold for convex sets of all d
+ imensions. \n\nThis talk will draw inspiration from a recurrent theme in c
+ onvex analysis: almost every dimension-free result in convex analysis has 
+ a natural log-concave extension. We will motivate and construct the log-co
+ ncave analog of the Hot Spots conjecture\, and then disprove it. Using thi
+ s log-concave construction\, we will show that the hot spots conjecture fo
+ r convex sets is false.\n\n\nhttps://mat.uab.cat/departament/uab/seminaris
+ _nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-24fdc9b096d4c6273c9d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250130T140000Z
+DTEND:20250130T150000Z
+SUMMARY:[Anàlisi] Oscar Domínguez: Affine Moser-Trudinger and Morrey ineq
+ ualities
+LOCATION:CRM
+DESCRIPTION:Affine Moser-Trudinger and Morrey inequalities\nOscar Domíngue
+ z (CUNEF Universidad)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per 
+ grau: No\n\nIn this talk we establish affine versions of fractional Moser-
+ Trudinger and Morrey inequalities\, that are stronger than the Euclidean. 
+ These results are limiting cases of affine fractional Sobolev inequalities
+  obtained recently by Haddad and Ludwig. This is a joint work with S. Tikh
+ onov (CRM)\, Y. Li\, D. Yang\, W. Yuan (Beijing).\n\nhttps://mat.uab.cat/d
+ epartament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-57d0644b933d1bc605c4@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250227T140000Z
+DTEND:20250227T150000Z
+SUMMARY:[Anàlisi] Alexander Volberg: How to learn N by N matrix by asking 
+ log log N question using dimension free Bernstein—Remez inequality\n
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:How to learn N by N matrix by asking log log N question using d
+ imension free Bernstein—Remez inequality\n\nAlexander Volberg (Michigan 
+ State University/Hausdorff Center of Mathematics)\nSeminari: Anàlisi\n --
+  Cap plana web --\nApte per grau: No\n\nSuppose you wish to find a $2^n$ b
+ y $2^n$ matrix by asking this matrix question that it honestly answers. Fo
+ r example you can ask question "What is your $(1\,1)$ element?"\nObviously
+  you will need exponentially many questions like that. But if one knows so
+ me information on Fourier side one can ask only log n questions if they ar
+ e carefully randomly chosen.Of course one pays the price: first of all one
+  would find the matrix only with high confidence (high probability bigger 
+ than 1-$\\delta$)\, secondly with the error $\\epsilon$. Such learning is 
+ known as PAC learning\, PAC stands for `probably approximately correct’.
+  \nThe origins of the problem are in theoretical computer science\, but th
+ e methods are pure harmonic analysis and probability.\nI will explain how 
+ this can be done using harmonic analysis and probability. The main ingredi
+ ent is dimension free Bernstein—Remez inequality.\n\nhttps://mat.uab.cat
+ /departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ced4cedae1840bbb09aa@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250313T140000Z
+DTEND:20250313T150000Z
+SUMMARY:[Anàlisi] José González Llorente: The Liouville theorem for disc
+ rete nonlinear equations
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:The Liouville theorem for discrete nonlinear equations\nJosé G
+ onzález Llorente (Universidad Complutense de Madrid)\nSeminari: Anàlisi\
+ n -- Cap plana web --\nApte per grau: No\n\nThe interest in harmonic funct
+ ions on graphs goes back to the XIXth century\, closely related to electri
+ cal networks and random walks. Discrete Potential Theory is nowadays a dyn
+ amic field\, with plenty of connections and applications to different area
+ s of pure and applied mathematics.\n\nAs in the continuous case\, the Liou
+ ville and Harnack properties are also fundamental tools in the discrete se
+ tting. After reviewing some background and known facts\, we will discuss a
+  recent Liouville-type result for a certain class of nonlinear equations o
+ n lattices. (Joint work with T. Adamowicz\, Warsaw).\n\n\n\nhttps://mat.ua
+ b.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-7300328ffc819fbec523@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250320T110000Z
+DTEND:20250320T120000Z
+SUMMARY:[Anàlisi] Alan Chang: Venetian blinds\, digital sundials\, and eff
+ icient coverings
+LOCATION:CRM
+DESCRIPTION:Venetian blinds\, digital sundials\, and efficient coverings\nA
+ lan Chang (Washington University in St. Louis)\nSeminari: Anàlisi\n -- Ca
+ p plana web --\nApte per grau: No\n\nDavies's efficient covering theorem s
+ tates that we can cover any measurable set in the plane by lines without i
+ ncreasing the total measure. This result has a dual formulation\, known as
+  Falconer's digital sundial theorem\, which states that we can construct a
+  set in the plane to have any desired projections\, up to null sets. The a
+ rgument relies on a Venetian blind construction\, a classical method in ge
+ ometric measure theory. In joint work with Alex McDonald and Krystal Taylo
+ r\, we study a variant of Davies's efficient covering theorem in which we 
+ replace lines with curves. This has a dual formulation in terms of nonline
+ ar projections.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-7e892c34d9c0d2e5eb03@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250410T130000Z
+DTEND:20250410T140000Z
+SUMMARY:[Anàlisi] Marc Magaña: Continuity of the solution map to some act
+ ive scalar\nequations in Hölder and Zygmund spaces
+LOCATION:CRM
+DESCRIPTION:Continuity of the solution map to some active scalar\nequations
+  in Hölder and Zygmund spaces\nMarc Magaña (UAB)\nSeminari: Anàlisi\n -
+ - Cap plana web --\nApte per grau: No\n\nIn this talk\, we explore the con
+ tinuity properties of the solution map\, in Hölder and Zygmund spaces\, t
+ o a class of nonlinear transport equations in \\(\\mathbb{R}^n\\). The vel
+ ocity field in these equations is given by the convolution of the density 
+ with a kernel that is homogeneous of degree \\(-(n-1)\\) and smooth away f
+ rom the origin. This setting encompasses significant models\, including th
+ e 2D Euler equations and the 3D surface quasi-geostrophic (SQG) equations.
+  \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-984289164d38b91474be@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250424T130000Z
+DTEND:20250424T140000Z
+SUMMARY:[Anàlisi] Pablo Hidalgo-Palencia: Parabolic uniform rectifiability
+  and the Dirichlet problem with Lp data and variable coefficients
+LOCATION:CRM
+DESCRIPTION:Parabolic uniform rectifiability and the Dirichlet problem with
+  Lp data and variable coefficients\nPablo Hidalgo-Palencia (ICMAT - Univer
+ sidad Complutense de Madrid)\nSeminari: Anàlisi\n -- Cap plana web --\nAp
+ te per grau: No\n\nIt is a very recent result of Bortz\, Hofmann\, Martell
+  and Nyström (in combination with earlier works of Hofmann\, Lewis and Mu
+ rray) that the Dirichlet problem for the heat equation is well-posed\, wit
+ h lateral data in Lp\, exactly in the domains whose boundary is a (parabol
+ ic) Lipschitz graph with the additional property that the graph has a half
+ -time derivative in BMO. They show that this condition\, that could possib
+ ly look artificial at first glance\, is actually optimal.\n\nIn this talk\
+ , we show an extension of this result beyond the heat equation. Concretely
+ \, we are able to prove that\, for a family of coefficients satisfying a C
+ arleson measure condition "of L1 type"\, it is necessary that half-time de
+ rivatives are in BMO in order to obtain well-posedness of the Dirichlet pr
+ oblem.\n\nThis is joint work with Simon Bortz\, Sandra Ferris and Steve Ho
+ fmann.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-cd6c1a3f20c74c76db5d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250508T130000Z
+DTEND:20250508T140000Z
+SUMMARY:[Anàlisi] Àlex Rodriguez: Every circle homeomorphism is the compo
+ sition of two conformal weldings
+LOCATION:CRM
+DESCRIPTION:Every circle homeomorphism is the composition of two conformal
+  weldings\nÀlex Rodriguez (Stony Brook University)\nSeminari: Anàlisi\n
+  -- Cap plana web --\nApte per grau: No\n\nConformal welding homeomorphism
+ s are circle homeomorphisms that arise naturally in Teichmuller theory\, M
+ athematical physics and dynamics. It is well known that not every circle h
+ omeomorphism is a conformal welding. However\, in this talk we will see th
+ at every orientation-preserving circle homeomorphisms is the composition o
+ f two conformal weldings\, which implies that conformal weldings are not c
+ losed under composition. Our approach uses the log-singular maps introduce
+ d by Bishop. The main tool that we introduce are log-singular sets\, which
+  are zero capacity sets that admit a log-singular map that maps their comp
+ lement to a zero capacity set.\n\nhttps://mat.uab.cat/departament/uab/semi
+ naris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b095e56cf7cb34a4f3c9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250522T130000Z
+DTEND:20250522T140000Z
+SUMMARY:[Anàlisi] Jose A. Carrillo: Global minimizers of Interaction Energ
+ ies\n
+LOCATION:CRM
+DESCRIPTION:Global minimizers of Interaction Energies\n\nJose A. Carrillo (
+ University of Oxford)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per 
+ grau: No\n\nI will review the existence and uniqueness of global minimizer
+ s for interaction energy functionals. Euler-Lagrange equations in the infi
+ nity wasserstein distance will be discussed. Based on linear convexity/con
+ cavity arguments\, qualitative properties of the global minimizers will al
+ so be treated. Anisotropic singular potentials appearing in dislocations w
+ ill be shown to have rich qualitative properties with loss of dimension an
+ d ranges of explicit minimizers. This talk will be based on several works 
+ in collaboration with Ruiwen Shu.\n\nhttps://mat.uab.cat/departament/uab/s
+ eminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a611c2aaffbc5d265a05@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250703T130000Z
+DTEND:20250703T140000Z
+SUMMARY:[Anàlisi] Banhirup Sengupta: Morrey-Lorentz estimates for Hodge-Ma
+ xwell systems
+LOCATION:CRM
+DESCRIPTION:Morrey-Lorentz estimates for Hodge-Maxwell systems\nBanhirup Se
+ ngupta (Indian Institute of Science)\nSeminari: Anàlisi\n -- Cap plana we
+ b --\nApte per grau: No\n\nWe will discuss about the boundary regularity i
+ n Morrey-Lorentz spaces for weak solutions to the following linear system 
+ of differential forms with regular anisotropic coefficients\n	$$\n	d^{\\as
+ t}\\left(A d\\omega\\right) + B^{T}dd^{\\ast}\\left(B\\omega\\right) =\\la
+ mbda B\\omega + f \\text{ in } \\Omega\,\n	$$\n	with either $\\nu \\wedge 
+ \\omega$ and $\\nu \\wedge d^{\\ast}\\left(B\\omega\\right)$ or $\\nu\\lrc
+ orner B\\omega$ and $\\nu\\lrcorner \\left(A d\\omega\\right)$ prescribed 
+ on $\\partial\\Omega$. Applications to Hodge decomposition in Morrey-Loren
+ tz spaces\, Gaffney-type inequalities\, and estimates for related systems 
+ such as Hodge-Maxwell and 'div-curl' systems will be discussed.\\\\\n	This
+  talk is based on a joint work with S.Sil. \n\nhttps://mat.uab.cat/departa
+ ment/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-cc6fdc9f236c345404f0@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251009T130000Z
+DTEND:20251009T140000Z
+SUMMARY:[Anàlisi] Carmelo Puliatti: Gradients of single layer potentials f
+ or elliptic operators with coefficients of DMO-type and applications to el
+ liptic measure
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Gradients of single layer potentials for elliptic operators wit
+ h coefficients of DMO-type and applications to elliptic measure\nCarmelo P
+ uliatti (UAB)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No
+ \n\n\nWe study a uniformly elliptic operator $L_A$ in divergence form\, as
+ sociated with an $(n+1)\\times(n+1)$ matrix $A$ with real\, bounded\, and 
+ possibly non-symmetric coefficients. Assuming that a suitable $L^1$-mean o
+ scillation of the coefficients of $A$ satisfies a Dini-type condition\, we
+  establish a rectifiability criterion for Radon measures in terms of the o
+ perator\n\\[\nT_\\mu f(x) = \\int \\nabla_x \\Gamma_A(x\, y) f(y)\\\, d\\m
+ u(y)\,\n\\]\nwhere $\\Gamma_A(x\, y)$ denotes the fundamental solution ass
+ ociated with $L_A$.\n\nIn combination with a $Tb$ theorem for $T_\\mu$\, t
+ his criterion yields both qualitative and quantitative rectifiability resu
+ lts in the context of one- and two-phase free boundary problems for ellipt
+ ic measures.\n\nThis is joint work with Andrea Merlo and Mihalis Mourgoglo
+ u.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-680f7244cc69a8ae49a7@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251022T130000Z
+DTEND:20251022T140000Z
+SUMMARY:[Anàlisi] Kristina Oganesyan: Quadratic spectral concentration of 
+ characteristic functions
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Quadratic spectral concentration of characteristic functions\nK
+ ristina Oganesyan (Ghent University)\nSeminari: Anàlisi\n -- Cap plana we
+ b --\nApte per grau: No\n\nA theorem of Donoho and Stark states that decre
+ asing rearrangement increases the quadratic spectral concentration of a sq
+ uare integrable function supported on a sufficiently small set. Importantl
+ y\, their condition on the smallness of the support turns out to be necess
+ ary. In this talk\, we restrict ourselves to considering only characterist
+ ic functions and\, in this setting\, we are able to relax the condition of
+  Donoho and Stark. We also discuss various properties of the sets of fixed
+  measure maximizing the quadratic spectral concentration of their characte
+ ristic functions. As a corollary\, we obtain a sharp (up to a constant) es
+ timate for the $L^2$-norms of non-harmonic trigonometric polynomials with 
+ alternating coefficients $\\pm 1$.\n\nhttps://mat.uab.cat/departament/uab/
+ seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-2b89c00c0a25a22245d3@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:[Anàlisi] Alberto Dayan: Cyclicity of singular inner functions on 
+ Besov and coefficient spaces
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Cyclicity of singular inner functions on Besov and coefficient 
+ spaces\nAlberto Dayan (Universitat Autònoma de Barcelona)\nSeminari: Anà
+ lisi\n -- Cap plana web --\nApte per grau: No\n\nThe first goal of this ta
+ lk is to give a brief introduction and motivation to the theory of Carleso
+ n measures and cyclic functions in the setting of spaces of analytic funct
+ ions.\n	\n	In the second goal is to show the existence of singular inner f
+ unctions that are cyclic in some Besov-type spaces. Our condition relies o
+ nly on the second modulus of continuity of the underlying singular measure
+ \, and hence is far more treatable than the one provided by Anderson\, Fer
+ nández and Shields in the setting of the small Bloch space. \n	\n	Time pe
+ rmitting\, we will comment on some open problems regarding Carleson measur
+ e for the Besov spaces that we consider. \n	\n	This talked is based on a j
+ oint work with Daniel Seco.\n\nhttps://mat.uab.cat/departament/uab/seminar
+ is_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ddff79f9d993522469b8@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251113T140000Z
+DTEND:20251113T150000Z
+SUMMARY:[Anàlisi] Joan Hernández: Caloric capacities of Cantor sets
+LOCATION:CRM
+DESCRIPTION:Caloric capacities of Cantor sets\nJoan Hernández (Universitat
+  Autònoma de Barcelona)\nSeminari: Anàlisi\n -- Cap plana web --\nApte p
+ er grau: No\n\nThe study of removable singularities focuses on characteriz
+ ing the sets that allow extensions of solutions to partial differential eq
+ uations (PDEs). In this way\, it builds a bridge between this area and the
+  metric–geometric properties of sets that\, in some sense\, do not pose 
+ an obstacle when solving such equations\, the so-called removable sets. At
+  this point\, capacities play a key role. These functions assign a non-neg
+ ative value to subsets of the ambient space and satisfy the property that 
+ those with zero value are precisely the ones that are removable for the PD
+ E associated with the capacity.\nThe study of capacities has been extensiv
+ e in the elliptic setting\, and there has recently been growing interest i
+ n extending this theory to the parabolic case. In this talk\, we will intr
+ oduce capacities associated with the classical heat equation\, as well as 
+ with its fractional variants\, and we will characterize the capacity of ce
+ rtain Cantor sets. These sets are important in this context because they p
+ rovide examples of removable sets that are nonetheless maximal in a dimens
+ ional sense. We will present recent results we have obtained for parabolic
+  Lipschitz capacities and compare them with classical results.\n\nhttps://
+ mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-cc08b47563365be01021@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251127T140000Z
+DTEND:20251127T150000Z
+SUMMARY:[Anàlisi] Carlos Mudarra: Characterizations for arbitrary Békoll
+ é-Bonami weights
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Characterizations for arbitrary Békollé-Bonami weights\nCarlo
+ s Mudarra (NTNU\, Trondheim)\nSeminari: Anàlisi\n -- Cap plana web --\nAp
+ te per grau: No\n\nWe precisely characterize the relationships between the
+  reverse Hölder inequality\, the Fujii-Wilson condition\, the Békollé-B
+ onami condition\, the B_infty condition\, and the reverse Jensen inequalit
+ y\, for arbitrary weights over Carleson boxes in the unit disc. This is ac
+ hieved by introducing new side conditions that turn out to be necessary an
+ d sufficient. The side conditions are simple and testable\, and can be int
+ erpreted as integral versions of the much stronger condition of bounded hy
+ perbolic oscillation\, which has been considered earlier in the literature
+ .\nThis is a joint work with Karl-Mikael Perfekt. \n\nhttps://mat.uab.cat/
+ departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-bef76f813e97c948908d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251127T150000Z
+DTEND:20251127T160000Z
+SUMMARY:[Anàlisi] Jakob Hultgren: SYZ Mirror Symmetry and Optimal Transpor
+ t on Polytopes
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:SYZ Mirror Symmetry and Optimal Transport on Polytopes\nJakob H
+ ultgren (Umeå University)\nSeminari: Anàlisi\n -- Cap plana web --\nApte
+  per grau: No\n\nA long-standing conjecture motivated by Mirror Symmetry p
+ redicts that Calabi-Yau manifolds close to large complex structure limits 
+ admit special Lagrangian torus fibrations. A recent breakthrough reduces a
+  weak version of this conjecture to a PDE problem in a tropical setting. I
+  will explain some of this and how optimal transport theory fits well into
+  this PDE problem. In particular\, I will present results concerning a set
+ ting of hypersurfaces in toric Fano manifolds\, where the PDE problem is s
+ et on the boundary of a polytope. This is based on joint work with Rolf An
+ dreasson\, Thibaut Delcroix\, Mattias Jonsson\, Enrica Mazzon and Nick McC
+ leerey.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0f37d66ab6eba937e018@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251211T140059Z
+DTEND:20251211T150059Z
+SUMMARY:[Anàlisi] Yingying Cai: Quantitative Unique Continuation for the 
+ Neumann Problem in Planar $C^{1\,\\alpha}$ Domains
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Quantitative Unique Continuation for the Neumann Problem in Pla
+ nar $C^{1\,\\alpha}$ Domains\nYingying Cai (Universitat Autònoma de Barc
+ elona)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nIn 
+ this paper\, we study the quantitative unique continuation property of sec
+ ond-order elliptic operators under vanishing Neumann boundary conditions o
+ ver $C^{1\,\\alpha}$ domains in two dimensions. Combining the monotonicity
+  formula with the tool of quasiconformal mapping in two dimensions\, we es
+ tablish an almost sharp upper bound for the doubling index\, which further
+  implies an explicit bound on the size of level sets. As byproducts\, vani
+ shing orders\, critical points\, Cauchy uniqueness\, and related topics ar
+ e also discussed.\n\nThis is joint work with Jinping Zhuge.\n\nhttps://mat
+ .uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-7a5ea1f26f2555a05325@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260129T140037Z
+DTEND:20260129T150037Z
+SUMMARY:[Anàlisi] Fausto Di Biase: On Tangential and Projectively Adjacent
+  Approach Regions
+LOCATION:CRM
+DESCRIPTION:On Tangential and Projectively Adjacent Approach Regions\nFaust
+ o Di Biase (Università "G. D'Annunzio" di Chieti-Pescara)\nSeminari: Anà
+ lisi\n -- Cap plana web --\nApte per grau: No\n\nIn 1906 Fatou proved that
+  bounded holomorphic functions on the unit disc converge a.e. on the bound
+ ary along nontangential approach regions. In 1927 Littlewood proved a “n
+ egative” result\, i.e.\, that a.e. convergence fails for certain approac
+ h regions: More precisely\, it fails for the rotationally invariant famili
+ es of tangential approach regions that end curvilinearly at the boundary. 
+ The fact that tangential approach regions which end sequentially at the bo
+ undary may instead be very well conducive to a.e. convergence was understo
+ od more recently by W. Rudin (in 1979) and A. Nagel and E.M. Stein (in 198
+ 4)\, in contributions that provided additional and much needed insight\, a
+ nd that prompted the question of giving an a priori description of those f
+ amilies of tangential approach regions which end sequentially at the bound
+ ary and for which a.e. convergence fails. Our main result is the first one
+  of this kind. Indeed\, we prove the failure of a.e. convergence for a cla
+ ss of approach regions\, introduced in this work\, which we call projectiv
+ ely adjacent\, that contains curvilinear approach regions as well as seque
+ ntial ones. Our result recaptures the aforementioned theorem of Littlewood
+  as well as some of the other theorems of that type\, but its novelty lies
+  in the fact that\, while all previous “negative” results for tangenti
+ al approach (Littlewood\, 1927\; Lohwater and Piranian\, 1957\; Aikawa\, 1
+ 990-1991\, and others) dealt with approach regions that either are curves 
+ or share with curves a certain topological property that excludes the poss
+ ibility that they could end sequentially at the boundary\, our “negative
+ ” result deals with a class of approach regions that contains both the c
+ urvilinear and the sequential ones. Hence we present a significant extensi
+ on of the class of those families of approach regions for which a.e. conve
+ rgence fails.\n\nBased on work in collaboration with Olof Svensson and Hag
+ uma Gratien.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-8873b184af4cbe48f4f1@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260303T150000Z
+DTEND:20260303T160000Z
+SUMMARY:[Anàlisi] Emanuele Caputo: Structure of one-dimensional metric cu
+ rrents
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Structure of one-dimensional metric currents\nEmanuele Caputo 
+ (University of Warwick)\nSeminari: Anàlisi\n -- Cap plana web --\nApte pe
+ r grau: No\n\nThe goal of the talk is to give an overview of the metri
+ c theory of currents by Ambrosio-Kirchheim\, together with some recent
+  progress. Metric currents are a generalization to the metric setting 
+ of classical currents. Classical currents are the natural generalizati
+ on of oriented submanifolds\, as distributions play the same role for fu
+ nctions. We present a structure result for metric 1-currents as super
+ position of 1-rectifiable sets in complete and separable metric spaces
+ \, which generalizes a previous result by Schioppa. This is based on an ap
+ proximation result of metric 1-currents with normal 1-currents and a m
+ ore refined analysis in the Banach space setting. This is joint work with
+  D. Bate\, J. Takáč\, P. Valentine\, and P. Wald (Warwick).\n\nhttps://m
+ at.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-64812dd726b2e4ef5eb0@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260305T140000Z
+DTEND:20260305T150000Z
+SUMMARY:[Anàlisi] Michael Hartz: Inner factors of Dirichlet space function
+ s
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Inner factors of Dirichlet space functions\nMichael Hartz (Saar
+ land University)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau:
+  No\n\nEvery function in the Dirichlet space on the unit disc has an inner
+ /outer factorization. Which inner functions occur in this way? For Blaschk
+ e products\, this is the old question of which subsets of the disc are zer
+ o sets for the Dirichlet space.\nI will talk about general inner factors o
+ f Dirichlet space functions. Moreover\, I will indicate how results about 
+ singular inner factors lead to new sufficient conditions for zero sets. Th
+ is is joint work with Stefan Richter.\n\nhttps://mat.uab.cat/departament/u
+ ab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d4e2d414cc945b9ff845@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260312T140000Z
+DTEND:20260312T150000Z
+SUMMARY:[Anàlisi] Joseph Feneuil: Stability of the solvability of the Diri
+ chlet problem under small bi-Lipschitz domain transformations
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Stability of the solvability of the Dirichlet problem under sma
+ ll bi-Lipschitz domain transformations\nJoseph Feneuil (Université Paris-
+ Saclay)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nWe
+  show that small bi-Lipschitz deformations of a Lipschitz domain (with pos
+ sibly large Lipschitz constant) preserve the solvability of the Dirichlet 
+ problem for the Laplacian with boundary data in $L^p$\, for the same value
+  of $p&gt1$. As a consequence\, for all $p&gt1$\, we obtain the solvabilit
+ y of the $L^p$ Dirichlet problem for $C^1$ perturbations of convex domains
+ \, thereby unifying two fundamentally different settings in which such res
+ ults were previously known: convex and $C^1$domains. This is a joint work 
+ with Linhan Li and Jinping Zhuge.\n\nhttps://mat.uab.cat/departament/uab/s
+ eminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-bd75fde77bfacc4380ef@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260312T150000Z
+DTEND:20260312T160000Z
+SUMMARY:[Anàlisi] Tobias Wang: Qualitative rectifiability results from Usu
+ al Square Function Estimates
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Qualitative rectifiability results from Usual Square Function E
+ stimates\nTobias Wang (Georgia Institute of Technology)\nSeminari: Anàlis
+ i\n -- Cap plana web --\nApte per grau: No\n\nIn 1993 David and Semmes pro
+ ved that an Ahlfors-David regular $d$-dimensional set in $\\mathbb{R}^{d+1
+ }$ is uniformly rectifiable if and only if its associated usual square fun
+ ction is bounded on $L^2$. We make a step towards more qualitative stateme
+ nts in the plane by replacing the lower bound of the AD-regularity by posi
+ tive upper density. Concretely\, we prove that if the set satisfies a \\te
+ xtit{weak flatness} condition or is a subset of a quasicircle\, then usual
+  square function bounds in $L^2$ imply rectifiability. For the proof of th
+ e latter statement we investigate the corresponding   \\emph{extremal meas
+ ures} called \\emph{Cauchy-flat} measures. This is joint work with Ben Jay
+ e.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0fb88ce60951958d7aff@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260324T140000Z
+DTEND:20260324T150000Z
+SUMMARY:[Anàlisi] Víctor Maciá: Khinchin families and their applications
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Khinchin families and their applications\nVíctor Maciá (Unive
+ rsidad de La Laguna)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per g
+ rau: No\n\nThe theory of Khinchin families associates to each power series
+  with non-negative coefficients a natural one-parameter family of probabil
+ ity measures on the non-negative integers. Initiated by the work of Hayman
+ \, Rosenbloom\, and Báez-Duarte\, this framework provides a probabilistic
+  interpretation of Cauchy's formula and yields asymptotic formulas for the
+  Taylor coefficients of large classes of power series — including classi
+ cal results such as Stirling's formula and the Hardy–Ramanujan asymptoti
+ c for partition numbers.\nCentral to the theory are the notions of Gaussia
+ n and strongly Gaussian power series. We discuss analytic criteria that de
+ termine membership in these classes\, and explore their connections with c
+ lassical function theory.\nAs an application\, we present results on Khinc
+ hin families associated to generating functions of integer partitions with
+  parts in arithmetically natural sets\, including a central limit theorem 
+ under a regular variation hypothesis on the counting function of the set o
+ f parts.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d433c94654caae500f47@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260420T130025Z
+DTEND:20260420T140025Z
+SUMMARY:[Anàlisi] John Hoffman:  Parabolic Singular Integrals and Quantita
+ tive Rectifiability
+LOCATION:CRM
+DESCRIPTION:Parabolic Singular Integrals and Quantitative Rectifiability\nJ
+ ohn Hoffman (Florida State University)\nSeminari: Anàlisi\n -- Cap plana 
+ web --\nApte per grau: No\n\nWe present two recent results about the relat
+ ionship between boundedness of parabolic singular integral operators and p
+ arabolic uniform rectifiability. The first result shows that parabolic Ahl
+ fors-David regular sets on which a large class of parabolic singular integ
+ rals are bounded from $L^2$ to $L^2$\, and which satisfy an additional nec
+ essary condition involving the transportation distance to a class of patho
+ logical measures\, are necessarily uniformly rectifiable in the parabolic 
+ sense. The second result shows that parabolic Lipschitz graphs with small 
+ Lipschitz constant on which the parabolic Riesz transforms are bounded fro
+ m $L^2$ to $L^2$ are necessarily uniformly rectifiable in the parabolic se
+ nse. We will take time to emphasize the connections between $L^2$ boundedn
+ ess of the Riesz transforms and elliptic PDE. The aforementioned results a
+ re joint work with Jaye and Bortz\, respectively.\n\nhttps://mat.uab.cat/d
+ epartament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-109d870ecb16eb7ca84a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260430T130000Z
+DTEND:20260430T140000Z
+SUMMARY:[Anàlisi] Zhongkai Tao: Fractal uncertainty principle in the volum
+ e bound regime
+LOCATION:CRM
+DESCRIPTION:Fractal uncertainty principle in the volume bound regime\nZhong
+ kai Tao (Institut des Hautes Études Scientifiques)\nSeminari: Anàlisi\n 
+ -- Cap plana web --\nApte per grau: No\n\nI will talk about the fractal un
+ certainty principle in the regime of the volume bound. The interest in suc
+ h estimates comes from potential applications to spectral gaps in dynamica
+ l systems at high frequencies. I will explain the proof in the Ahlfors--Da
+ vid regular case\, which was done by Dyatlov and Jin in dimension one\, an
+ d by Backus\, Leng\, and myself in higher dimensions under a non-orthogona
+ lity condition. I will also explain the relationship of this estimate with
+  recent Fourier decay estimates.\n\nhttps://mat.uab.cat/departament/uab/se
+ minaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-672def71fd621fad3334@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260512T130000Z
+DTEND:20260512T140000Z
+SUMMARY:[Anàlisi] Roman Bessonov: Solving inverse spectral problems with S
+ chur's algorithm for bounded analytic functions
+LOCATION:CRM
+DESCRIPTION:Solving inverse spectral problems with Schur's algorithm for bo
+ unded analytic functions\nRoman Bessonov (University of Ljubljana)\nSemina
+ ri: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nThe half-line Dir
+ ac operators with $L^2$-potentials can be characterized by their spectral 
+ data. It is known that the spectral correspondence is a homeomorphism: clo
+ se potentials give rise to close spectral data and vice versa. We prove th
+ e first explicit two-sided uniform estimate related to this continuity in 
+ the general $L^2$-case. The proof is based on an exact solution of the inv
+ erse spectral problem for Dirac operators with $\\delta$-interactions on a
+  half-lattice in terms of the Schur's algorithm for analytic functions. Jo
+ int work with Pavel Gubkin (St. Petersburg).\n\nhttps://mat.uab.cat/depart
+ ament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-dd60056fcc78e9749942@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260528T130000Z
+DTEND:20260528T140000Z
+SUMMARY:[Anàlisi] Miguel Saucedo: An extrapolation principle for the Fouri
+ er operator
+LOCATION:CRM
+DESCRIPTION:An extrapolation principle for the Fourier operator\nMiguel Sau
+ cedo (CRM)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\
+ nIn this talk we will discuss some situations in which a Fourier inequalit
+ y (including the classical Hausdorff-Young and Hardy-Littlewood estimates)
+  can be extended to a broader class of operators. We will also see how thi
+ s can be used to solve two classical problems: the Bernstein problem of ab
+ solute convergence of Fourier series and the characterization of Fourier i
+ nequalities with monotonic weights. Joint work with Sergey Tikhonov.\n\nht
+ tps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-9e618d4cb1b2af423d24@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260612T100000Z
+DTEND:20260612T110000Z
+SUMMARY:[Anàlisi] Christopher Felder: Shift invariant subspaces and metric
+  projections in $H^p$\n
+LOCATION:CRM
+DESCRIPTION:Shift invariant subspaces and metric projections in $H^p$\n\nCh
+ ristopher Felder (University of South Florida)\nSeminari: Anàlisi\n -- Ca
+ p plana web --\nApte per grau: No\n\nIn a normed linear space\, it is ofte
+ n natural to study the distance between a given point and a subspace. In p
+ articular\, can one determine the distance between the point and the subsp
+ ace\, and can one find a point in the subspace which is nearest to the giv
+ en point? A nearest point may fail to be unique or exist at all. However\,
+  in Hilbert space\, an orthogonal projection provides the solution to this
+  problem. In suitable Banach spaces\, metric projections\, which are non-l
+ inear analogues of orthogonal projections\, produce the minimizer. We will
+  consider such projections on the classical Hardy spaces on the unit disk.
+  In particular\, after motivation coming from Beurling’s Theorem\, we wi
+ ll discuss projections of the unit constant function onto shift-invariant 
+ subspaces. Joint work with C. Bénéteau\, R. Cheng\, D. Khavinson\, M. Ma
+ nolaki\, and K. Maronikolakis.\n\nhttps://mat.uab.cat/departament/uab/semi
+ naris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-883c1b80d333353d151f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260625T130000Z
+DTEND:20260625T140000Z
+SUMMARY:[Anàlisi] Benjamin Foster: Level sets of Almgren's frequency and t
+ he size of critical sets of harmonic functions
+LOCATION:CRM
+DESCRIPTION:Level sets of Almgren's frequency and the size of critical sets
+  of harmonic functions\nBenjamin Foster (Washington University in St. Loui
+ s)\nSeminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nAlmgren
+ 's frequency function is a versatile tool in studying elliptic PDEs which 
+ captures local growth information of a solution and is somewhat analogous 
+ to the "degree of a polynomial" in the setting of elliptic equations. I wi
+ ll survey some results on frequency and its applications in bounding the s
+ ize of the critical set of harmonic functions\, focusing on understanding 
+ the level sets of the frequency in the two-dimensional case but with an ey
+ e toward some of the additional difficulties that arise in higher dimensio
+ ns.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ad0eb9445b87090e6a42@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260709T130000Z
+DTEND:20260709T140000Z
+SUMMARY:[Anàlisi] Alberto Maione: $H$-convergence and $\\Gamma$-convergenc
+ e in the Riesz fractional setting: the nonlinear case\n
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:$H$-convergence and $\\Gamma$-convergence in the Riesz fraction
+ al setting: the nonlinear case\n\nAlberto Maione (Politecnico di Milano)\n
+ Seminari: Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nIn this tal
+ k we present recent results on the $H$-convergence of nonlocal elliptic PD
+ Es driven by monotone operators and on the $\\Gamma$-convergence of the as
+ sociated energy functionals in the framework of the Riesz fractional gradi
+ ent and divergence. The first part of the talk is devoted to the relation 
+ between local and nonlocal monotone elliptic equations. We show that\, for
+  a suitable class of nonlinear operators\, $H$-convergence in the local se
+ tting\nis equivalent to the corresponding notion of H-convergence in the f
+ ractional framework. As a consequence\, we obtain an $H$-compactness resul
+ t for the class of nonlocal operators under consideration. In the second p
+ art\, we identify a natural subclass of monotone operators associated with
+  energy functionals and investigate the relation between $H$- and $\\Gamma
+ $-convergence in the nonlocal setting. We prove that the $\\Gamma$-converg
+ ence of the associated nonlocal energies is equivalent to the $\\Gamma$-co
+ nvergence of their local counterparts\, yielding in particular a $\\Gamma$
+ -compactness result. Finally\, we extend the classical equivalence between
+  $H$- and $\\Gamma$-convergence\, known in the local linear theory\, to bo
+ th the local and nonlocal nonlinear settings.\n\nThis research is partiall
+ y supported by the CRM-Barcelona International Program for Research in Gro
+ ups “A Mathematical Approach to the Homogenization of Nonlocal Composite
+  Materials: $H$-convergence\, $G$-convergence\, and $\\Gamma$-convergence
+ ”. This is a joint project in collaboration with: Giuseppe Cosma Brusca 
+ (SISSA)\, Maicol Caponi (University of L’Aquila)\, Alessandro Carbotti (
+ University of Salento) and Fabio Paronetto (University of Padua).\n\nhttps
+ ://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0b7cd1b7c247e31c502b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261001T130042Z
+DTEND:20261001T140042Z
+SUMMARY:[Anàlisi] Luis Lloret Sánchez: On the behavior of harmonic measur
+ e density ratios at points of vanishing codimension-one density
+LOCATION:CRM
+DESCRIPTION:On the behavior of harmonic measure density ratios at points of
+  vanishing codimension-one density\nLuis Lloret Sánchez (UAB)\nSeminari: 
+ Anàlisi\n -- Cap plana web --\nApte per grau: No\n\nIn this talk\, we stu
+ dy the behavior of the density ratios of harmonic measure at points of van
+ ishing codimension-one density. In particular\, we show that at $\\omega$-
+ almost every point with vanishing density\, the density ratios exhibit arb
+ itrarily large oscillations as the radius tends to $0$.  As a consequence\
+ , the density ratio function fails to be almost monotone. This result hold
+ s for general open sets $\\Omega\\subset \\mathbb{R}^{n+1}$.\n\nhttps://ma
+ t.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a5c427035de5b41f400d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261119T140000Z
+DTEND:20261119T150000Z
+SUMMARY:[Anàlisi] Martina Bellettini: Decomposition of Radon measures in $
+ \\mathbb{R}^n$
+LOCATION:CRM\, Auditori (C1/034)
+DESCRIPTION:Decomposition of Radon measures in $\\mathbb{R}^n$\nMartina Bel
+ lettini (University of Trento)\nSeminari: Anàlisi\n -- Cap plana web --\n
+ Apte per grau: No\n\nI will review some well-known results on the decompos
+ ition of Radon measures in $\\mathbb{R}^n$ into rectifiable measures of di
+ mension $1$ and $n-1$\, focusing on the connection with normal currents. I
+ n the second part of the talk\, I will outline an example due to A. Schiop
+ pa of a normal 2-current supported on a purely 2-unrectifiable set\, prese
+ nting an alternative proof. Based on joint work with G. Alberti and A. Mar
+ chese.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Anàlisi
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

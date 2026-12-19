@@ -1,0 +1,1045 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Teoria d'Anells
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-f49db625d6cced2e18f4@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241127T090000Z
+DTEND:20241127T100000Z
+SUMMARY:[Teoria d'Anells] Laurent Cantier: Around the Nielsen-Thomsen seque
+ nce
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Around the Nielsen-Thomsen sequence\nLaurent Cantier (UAB)\nSem
+ inari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgeb
+ ra i Topologia\nApte per grau: No\n\nThomsen established a link between tr
+ aces and projections\, the Hausdorffized algebraic K1-group\, and the (top
+ ological) K1-group of a C*-algebra in a short exact sequence\, via the de 
+ la Harpe-Skandalis determinant.\nThe functorial version of this split-exte
+ nsion has proven to be essential when classifying *-homomorphisms beyond t
+ he scope of the classical Elliott invariant\, as firstly highlighted in Ni
+ elsen and Thomsen's classification of simple AT-algebras.\n\nIn this talk\
+ , we revisit the functorial properties of the Nielsen-Thomsen sequence int
+ roducing concepts such as bases of split and rotation maps. This framework
+  enables us to generalize the notion of determinant for any unitary elemen
+ t\, and to  compare *-homomorphisms at the level of their Hausdorffized al
+ gebraic K1-group\, and subsequently\, at the level of their Hausdorffized 
+ unitary Cuntz group.\n\nAs an application\, we present pairs of non-simple
+  AT-algebras and pairs of *-homomorphisms\, only distinguishable by their 
+ Hausdorffized unitary Cuntz semigroup via the newly defined metrics. \n\n\
+ nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-964cb78a6733bfba4c0a@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20241203T090000Z
+DTEND:20241203T100000Z
+SUMMARY:[Teoria d'Anells] Eduard Ortega: Spectral invariance of algebras as
+ sociated to groups of subexponential growth
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Spectral invariance of algebras associated to groups of subexpo
+ nential growth\nEduard Ortega (NTNU\, Norway)\nSeminari: Teoria d'Anells\n
+ Laboratori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per
+  grau: No\n\nWiener's theorem says that the Fourier algebra of the free ab
+ elian group with $n$ generators is a dense and inverse closed subalgebra o
+ f the algebra of continuous functions on the $n$-torus. More generally\, I
+  will show how to construct dense spectral invariant subalgebras of algebr
+ as of convolution operators of groups of subexponential growth.\n\nhttps:/
+ /mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-dfb29524230fb663812f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250129T090000Z
+DTEND:20250129T100000Z
+SUMMARY:[Teoria d'Anells] Daniel Smertnig: A monoid-theoretical approach to
+  infinite direct-sum decompositions of modules
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:A monoid-theoretical approach to infinite direct-sum decomposit
+ ions of modules\nDaniel Smertnig (University of Ljubljana)\nSeminari: Teor
+ ia d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topolo
+ gia\nApte per grau: No\n\nIt has long been understood that many questions 
+ about finite direct-sum decompositions in a class of modules $C$ (closed u
+ nder isomorphisms and direct sums) translate into factorization questions 
+ in the associated monoid $V(C)$. Recently there has been a lot of progress
+  in studying countably generated projective modules\, in which case it is 
+ also sensible to consider infinite direct sums. We introduce the notion of
+  $\\kappa$-monoids\, with $\\kappa$ a cardinal\, to capture such infinite 
+ direct sums via a monoid-theoretical approach. A first question is then wh
+ ich $\\kappa$-monoids actually arise in such a fashion. This leads to a un
+ iversal extension property for $\\kappa$-monoids and an equivalent braidin
+ g property for families of modules. In particular\, we see that for a here
+ ditary algebra\, the monoid of finitely generated projective modules $V(R)
+ $ completely determines the $\\kappa$-monoid $V^{\\kappa}(R)$ of $\\kappa$
+ -generated projective modules. Together with Bergman's classical realizati
+ on result for $V(R)$\, it follows that the possible $V^{\\kappa}(R)$ for h
+ ereditary algebras are precisely the universal $\\kappa$-extensions of red
+ uced commutative monoids with order-unit.\n\nThe talk is based on the prep
+ rint 2401.08203 (joint with Z. Nazemian).\n\nhttps://mat.uab.cat/departame
+ nt/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-2971afc1c082ce00307d@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250227T100000Z
+DTEND:20250227T110000Z
+SUMMARY:[Teoria d'Anells] Sylvia Wiegand: Prime ideals in Noetherian rings
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Prime ideals in Noetherian rings\nSylvia Wiegand (University of
+  Nebraska)\nSeminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geo
+ metria\, Àlgebra i Topologia\nApte per grau: Sí\n\nWe study partially or
+ dered sets of prime\nideals in Noetherian rings. \nIn particular we give a
+  general description of the partially  ordered sets $U$ that occur as  \n 
+ Spec $B$\, for some integral domain $B$ that is a homomorphic image of a\n
+ three-dimensional mixed polynomial-power series ring over a field or over 
+ a one-dimensional Noetherian integral domain. \nMost of this work is joint
+  with Ela Celikbas\,  Christina Eubanks-Turner\, William Heinzer\, Christe
+ l Rotthaus\, and Roger Wiegand.\n\nhttps://mat.uab.cat/departament/uab/sem
+ inaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-7cbacd9f1038c5ca1122@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250227T100000Z
+DTEND:20250227T110000Z
+SUMMARY:[Teoria d'Anells] Roger Wiegand: Semigroups of modules
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Semigroups of modules\nRoger Wiegand (University of Nebraska)\n
+ Seminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àl
+ gebra i Topologia\nApte per grau: No\n\nWe will explain the structure of t
+ he additive semigroup generated by a finitely generated modules over a com
+ mutive noetherian local ring\, with addition induced by direct sum of modu
+ les. Surprisingly enough\, the structure of such monoids can be completely
+  characterized.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-8fffd394ccd38ffba712@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250320T090000Z
+DTEND:20250320T100000Z
+SUMMARY:[Teoria d'Anells] Elizabeth Gillaspy: Williams' conjecture holds fo
+ r meteor graphs
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Williams' conjecture holds for meteor graphs\nElizabeth Gillasp
+ y (University of Montana)\nSeminari: Teoria d'Anells\nLaboratori d'Interac
+ cions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nShifts 
+ of finite type (SFTs) are central objects in dynamical systems\, but they 
+ can also be modeled by graph or Cuntz-Krieger C*-algebras.  Williams estab
+ lished in 1976 that two SFTs are conjugate (isomorphic) iff they are stron
+ g shift equivalent\, iff the graph of one SFT can be converted into the ot
+ her via in- and out-splitting and their inverses.  He also introduced the 
+ simpler\, and a priori weaker\, condition of shift equivalence.  Krieger l
+ ater showed that shift equivalence of SFTs can be detected by the K-theory
+  of the associated Cuntz-Krieger C*-algebras.\n\nAlthough Williams origina
+ lly claimed that shift equivalence and strong shift equivalence are the sa
+ me\, this statement is not true in general.  Together with L. Cordeiro\, D
+ . Gonçalves and R. Hazrat\, we have found a new class of graphs -- meteor
+  graphs -- for which shift equivalence and strong shift equivalence do in 
+ fact coincide.  This talk will describe meteor graphs and sketch the proof
+  of our result\, which combines operator-algebraic\, combinatorial\, and m
+ onoid-theoretic ideas.\n\nhttps://mat.uab.cat/departament/uab/seminaris_no
+ u.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-915020643bd26f00b0d4@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250327T103000Z
+DTEND:20250327T113000Z
+SUMMARY:[Teoria d'Anells] Lucas Hataishi: C*-algebraic factorization homolo
+ gy
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:C*-algebraic factorization homology\nLucas Hataishi (University
+  of Oxford)\nSeminari: Teoria d'Anells\nLaboratori d'Interaccions entre Ge
+ ometria\, Àlgebra i Topologia\nApte per grau: No\n\nMotivated by the math
+ ematical description of topological quantum field theories\, J. Lurie\, D.
+  Ayala\, and J. Francis developed a class of generalized homology theories
+  tailor-made for topological manifolds: factorization homologies\, as they
+  are called\, can be roughly understood as representations of the symmetri
+ c monoidal category of manifolds. In this talk\, I will discuss possibilit
+ ies and  consequences of forcing such representations to carry unitary str
+ uctures\, analogous to considering unitary representations of groups.\n\nh
+ ttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ea30fe439ac62753fe99@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250403T093000Z
+DTEND:20250403T103000Z
+SUMMARY:[Teoria d'Anells] Matej Brešar: Jordan homomorphisms
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Jordan homomorphisms\nMatej Brešar (University of Ljubljana)\n
+ Seminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àl
+ gebra i Topologia\nApte per grau: No\n\nA Jordan homomorphism between asso
+ ciative rings is an additive map that preserves the Jordan product $xy+yx$
+ . The study of this notion has a rich history\, which will be presented in
+  the first part of the talk. In the second part\, some new results will be
+  discussed.\n\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-fcde4b389726badfdf15@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250409T080000Z
+DTEND:20250409T090000Z
+SUMMARY:[Teoria d'Anells] Mikael Rørdam: On the trace simplex of a C*-alge
+ bra
+LOCATION:CRM\, Aula petita (C1/028)
+DESCRIPTION:On the trace simplex of a C*-algebra\nMikael Rørdam (Universit
+ y of Copenhagen)\nSeminari: Teoria d'Anells\nGrup de Topologia Algebràica
+ \nApte per grau: No\n\nIt is a well-known fact that the set of tracial sta
+ tes on a unital C*-algebra is a Choquet simplex (if not empty). I will her
+ e present a simple and elementary proof of this fact using the center valu
+ ed trace on von Neumann algebras and well-known characterizations of Choqu
+ et simplices.  This part is a joint work with Bruce Blackadar. It is also
+  well-know that the set of all states on a C*-algebra is not a Choquet sim
+ plex except if the C*-algebra is abelian. This fact has an interpretation 
+ in terms of entanglement in C*-algebras and relates to an old open problem
+  about tensor product of convex compact sets. This latter part is a prelim
+ inary report on work in progress. \n\nhttps://mat.uab.cat/departament/uab/
+ seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-0b442d4f8070d2368e95@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250424T093000Z
+DTEND:20250424T103000Z
+SUMMARY:[Teoria d'Anells] Ferran Cedó: New classes of IYB groups
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:New classes of IYB groups\nFerran Cedó (UAB)\nSeminari: Teoria
+  d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topologi
+ a\nApte per grau: No\n\nIn this talk\, we shall describe a special structu
+ re of a finite solvable group with all Sylow subgroups of nilpotency class
+  at most two. This will be the key to prove that every finite group of odd
+  order with all Sylow subgroups of nilpotency class at most two is an invo
+ lutive Yang-Baxter group (IYB group for short)\, i.e. it admits a structur
+ e of left brace. We will also prove that every finite solvable group of ev
+ en order with all Sylow subgroups of nilpotency class at most two and abel
+ ian Sylow $2$-subgroups is an IYB group. These results contribute to the o
+ pen problem asking which finite solvable groups are IYB\, in particular th
+ ey generalize a result of Ben David and Ginosar [BDG] concerned with finit
+ e solvable groups with abelian Sylow subgroups. \n\nThis is a joint work w
+ ith Jan Okniński.\n\n{[BDG]} N. Ben David and Y. Ginosar\, \\emph{On grou
+ ps of I-type and involutive Yang--Baxter groups}\, J. Algebra 458 (2016)\,
+  197--206. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-08cadd70345c5a367e69@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20250522T093000Z
+DTEND:20250522T103000Z
+SUMMARY:[Teoria d'Anells] Conchita Martínez: Cantor algebras and topologic
+ al full groups of higher rank graphs
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Cantor algebras and topological full groups of higher rank grap
+ hs\nConchita Martínez (Universidad de Zaragoza)\nSeminari: Teoria d'Anell
+ s\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte 
+ per grau: No\n\nHigman-Thompson groups can be defined as the topological f
+ ull groups associated to a higher rank graph and also as automorphisms gro
+ ups of certain algebras called Cantor algebras. We will generalize this co
+ nstruction to other families of Cantor algebras and show how this can be u
+ sed to obtain finite presentations of the associated groups.  \n\nhttps:/
+ /mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-c797df744fc0080f0441@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251001T080000Z
+DTEND:20251001T090000Z
+SUMMARY:[Teoria d'Anells] Román Álvarez: Projective modules over locally 
+ semiperfect algebras with semisimple artinian ring of quotients
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Projective modules over locally semiperfect algebras with semis
+ imple artinian ring of quotients\nRomán Álvarez (UAB)\nSeminari: Teoria 
+ d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topologia
+ \nApte per grau: No\n\nLet $\\Lambda$ be a locally semiperfect module-fini
+ te algebra with semisimple artinian ring of quotients over a noetherian do
+ main of Krull dimension 1. Such algebras arise naturally in representation
+  theory of finite groups and\, more generally\, in the theory of maximal o
+ rders. In this context\, every countably generated projective module can b
+ e realized as the lifting of a finitely generated projective module modulo
+  an idempotent ideal $I$. We study the structure of $\\Lambda/I$\, which i
+ s itself locally semiperfect\, and provide an equational description of th
+ e finitely generated projective modules over $\\Lambda/I$\, as well as the
+  countably generated projective modules over $\\Lambda$\, in the case when
+  $\\Lambda$ is the group algebra of a finite group.\n\nhttps://mat.uab.cat
+ /departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-6f28ab6bad7823f79596@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251008T080000Z
+DTEND:20251008T090000Z
+SUMMARY:[Teoria d'Anells] Laurent Cantier: C*-àlgebres sobre el cercle: cl
+ assificació i limitacions
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:C*-àlgebres sobre el cercle: classificació i limitacions\nLau
+ rent Cantier (Universitat de Saragossa)\nSeminari: Teoria d'Anells\nLabora
+ tori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau:
+  No\n\nPrimer\, repassem el programa tradicional de classificació d’Ell
+ iott per a les AT-àlgebres\, és a dir\, C*-àlgebres obtingudes com a l
+ ímits inductius de 'building blocks' sobre C(T). Després de recordar els
+  primers resultats satisfactoris tant en el cas simple com en el de rang r
+ eal zero\, passem a desenvolupaments més recents que involucren el semigr
+ up de Cuntz i les seves versions refinades. En particular\, discutim la cl
+ assificació dels *-homomorfismes de C(T) a varios codominis\, i mostrem l
+ as limitacions actuals que trobem per obtenir la classificacio completa d'
+ aquestes C*-àlgebres.\n\nhttps://mat.uab.cat/departament/uab/seminaris_no
+ u.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-c0cfe53b1854f371f08f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251015T080000Z
+DTEND:20251015T090000Z
+SUMMARY:[Teoria d'Anells] Elena Pascucci: A Glimpse into Quivers and Identi
+ ties
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:A Glimpse into Quivers and Identities\nElena Pascucci (Sapienza
+  Università di Roma)\nSeminari: Teoria d'Anells\nLaboratori d'Interaccion
+ s entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nA polynomia
+ l identity for an algebra $A$ is a polynomial in non-commutative variables
+  that vanishes under all evaluations in $A$. Algebras satisfying at least 
+ one such non-trivial identity are known as PI-algebras.  \n\nIn this talk\
+ , we focus on a particular class of algebras arising from quiver theory: p
+ ath algebras. Our main goal is to provide a topological characterization o
+ f quivers whose path algebras satisfy a polynomial identity. In certain ca
+ ses\, we will describe the explicit identities that arise\, and we will al
+ so discuss extensions of these results to quivers with relations.\n\n\nThi
+ s is based on a joint work with Giovanni Cerulli Irelli and Javier De Loer
+ a Chávez.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-10156e44a615e120b556@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251022T080000Z
+DTEND:20251022T090000Z
+SUMMARY:[Teoria d'Anells] Simone Virili: On the space of Sylvester rank fun
+ ctions
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:On the space of Sylvester rank functions\nSimone Virili (UAB)\n
+ Seminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àl
+ gebra i Topologia\nApte per grau: No\n\n Given a ring R\, let P(R) be the 
+ space of Sylvester rank functions on the category of finitely presented mo
+ dules mod-R. Recall that P(R) can also be described as the space of normal
+ ized additive functions on the Abelianization Ab(R)\, which is the categor
+ y of finitely presented objects in the additive functor category [R-mod\,A
+ b]. Compared to mod-R\, the category Ab(R) has a much richer structure\, w
+ hich can be used for the study of P(R). In this talk we will discuss two s
+ uch applications: for the first one we will describe the space $P_{ex}(R)$
+  of exact rank functions in terms of effaceable functors\, while for the s
+ econd we will describe the irreducible discrete rank functions using the t
+ opology of the Ziegler spectrum. As a concrete application\, we will give 
+ a complete description of the space P(R) when R is a Dedekind domain with 
+ a polynomial identity\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou
+ .php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-38f3335ff644cc809475@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251105T090000Z
+DTEND:20251105T100000Z
+SUMMARY:[Teoria d'Anells] Flávio U. Coelho: Mesh-comparable components of 
+ the AR-quiver
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Mesh-comparable components of the AR-quiver\nFlávio U. Coelho 
+ (University of Sao Paulo)\nSeminari: Teoria d'Anells\nLaboratori d'Interac
+ cions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nGiven a
+  $k$-algebra $A$ (where $k$ is a field)\, one way of organizing the catego
+ ry mod$A$ of the finitely generated right $A$-modules is through the so-ca
+ lled Auslander-Reiten quiver $\\Gamma$(mod$A)$. The vertices of such quive
+ r correspond to the isoclasses of the indecomposable objects in mod$A$ and
+  the arrows indicate the existence of irreducible morphisms between them. 
+ Recall that\, for $A$-modules $X\,Y$\, $\\mathrm{rad}_A(X\,Y)$ denotes the
+  set of non-isomorphisms $X \\rightarrow Y$. Clearly\, one can extend it t
+ o general modules as follows: $\\mathrm{rad}_A(\\oplus_{i=1}^n X_i\,\\oplu
+ s_{j=1}^m Y_j) = \\oplus_{i=1}^n\\oplus_{j=1}^m \\mathrm{rad}_A(X_i\,Y_j)$
+ . Using the fact that $\\mathrm{rad}_A$ is an ideal of the category $\\tex
+ trm{mod} A$\, one can consider its powers\, defined recursively by: $\\mat
+ hrm{rad}_A^0 = \\mathrm{Hom}_A\, \\mathrm{rad}_A^1= \\mathrm{rad}_A\, \\ma
+ thrm{rad}_A^n = \\mathrm{rad}_A^{n-1} \\cdot \\mathrm{rad}_A$\, where the 
+ product $\\cdot$ stands for composition of morphisms. We also define $\\ma
+ thrm{rad}_A^{\\infty} = \\cap_{n \\geq 0} \\mathrm{rad}_A^n$. A morphism i
+ s called irreducible if it belongs to $\\mathrm{rad}_A(X\,Y) \\setminus \\
+ mathrm{rad}_A^2(X\,Y)$. Irreducible morphisms are of key importance\, sinc
+ e\, as shown by Auslander-Reiten theory\, these morphisms generate any oth
+ er morphism modulo $\\mathrm{rad}^{\\infty}$.\n\nClearly\, a composition o
+ f $n$ irreducible morphisms between indecomposable modules belongs to  $\\
+ mathrm{rad}^n$ and one could wonder if it is also true that\, provide it i
+ s non-zero\, it does not belong to $\\mathrm{rad}^{n+1}$. This is not true
+ \, not even for $n \\geq 2$. Deciding in which cases there might be a non-
+ zero composition of $n$ irreducible morphisms belonging to $\\mathrm{rad}^
+ {n+1}$ has become an interesting line of investigation. The purpose of thi
+ s talk is to define mesh-comparable components using the so-called Riedtma
+ nn's functors and show that\, in such components\, one can choose for each
+  of its arrow an  irreducible morphism in such a way that a composite of $
+ n\\geq 2$ of them either belongs to rad$_A^{n} \\setminus $ rad$_A^{n+1}$ 
+ or is zero. \nThis is part of a joint work with Viktor Chust  "Mesh-compar
+ able components of the AR-quiver".\n\nhttps://mat.uab.cat/departament/uab/
+ seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-d0edaf5e0d0c4928bb4f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251112T090000Z
+DTEND:20251112T100000Z
+SUMMARY:[Teoria d'Anells] Guillem Quingles: The Cuntz semigroup of rings of
+  continuous functions on one-dimensional spaces
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The Cuntz semigroup of rings of continuous functions on one-dim
+ ensional spaces\nGuillem Quingles (UAB)\nSeminari: Teoria d'Anells\nLabora
+ tori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau:
+  No\n\nA well known theorem of Dolezal and Sibuya states that given a squa
+ re matrix A(t) that is a continuous function of the scalar parameter $t \\
+ in R$ and whose rank is constant as the parameter varies\, one can span th
+ e range and kernel of A(t) by linearly independent vectors that are also c
+ ontinuous functions on t. In the talk we will explore further generalizati
+ ons of this result in which the parameter space R is replaced by a one-dim
+ ensional topological space. This will allow us to explore the relation bet
+ ween the Cuntz semigroup of C([0\, 1]) viewed as a C*-algebra and as a rin
+ g\, and also for other rings of continuous functions on one-dimensional sp
+ aces. I will also characterize the class of a countably generated projecti
+ ve ideal by its trace ideal. We will see that the situation is different w
+ hen considering real-valued or complex-valued functions.\n\nAll of this is
+  work in progress of my Phd under the supervision of Pere Ara and Francesc
+  Perera.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-6cd8e4710ef1c92004e8@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251126T090000Z
+DTEND:20251126T100000Z
+SUMMARY:[Teoria d'Anells] Lidia Angeleri Hügel: The lattice of torsion pai
+ rs of a finite dimensional algebra
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The lattice of torsion pairs of a finite dimensional algebra\nL
+ idia Angeleri Hügel (Università di Verona)\nSeminari: Teoria d'Anells\nL
+ aboratori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per 
+ grau: No\n\nThe notion of a torsion pair is a tool widely employed in alge
+ bra\, geometry\, and\ntopology. It provides a decomposition of an abelian 
+ category into smaller parts that are still big\nenough to reconstruct the 
+ whole category.\nOver a finite dimensional algebra A\, the torsion pairs i
+ n the category mod(A) of finite dimensional\nmodules form a complete latti
+ ce tors(A). It is an important invariant of A which encodes relevant\ninfo
+ rmation on the category of A-modules and its derived category D(A).\nIn my
+  talk\, I will discuss the connection of tors(A) with another important in
+ variant\, the\nZiegler spectrum Zg(D(A)) of D(A). This is a topological sp
+ ace originating from the model theory\nof modules that describes the theor
+ y of purity of D(A).\nWe will see that certain distinguished intervals in 
+ tors(A) correspond to closed sets in Zg(D(A))\,\nand we will describe the 
+ arrows in the Hasse quiver of tors(A) in terms of an operation of mutation
+ .\nIf time permits\, I will also present an application to the theory of s
+ tability.\nThis is a report on joint work with Rosanna Laking\, Calvin Pfe
+ ifer\, and Francesco Sentieri.\n\nhttps://mat.uab.cat/departament/uab/semi
+ naris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4c9be2169f8f53223b81@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251203T090000Z
+DTEND:20251203T100000Z
+SUMMARY:[Teoria d'Anells] Francesc Perera: \nPure C*-algebras and extension
+ s
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Pure C*-algebras and extensions\nFrancesc Perera (UAB)\nSeminar
+ i: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i
+  Topologia\nApte per grau: No\n\nIn this talk I will review how the concep
+ t of pureness (that is\, almost unperforation and almost divisibility) is 
+ equivalent to the combination of a weak comparison property and what has b
+ een termed functional divisibility. I will discuss how said comparison pro
+ perty suffices to show pureness for simple nonelementary\, unital C*-algeb
+ ras with a unique quasitracial state. I will also consider permanence prop
+ erties of pureness\, namely its behaviour under extensions. \n\nhttps://ma
+ t.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-58d91bb9e799c4195f5b@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251210T090000Z
+DTEND:20251210T100000Z
+SUMMARY:[Teoria d'Anells] Sondre Kvamme: Singularity categories of path alg
+ ebras over quasi-Frobenius rings\n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Singularity categories of path algebras over quasi-Frobenius ri
+ ngs\n\nSondre Kvamme (Norwegian University of Science and Technology)\nSem
+ inari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgeb
+ ra i Topologia\nApte per grau: No\n\nThe singularity category of a ring\, 
+ introduced by Buchweitz in 86\, is an important invariant that describes s
+ table homological properties of R. In this talk we will look at the singul
+ arity category of the path algebra RQ of a finite acyclic quiver Q over a 
+ quasi-Frobenius ring R. We will first recall how it is related to the mono
+ morphism category of RQ. Then we will present some new tools aimed at dete
+ rmining its indecomposables and its Auslander—Reiten quiver. In particul
+ ar\, we will give applications to cyclic abelian groups and truncated poly
+ nomial rings. This is joint work with Nan Gao\, Julian Külshammer and Chr
+ ysostomos Psaroudakis.\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_
+ nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-582a5bad989fe274a166@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20251217T090000Z
+DTEND:20251217T100000Z
+SUMMARY:[Teoria d'Anells] Lucas Hataishi:  Inclusions of operator algebras 
+ from tensor categories
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Inclusions of operator algebras from tensor categories\nLucas H
+ ataishi (University of Oxford)\nSeminari: Teoria d'Anells\nLaboratori d'In
+ teraccions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nTh
+ e works of V. Jones and A. Ocneanu suggested the interpretation of subfact
+ ors as quantum symmetries. There is indeed a group-like object one can ext
+ ract from a given subfactor\, called the standard invariant\, nowadays des
+ cribed as a W*-tensor category. In this talk\, I will summarize this story
+ \, and report on my joint work with R. Hernández Palomares\, where we stu
+ dy C*-algebraic inclusions through the subfactor philosophy\, motivated by
+  a topological quantum field theoretic construction called factorization h
+ omology. \n\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-163a622fe03d5d5370f6@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260114T110000Z
+DTEND:20260114T120000Z
+SUMMARY:[Teoria d'Anells] Ferran Cedó: The multiplicative group of a finit
+ e skew left brace of nilpotent type
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The multiplicative group of a finite skew left brace of nilpote
+ nt type\nFerran Cedó (UAB)\nSeminari: Teoria d'Anells\nLaboratori d'Inter
+ accions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nIt is
+  known that the multiplicative group of a finite skew left brace of nilpot
+ ent type is solvable. We conjecture that every finite solvable group is is
+ omorphic to the multiplicative group of some skew left brace of nilpotent 
+ type. In this talk\, we shall show some results that support this conjectu
+ re. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-6c1d4e9676457bcd2bdf@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260216T103000Z
+DTEND:20260216T113000Z
+SUMMARY:[Teoria d'Anells] Simone Virili: On the space of Sylvester rank fun
+ ctions
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:On the space of Sylvester rank functions\nSimone Virili (UAB)\n
+ Seminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àl
+ gebra i Topologia\nApte per grau: No\n\nGiven a ring R\, let P(R) be the s
+ pace of Sylvester rank functions on the category of finitely presented mod
+ ules mod-R. Recall that P(R) can also be described as the space of normali
+ zed additive functions on the Abelianization Ab(R)\, which is the category
+  of finitely presented objects in the additive functor category [R-mod\,Ab
+ ]. Compared to mod-R\, the category Ab(R) has a much richer structure\, wh
+ ich can be used for the study of P(R). In this talk we will discuss two su
+ ch applications: for the first one we will describe the space Pex(R) of ex
+ act rank functions in terms of effaceable functors\, while for the second 
+ we will describe the irreducible discrete rank functions using the topolog
+ y of the Ziegler spectrum. As a concrete application\, we will give a comp
+ lete description of the space P(R) when R is a Dedekind domain with a poly
+ nomial identity.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-ff38867bc01f919e3353@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260223T103000Z
+DTEND:20260223T113000Z
+SUMMARY:[Teoria d'Anells] Eduard Vilalta: Continuous functions over a pure 
+ C*-algebra
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Continuous functions over a pure C*-algebra\nEduard Vilalta (Un
+ iversitat Politècnica de Catalunya)\nSeminari: Teoria d'Anells\nLaborator
+ i d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau: No
+ \n\nIn recent years\, pureness has emerged as a key regularity property in
+  the study of C*-algebras. Examples of pure algebras are abundant\, includ
+ ing $\\mathcal{Z}$-stable algebras\, purely infinite algebras\, and certai
+ n reduced group C*-algebras.\n\nA central question concerns the permanence
+  properties of pureness\, which are essential for constructing new example
+ s. Building on a dimension reduction result established jointly with Antoi
+ ne\, Perera\, and Thiel\, I will discuss new joint work with A. Seth (Oxfo
+ rd) regarding the pureness of $C(X\,A)$. Among several applications\, we s
+ how that the tensor product of any ASH-algebra with any simple pure C*-alg
+ ebra is pure.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-4c987f3fd1448491e8ca@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260302T103000Z
+DTEND:20260302T113000Z
+SUMMARY:[Teoria d'Anells] Joan Claramunt: KMS states on separated graph C*-
+ algebras I
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:KMS states on separated graph C*-algebras I\nJoan Claramunt (UP
+ C)\nSeminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\,
+  Àlgebra i Topologia\nApte per grau: No\n\nThe study of KMS states on fin
+ ite graph C*-algebras was initiated in 2013 by Kajiwara and Watatani\, and
+  simultaneously by an Huef\, Laca\, Raeburn and Sims. While the former foc
+ used on graphs with sinks and sources\, the latter initially concentrated 
+ on strongly connected graphs. Subsequently\, in 2014 and 2015\, an Huef et
+  al. fully characterized the simplex of KMS states for arbitrary finite gr
+ aphs\, including the reducible case.\n\nIn this talk\, we present an ongoi
+ ng project\, joint with P. Ara (UAB)\, E. Gillaspy (UM) and F. Lledó (UC3
+ M) concerning the existence and structure of KMS states on finite separate
+ d graph C*-algebras. In contrast to standard graph C*-algebras\, the separ
+ ated structure introduces a combinatorial complexity that significantly re
+ stricts the existence of KMS states. Nevertheless\, I will present a metho
+ d for constructing such states based on amalgamated probability.\n\nTogeth
+ er with a second method to be discussed in subsequent talks\, we demonstra
+ te that there exist infinitely many KMS states which restrict to the same 
+ probability measure on the vertices of the graph. This stands in sharp con
+ trast to the case of finite graphs\, where a KMS state is uniquely determi
+ ned by its values on the vertices.\n\nhttps://mat.uab.cat/departament/uab/
+ seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-e16b39597517d9aebc81@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260309T103000Z
+DTEND:20260309T113000Z
+SUMMARY:[Teoria d'Anells] Pere Ara: KMS-states on separated graph C*-algebr
+ as II
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:KMS-states on separated graph C*-algebras II\nPere Ara (UAB)\nS
+ eminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlg
+ ebra i Topologia\nApte per grau: No\n\nIn this talk\, we will continue wit
+ h the presentation of an ongoing project\, joint with J. Claramunt (UPC)\,
+  E. Gillaspy (UM) and F. Lledó (UC3M) concerning the existence and struct
+ ure of KMS states on finite separated graph C*-algebras. We will introduce
+  a new method of building KMS-states on the graph C*-algebra C*(E\,C)\, co
+ nsisting in analizing the KMS-states on a certain quotient C*-algebra of C
+ *(E\,C)\, the so-called tame separated graph C*-algebra O(E\,C). In this s
+ etting\, we may apply a result of Neshveyev on groupoid C*-algebras in ord
+ er to determine all the KMS-states on the tame C*-algebra O(E\,C).\n\nhttp
+ s://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a6b7dcfcc0515e3290aa@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260316T103000Z
+DTEND:20260316T113000Z
+SUMMARY:[Teoria d'Anells] Joan Bosa:  Almost Elementary Dynamical Systems
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Almost Elementary Dynamical Systems\nJoan Bosa (Universitat de 
+ Saragossa)\nSeminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geo
+ metria\, Àlgebra i Topologia\nApte per grau: No\n\nMotivated by recent wo
+ rk on dynamical analogues of the Toms-Winter conjecture\, we propose an ex
+ tension of Kerr’s notion of almost finiteness for actions of discrete gr
+ oups on compact metric spaces to actions on general C*-algebras by general
+ ising the concept of castle. We call such actions almost elementary and st
+ udy these dynamical systems in different frameworks. For instance\, we sho
+ w that they lead to $\\mathcal Z$-stable crossed products\, if these are s
+ imple\, and that for actions of the trivial group our condition is a weak 
+ form of being tracially AF or having tracial nuclear dimension 0. This is 
+ a joint work with F. Perera\, J. Wu and J. Zacharias.\n\nhttps://mat.uab.c
+ at/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-bd6ff0be4ddf0d0f0870@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260323T103000Z
+DTEND:20260323T113000Z
+SUMMARY:[Teoria d'Anells] Giovanna Le Gros:  Semi-Bousfield classes in the 
+ derived category of a commutative noetherian ring
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Semi-Bousfield classes in the derived category of a commutative
+  noetherian ring\nGiovanna Le Gros (Charles University)\nSeminari: Teoria 
+ d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topologia
+ \nApte per grau: No\n\nFor a rigidly-compactly generated triangulated cate
+ gory with a fixed t-structure\, we introduce semi-Bousfield classes. Examp
+ les of semi-Bousfield classes include both Bousfield classes and coaisles 
+ of compactly generated tensor t-structures. \nWe will mainly consider the 
+ case of the unbounded derived category of a commutative noetherian ring wi
+ th the standard t-structure. In this case\, we can describe the semi-Bousf
+ ield classes which come from perversities\, which are integer valued funct
+ ions on the prime spectrum of the ring. Moreover\, this assignment is comp
+ atible with the classification of compactly generated t-structures by sp-f
+ iltrations due to Alonso--Jeremías--Saorín\, and localising subcategorie
+ s by subsets of the spectrum due to Neeman. This is based on joint work wi
+ th Dolors Herbera and Michal Hrbek. \n\n\nhttps://mat.uab.cat/departament/
+ uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-b100086399c97d3ff8f0@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260413T093000Z
+DTEND:20260413T103000Z
+SUMMARY:[Teoria d'Anells] Enrique Pardo: Global and local triviality for ex
+ tensions of ample groupoids
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Global and local triviality for extensions of ample groupoids\n
+ Enrique Pardo (Universidad de Cádiz)\nSeminari: Teoria d'Anells\nLaborato
+ ri d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per grau: N
+ o\n\nUsing the duality between the categories of (boolean) inverse semigro
+ ups and ample groupoids\, we state the (local or global) triviality of the
+  central term of any extension of ample groupoids in terms of (continuous)
+  twisted crossed products.\n\nThis is a joint work with Nathan Brownlowe\,
+  Lisa Clark and Aidan Sims.\n\nhttps://mat.uab.cat/departament/uab/seminar
+ is_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-a0065a5cd2d6e1fbe311@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260420T093000Z
+DTEND:20260420T103000Z
+SUMMARY:[Teoria d'Anells] Ramon Antoine: Left normal rings
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Left normal rings\nRamon Antoine (UAB)\nSeminari: Teoria d'Anel
+ ls\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte
+  per grau: No\n\nGiven an arbitrary ring R\, it is not clear whether its C
+ untz semigroup S(R)  (an invariant constructed from countably generated pr
+ ojective right modules) belongs to the category Cu (a category of ordered 
+ semigroups equipped with a rich and well-behaved order-theoretic structure
+ ).\nMotivated by this question we introduce a class of rings\, namely left
+  normal rings\, for which this property holds. In connection with this pro
+ blem\, we also introduce several related notions. We show that these conce
+ pts are closely related to well-known classes of rings in the literature\,
+  such as weakly semihereditary rings\, Baer rings\, SAW*-algebras...\nThe 
+ talk will primarily focus on describing the class of left normal rings\, w
+ ith particular emphasis on the role of the ring being unital or satisfying
+  weaker variants of this condition. We will present examples and counterex
+ amples\, investigate various permanence properties\, and\, in particular\,
+  provide a partial but significant analysis of when the condition is stabl
+ e under passage to matrix rings.\n\nThis is part of an ongoing work with L
+ . Cantier\, F. Perera and G. Quingles. \n\nhttps://mat.uab.cat/departament
+ /uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-e53d071f92c808462cfc@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260504T093000Z
+DTEND:20260504T103000Z
+SUMMARY:[Teoria d'Anells] Guillem Quingles:  The Cuntz semigroup of rings w
+ ith stable rank one
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The Cuntz semigroup of rings with stable rank one\nGuillem Quin
+ gles (UAB)\nSeminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geo
+ metria\, Àlgebra i Topologia\nApte per grau: No\n\nThe Cuntz semigroup of
+  a C*-algebra A with stable rank one enjoys a key structural property due 
+ to Coward\, Elliott and Ivanescu: the order relation in Cu(A) among counta
+ bly generated Hilbert A-modules is simply the order of isometric embedding
+ s: $[X] \\leq [Y]$ if and only if $X$ is isomorphic to a submodule of $Y$\
+ , and $[X] = [Y]$ iff $X$ is isomorphic to $Y$. \n\nIn the talk I will pre
+ sent the algebraic analogue for the Cuntz semigroup of rings with stable r
+ ank one: for countably generated projective modules $P$ and $Q$\, $[P] \\l
+ eq [Q]$ if and only if $P$ is isomorphic to a pure submodule of $Q$\, and 
+ $[P] = [Q]$ iff $P$ is isomorphic to $Q$. The proof follows the same broad
+  strategy as the C*-algebraic one\, but now set in a purely algebraic fram
+ ework. A key tool in the proof is the study of K(P)\, a two-sided ideal of
+  the ring of endomorphisms of a module P\, which plays the role of “comp
+ act operators". We show that if R has stable rank one\, then so does K(P).
+  In the talk we will sketch the proof of the main result and see some appl
+ ications. \n\nThis is part of an ongoing work of my Phd under the supervis
+ ion of Pere Ara and Francesc Perera.\n\nhttps://mat.uab.cat/departament/ua
+ b/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-54053e9b94ed7b2cbd7c@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260511T093000Z
+DTEND:20260511T103000Z
+SUMMARY:[Teoria d'Anells] Simone Virili: Lengths\, ranks\, and Gabriel dime
+ nsion
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Lengths\, ranks\, and Gabriel dimension\nSimone Virili (UAB)\nS
+ eminari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlg
+ ebra i Topologia\nApte per grau: No\n\nIn the first part of the talk we wi
+ ll recall a few classical results about length functions in Grothendieck c
+ ategories\, proved by Peter Vámos in the sixties. More concretely\, we wi
+ ll show that there is a bijective correspondence between irreducible discr
+ ete length functions and the points of the so-called atom spectrum\, recen
+ tly introduced by Kanda\, and we will use this to classify all length func
+ tions in categories with Gabriel dimension. \nIn the second part of the ta
+ lk\, we will apply these results to the functor category of a ring\, reobt
+ aining as a corollary several results due to Crawley-Boevey\, Schofield\, 
+ and Herzog. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-6f195b783a7ed5ebb15f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260518T093000Z
+DTEND:20260518T103000Z
+SUMMARY:[Teoria d'Anells] Dolors Herbera: Trace ideals and uniserial module
+ s
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Trace ideals and uniserial modules\nDolors Herbera (UAB)\nSemin
+ ari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra
+  i Topologia\nApte per grau: No\n\nOne of the few known  examples of rings
+  having trace ideals of projective right modules  that are not also trace 
+ ideals of projective left modules modules are the endomorphism ring of sui
+ table uniserial modules that were first discovered by Gena Puninski. In th
+ is talk we will analyze in detail  right and left trace ideals of the endo
+ morphism ring S of a uniserial right module. We will show that there is  a
+  dichotomy: either all pojective right S-modules are free\, or there exist
+ s a trace ideals of a right projective module that is not the trace ideal 
+ of a projective left S-modules. Moreover\, such trace ideal can be describ
+ ed in a very precise way. \n\nWhen all projective right S modules are free
+ \, we have no idea of what happens with projective left S-modules. However
+ \, when this is not true\, one can determine\, up to isomorphism\, all rig
+ ht and left projective modules over S.\n\nTime permitting\, we will also s
+ how how to understand Puninski's construction of a direct summand of a ser
+ ial module that is not serial from the point of view of "lifting projectiv
+ e modules\, modulo a trace ideal".\n\nThe talk is based in a joint work wi
+ th Pavel  Prihoda that we just uploaded to arXiv.\n\nhttps://mat.uab.cat/d
+ epartament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-66b278f802678a36bfb9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20260930T133000Z
+DTEND:20260930T143000Z
+SUMMARY:[Teoria d'Anells] Daniel Vitas: Multiplicative Ideal Factorization 
+ Theory of Hereditary Noetherian Prime Rings
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Multiplicative Ideal Factorization Theory of Hereditary Noether
+ ian Prime Rings\nDaniel Vitas (University of Ljubljana)\nSeminari: Teoria 
+ d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i Topologia
+ \nApte per grau: No\n\nHereditary Noetherian prime (HNP) rings are a nonco
+ mmutative generalization of Dedekind domains. In this talk\, we will prese
+ nt a one-sided multiplicative ideal theory for HNP rings: To a one-sided i
+ deal we assign a divisor\, i.e.\, an integer combination of simple modules
+ \, and describe how multiplication of ideals affects the corresponding div
+ isor.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-c07177ba0b2842cdd3f3@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261021T130000Z
+DTEND:20261021T140000Z
+SUMMARY:[Teoria d'Anells] Eduard Vilalta: Revisiting pure *-homomorphisms
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Revisiting pure *-homomorphisms\nEduard Vilalta (UPC)\nSeminari
+ : Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i 
+ Topologia\nApte per grau: No\n\nIn this talk\, I will revisit joint work w
+ ith Joan Bosa where we introduced the notion of pure *-homomorphisms. The 
+ focus will not be so much on the results that we obtained\, but rather on 
+ an interesting consequence of our main theorem: The composition of any two
+  pure *-homomorphisms factors\, up to an appropiate equivalence relation\,
+  through a pure object.\n\nMore generally\, given a property (P) for *-hom
+ omorphisms\, we will say that (P) is 2-regular if the composition of two m
+ aps with (P) factors\, up to some equivalence relation\, through a C*-alge
+ bra with (P). The talk will motivate the study of 2-regularity for differe
+ nt properties\, including real rank zero and nuclear dimension zero. I wil
+ l then discuss several results from a number of ongoing projects.\n\nhttps
+ ://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-248391658016a1779629@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261028T140000Z
+DTEND:20261028T150000Z
+SUMMARY:[Teoria d'Anells] Joan Claramunt: The category of k-h-diagrams\n 
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The category of k-h-diagrams\n \nJoan Claramunt (UPC)\nSeminari
+ : Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i 
+ Topologia\nApte per grau: No\n\nIn this talk\, I will present a Bratteli-l
+ ike graph model for dynamical systems consisting of a k-tuple of (not nece
+ ssarily commuting) homeomorphisms on the Cantor space. This construction g
+ ives a bijective correspondence between such dynamical systems and a subcl
+ ass of coloured Bratteli graphs (called k-h-diagrams). In fact\, this corr
+ espondence can be upgraded to be an equivalence of categories\, for a suit
+ able notion of morphism for k-h-diagrams. This gives a "Bratteli-Vershik" 
+ model for continuous equivariant maps between Cantor spaces.\n\nI will sho
+ w how to recover properties of the k-tuple of homeomorphism in terms of th
+ e graph. More specifically\, I will characterize when such a k-tuple consi
+ sts of pairwise commuting homeomorphisms.\n\nThis is joint work with Joan 
+ Bosa (UAB) and Laura Sáenz (UC3M-ICMAT). \n\nhttps://mat.uab.cat/departam
+ ent/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-c185af383f822c237fb0@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261103T140000Z
+DTEND:20261103T150000Z
+SUMMARY:[Teoria d'Anells] Josep Àlvarez: Operadors diferencials sobre anel
+ ls d'invariants de grups finits
+LOCATION:Dpt Matematiques\, Aula C1/-128
+DESCRIPTION:Operadors diferencials sobre anells d'invariants de grups finit
+ s\nJosep Àlvarez (UPC)\nSeminari: Teoria d'Anells\nLaboratori d'Interacci
+ ons entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nEn aquest
+ a xerrada donarem una introducció a la teoria d'anells d'operadors difere
+ ncials sobre l'anell de polinomis i alguna de les seves aplicacions a l'à
+ lgebra commutativa i la teoria de singularitats. A continuació veurem qui
+ nes parts de la teoria es poden estendre al cas d'anells d'invariants de g
+ rups finits.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-6058397ea4b4f4b8a7b9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261118T140000Z
+DTEND:20261118T150000Z
+SUMMARY:[Teoria d'Anells] Adriana Fernández Quero: Non-amenable C$^*$-supe
+ rrigid groups that are not W$^*$-superrigid\n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Non-amenable C$^*$-superrigid groups that are not W$^*$-superri
+ gid\n\nAdriana Fernández Quero (KU Leuven)\nSeminari: Teoria d'Anells\nLa
+ boratori d'Interaccions entre Geometria\, Àlgebra i Topologia\nApte per g
+ rau: No\n\nRigidity results for group operator algebras have unsurprisingl
+ y followed diverging paths in the settings of C$^*$-algebras and von Neuma
+ nn algebras. Famously\, group von Neumann algebras of icc amenable groups 
+ have no memory of the group\, while C$^*$-superrigidity results have manag
+ ed to tackle different classes of amenable groups. Although it is natural 
+ to expect there should exist a broader variety of non-amenable C$^*$-super
+ rigid groups than W$^*$-superrigid\, it was previously unknown whether the
+ re exist non-amenable groups that are C$^*$-superrigid but not W$^*$-super
+ rigid. In joint work with Juan Felipe Ariza Mejía and Ionut Chifan\, we b
+ ridge this gap by constructing a continuum of non-amenable groups exhibiti
+ ng this phenomenon.\n\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou
+ .php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-665d991de70798c3daa9@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261125T140000Z
+DTEND:20261125T150000Z
+SUMMARY:[Teoria d'Anells] Miguel Sales:  Introducció a la teoria de codis
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Introducció a la teoria de codis\nMiguel Sales (UAB)\nSeminari
+ : Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlgebra i 
+ Topologia\nApte per grau: No\n\nLa teoria de codis és una branca de les m
+ atemàtiques que estudia els mètodes de codificació de la informació am
+ b l'objectiu de garantir-ne la transmissió i l'emmagatzematge fiables en 
+ presència de soroll i possibles errors. Situada a la intersecció de l'à
+ lgebra\, la combinatòria i la teoria de la informació\, constitueix una 
+ eina fonamental en el desenvolupament dels sistemes moderns de comunicaci
+ ó i processament de dades.\n\nAquest seminari oferirà una introducció a
+ ls principis fonamentals de la teoria de codis. Es presentaran les nocions
+  bàsiques de codi\, distància mínima i capacitat de detecció i correcc
+ ió d'errors\, així com els conceptes de codi lineal i matrius generadora
+  i de control. Finalment\, es presentarà una breu introducció a meva lí
+ nia de recerca desenvolupada a la Universitat d'Alacant.\n\n\nhttps://mat.
+ uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-854236c705dce068d92e@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261202T140000Z
+DTEND:20261202T150000Z
+SUMMARY:[Teoria d'Anells] Guillem Quingles: The Analytic and Algebraic Cunt
+ z Semigroups of a C*-algebra Agree
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:The Analytic and Algebraic Cuntz Semigroups of a C*-algebra Agr
+ ee\nGuillem Quingles (UAB)\nSeminari: Teoria d'Anells\nLaboratori d'Intera
+ ccions entre Geometria\, Àlgebra i Topologia\nApte per grau: No\n\nThe Cu
+ ntz semigroup Cu(A) of a C*-algebra A has become\, over the last two decad
+ es\,  one of the central invariants in the structure and classification of
+  these algebras.  Recently\, Antoine\, Ara\, Bosa\, Perera and Vilalta int
+ roduced an algebraic counterpart: a Cuntz semigroup S(R) for an arbitrary 
+ ring R. They showed that Cu(A) is a retract of S(A) for every C*-algebra A
+ . In this talk we will show that\, in fact\, S(A) and Cu(A) are always iso
+ morphic as Cu-semigroups. Hence the Cuntz semigroup of a C*-algebra\, alth
+ ough analytic in nature\, only depends on its ring structure. A key step i
+ s to show that every C*-algebra is stably left normal. We will also see th
+ at algebraic and C*-algebraic limits of an inductive system of C*-algebras
+  have the same Cuntz semigroup\, and some other consequences if time permi
+ ts. \n\nThis work is part of my thesis under the supervision of Francesc P
+ erera and Pere Ara. \n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.
+ php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+BEGIN:VEVENT
+UID:seminari-833df7dc2128f80bebae@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261216T140000Z
+DTEND:20261216T150000Z
+SUMMARY:[Teoria d'Anells] Laura Saenz:  Quantum spin systems on planar grap
+ hs\n
+LOCATION:Dpt Matematiques\, Seminari C3B (C3B/158)
+DESCRIPTION:Quantum spin systems on planar graphs\n\nLaura Saenz (UC3M)\nSe
+ minari: Teoria d'Anells\nLaboratori d'Interaccions entre Geometria\, Àlge
+ bra i Topologia\nApte per grau: No\n\n Quantum spin systems provide a math
+ ematical framework for describing infinitely many interacting quantum degr
+ ees of freedom. In this talk\, we introduce the basic notions of this fram
+ ework\, starting with the quasi-local C*-algebra of observables\, which pr
+ ovides a natural setting for the thermodynamic limit. We then explain how 
+ local interactions generate a one-parameter group of automorphisms describ
+ ing the dynamics of the system\, and we characterize the ground states for
+  this dynamics algebraically. Time permitting\, we also briefly discuss su
+ perselection sectors. Finally\, we introduce Kitaev's quantum double model
+ \, a lattice gauge theory defined on planar graphs\, and show how properti
+ es such as the uniqueness of the frustration-free ground state depend on t
+ he underlying graph.\n\nThis is joint work with Joan Claramunt (UPC) and F
+ ernando Lledó (UC3M-ICMAT).\n\nhttps://mat.uab.cat/departament/uab/semina
+ ris_nou.php
+CATEGORIES:Teoria d'Anells
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

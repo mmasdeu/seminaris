@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Seminari de doctorands
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-7057909bd0ee2edb6c7f@mat.uab.cat
+DTSTAMP:20261219T150004Z
+DTSTART:20261118T112000Z
+DTEND:20261118T122000Z
+SUMMARY:[Seminari de doctorands] Ramón Gallardo Campos: Hilbert metric on 
+ properly convex domains.
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Hilbert metric on properly convex domains.\nRamón Gallardo Cam
+ pos (UAB)\nSeminari: Seminari de doctorands\nDepartament de Matemàtiques 
+ de la UAB\nApte per grau: Sí\n\nWe provide a self-contained introduction 
+ to a generalization of the notion of hyperbolic metrics\, i.e. the Hilbert
+  metric on properly convex domains. We will see some examples regarding th
+ e Klein model of hyperbolic space and some non-smooth relevant basic examp
+ les like how the metric behaves on polygons.\n\nhttps://mat.uab.cat/depart
+ ament/uab/seminaris_nou.php
+CATEGORIES:Seminari de doctorands
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR
