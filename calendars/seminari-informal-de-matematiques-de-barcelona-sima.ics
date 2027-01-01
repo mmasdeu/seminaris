@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seminaris-ics//mat.uab.cat//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seminaris Matemàtiques UAB: Seminari Informal de Matemàtique
+ s de Barcelona (SIMa)
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:seminari-4cf445a9192a4a5c7364@mat.uab.cat
+DTSTAMP:20270101T170004Z
+DTSTART:20270113T100000Z
+DTEND:20270113T110000Z
+SUMMARY:[Seminari Informal de Matemàtiques de Barcelona (SIMa)] Marc Maga
+ ña: Patch dynamics in fluid models: persistence and loss of regularity.
+LOCATION:Dpt Matematiques\, Seminari Planta -1 (C1/-128)
+DESCRIPTION:Patch dynamics in fluid models: persistence and loss of regular
+ ity.\nMarc Magaña\nSeminari: Seminari Informal de Matemàtiques de Barcel
+ ona (SIMa)\nSeminari Informal de Matemàtiques de Barcelona (SIMa)\nApte p
+ er grau: No\n\nMany equations in fluid dynamics can be described in terms 
+ of the evolution of a scalar quantity transported by a velocity field. A p
+ articularly interesting class of solutions arises when this scalar is init
+ ially the characteristic function of a bounded domain. These solutions\, k
+ nown as patches\, establish a natural connection between partial different
+ ial equations and geometry.\n\nIn this talk\, we will introduce patch dyna
+ mics through the two-dimensional incompressible Euler equations and explor
+ e one of its fundamental questions: does an initially smooth boundary rema
+ in smooth as it evolves?\n\nWe will discuss classical results and extend o
+ ur attention to other nonlocal transport models\, including the quasi-geos
+ trophic shallow-water and aggregation equations. In particular\, we will s
+ ee how the structure of the velocity field influences the evolution of the
+  boundary and present some recent results on both persistence and loss of 
+ regularity.\n\nhttps://mat.uab.cat/departament/uab/seminaris_nou.php
+CATEGORIES:Seminari Informal de Matemàtiques de Barcelona (SIMa)
+URL:https://mat.uab.cat/departament/uab/seminaris_nou.php
+END:VEVENT
+END:VCALENDAR

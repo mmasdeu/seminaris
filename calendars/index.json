@@ -1,0 +1,71 @@
+{
+ "updated": "2027-01-01T17:00:04+00:00",
+ "calendar": "Seminaris Matemàtiques UAB",
+ "topics": [
+  {
+   "name": "Anàlisi",
+   "file": "analisi.ics",
+   "events": 34
+  },
+  {
+   "name": "Col·loqui",
+   "file": "col-loqui.ics",
+   "events": 2
+  },
+  {
+   "name": "Estadística",
+   "file": "estadistica.ics",
+   "events": 8
+  },
+  {
+   "name": "Geometria",
+   "file": "geometria.ics",
+   "events": 19
+  },
+  {
+   "name": "Geometria Generalitzada",
+   "file": "geometria-generalitzada.ics",
+   "events": 6
+  },
+  {
+   "name": "Geometria Tropical",
+   "file": "geometria-tropical.ics",
+   "events": 28
+  },
+  {
+   "name": "Models Estocàstics i Deterministes",
+   "file": "models-estocastics-i-deterministes.ics",
+   "events": 15
+  },
+  {
+   "name": "Seminari de doctorands",
+   "file": "seminari-de-doctorands.ics",
+   "events": 1
+  },
+  {
+   "name": "Seminari Informal de Matemàtiques de Barcelona (SIMa)",
+   "file": "seminari-informal-de-matematiques-de-barcelona-sima.ics",
+   "events": 1
+  },
+  {
+   "name": "Sistemes Dinàmics",
+   "file": "sistemes-dinamics.ics",
+   "events": 23
+  },
+  {
+   "name": "Teoria d'Anells",
+   "file": "teoria-d-anells.ics",
+   "events": 41
+  },
+  {
+   "name": "Teoria de Nombres",
+   "file": "teoria-de-nombres.ics",
+   "events": 7
+  },
+  {
+   "name": "Topologia",
+   "file": "topologia.ics",
+   "events": 15
+  }
+ ]
+}
